@@ -21,6 +21,92 @@
 {"from": "todo:agent:expand-harvester-grid-with-pypi-npm-socrata", "to": "config:near-realtime-harvester-grid", "kind": "about", "strength": 90, "why": "Action item linked to playbook guide or tool."}
 {"from": "todo:agent:enrich-top-100-code-nodes-with-examples", "to": "playbook:intel:agent-prompt-templates", "kind": "about", "strength": 90, "why": "Action item linked to playbook guide or tool."}
 {"from": "todo:agent:publish-local-private-intel-starter-guide", "to": "playbook:intel:private-local-mcp-intel-local", "kind": "about", "strength": 90, "why": "Action item linked to playbook guide or tool."}
+{"from": "saas:quickbooks", "to": "saas:xero", "kind": "alternative_to", "strength": 84, "why": "Peer tool in smb accounting and payroll software."}
+{"from": "saas:quickbooks", "to": "saas:wave", "kind": "alternative_to", "strength": 84, "why": "Peer tool in smb accounting and payroll software."}
+{"from": "saas:xero", "to": "saas:wave", "kind": "alternative_to", "strength": 84, "why": "Peer tool in smb accounting and payroll software."}
+{"from": "saas:xero", "to": "saas:freshbooks", "kind": "alternative_to", "strength": 84, "why": "Peer tool in smb accounting and payroll software."}
+{"from": "saas:freshbooks", "to": "saas:gusto", "kind": "alternative_to", "strength": 84, "why": "Peer tool in smb accounting and payroll software."}
+{"from": "saas:freshbooks", "to": "saas:rippling", "kind": "alternative_to", "strength": 84, "why": "Peer tool in smb accounting and payroll software."}
+{"from": "saas:gusto", "to": "saas:rippling", "kind": "alternative_to", "strength": 84, "why": "Peer tool in smb accounting and payroll software."}
+{"from": "saas:gusto", "to": "saas:quickbooks", "kind": "alternative_to", "strength": 84, "why": "Peer tool in smb accounting and payroll software."}
+{"from": "saas:rippling", "to": "saas:quickbooks", "kind": "alternative_to", "strength": 84, "why": "Peer tool in smb accounting and payroll software."}
+{"from": "saas:rippling", "to": "saas:xero", "kind": "alternative_to", "strength": 84, "why": "Peer tool in smb accounting and payroll software."}
+{"from": "saas:stripe", "to": "saas:square", "kind": "alternative_to", "strength": 84, "why": "Peer tool in smb payments and ecommerce."}
+{"from": "saas:stripe", "to": "saas:shopify", "kind": "alternative_to", "strength": 84, "why": "Peer tool in smb payments and ecommerce."}
+{"from": "saas:square", "to": "saas:shopify", "kind": "alternative_to", "strength": 84, "why": "Peer tool in smb payments and ecommerce."}
+{"from": "saas:square", "to": "saas:woocommerce", "kind": "alternative_to", "strength": 84, "why": "Peer tool in smb payments and ecommerce."}
+{"from": "saas:shopify", "to": "saas:woocommerce", "kind": "alternative_to", "strength": 84, "why": "Peer tool in smb payments and ecommerce."}
+{"from": "saas:shopify", "to": "saas:toast", "kind": "alternative_to", "strength": 84, "why": "Peer tool in smb payments and ecommerce."}
+{"from": "saas:woocommerce", "to": "saas:toast", "kind": "alternative_to", "strength": 84, "why": "Peer tool in smb payments and ecommerce."}
+{"from": "saas:woocommerce", "to": "saas:stripe", "kind": "alternative_to", "strength": 84, "why": "Peer tool in smb payments and ecommerce."}
+{"from": "saas:toast", "to": "saas:stripe", "kind": "alternative_to", "strength": 84, "why": "Peer tool in smb payments and ecommerce."}
+{"from": "saas:toast", "to": "saas:square", "kind": "alternative_to", "strength": 84, "why": "Peer tool in smb payments and ecommerce."}
+{"from": "saas:hubspot", "to": "saas:pipedrive", "kind": "alternative_to", "strength": 84, "why": "Peer tool in smb crm and customer support."}
+{"from": "saas:hubspot", "to": "saas:zendesk", "kind": "alternative_to", "strength": 84, "why": "Peer tool in smb crm and customer support."}
+{"from": "saas:pipedrive", "to": "saas:zendesk", "kind": "alternative_to", "strength": 84, "why": "Peer tool in smb crm and customer support."}
+{"from": "saas:pipedrive", "to": "saas:intercom", "kind": "alternative_to", "strength": 84, "why": "Peer tool in smb crm and customer support."}
+{"from": "saas:zendesk", "to": "saas:intercom", "kind": "alternative_to", "strength": 84, "why": "Peer tool in smb crm and customer support."}
+{"from": "saas:zendesk", "to": "saas:hubspot", "kind": "alternative_to", "strength": 84, "why": "Peer tool in smb crm and customer support."}
+{"from": "saas:intercom", "to": "saas:hubspot", "kind": "alternative_to", "strength": 84, "why": "Peer tool in smb crm and customer support."}
+{"from": "saas:intercom", "to": "saas:pipedrive", "kind": "alternative_to", "strength": 84, "why": "Peer tool in smb crm and customer support."}
+{"from": "saas:calendly", "to": "saas:jobber", "kind": "alternative_to", "strength": 84, "why": "Peer tool in smb scheduling and field operations."}
+{"from": "saas:calendly", "to": "saas:housecall-pro", "kind": "alternative_to", "strength": 84, "why": "Peer tool in smb scheduling and field operations."}
+{"from": "saas:jobber", "to": "saas:housecall-pro", "kind": "alternative_to", "strength": 84, "why": "Peer tool in smb scheduling and field operations."}
+{"from": "saas:jobber", "to": "saas:servicetitan", "kind": "alternative_to", "strength": 84, "why": "Peer tool in smb scheduling and field operations."}
+{"from": "saas:servicetitan", "to": "saas:procore", "kind": "alternative_to", "strength": 84, "why": "Peer tool in smb scheduling and field operations."}
+{"from": "saas:servicetitan", "to": "saas:calendly", "kind": "alternative_to", "strength": 84, "why": "Peer tool in smb scheduling and field operations."}
+{"from": "saas:procore", "to": "saas:calendly", "kind": "alternative_to", "strength": 84, "why": "Peer tool in smb scheduling and field operations."}
+{"from": "saas:procore", "to": "saas:jobber", "kind": "alternative_to", "strength": 84, "why": "Peer tool in smb scheduling and field operations."}
+{"from": "saas:clio", "to": "saas:simplepractice", "kind": "alternative_to", "strength": 84, "why": "Peer tool in vertical practice management software."}
+{"from": "saas:clio", "to": "saas:janeapp", "kind": "alternative_to", "strength": 84, "why": "Peer tool in vertical practice management software."}
+{"from": "saas:simplepractice", "to": "saas:janeapp", "kind": "alternative_to", "strength": 84, "why": "Peer tool in vertical practice management software."}
+{"from": "saas:simplepractice", "to": "saas:clio", "kind": "alternative_to", "strength": 84, "why": "Peer tool in vertical practice management software."}
+{"from": "saas:beehiiv", "to": "saas:kit-convertkit", "kind": "alternative_to", "strength": 84, "why": "Peer tool in newsletter and email automation."}
+{"from": "saas:beehiiv", "to": "saas:klaviyo", "kind": "alternative_to", "strength": 84, "why": "Peer tool in newsletter and email automation."}
+{"from": "saas:kit-convertkit", "to": "saas:klaviyo", "kind": "alternative_to", "strength": 84, "why": "Peer tool in newsletter and email automation."}
+{"from": "saas:kit-convertkit", "to": "saas:postmark", "kind": "alternative_to", "strength": 84, "why": "Peer tool in newsletter and email automation."}
+{"from": "saas:klaviyo", "to": "saas:postmark", "kind": "alternative_to", "strength": 84, "why": "Peer tool in newsletter and email automation."}
+{"from": "saas:klaviyo", "to": "saas:beehiiv", "kind": "alternative_to", "strength": 84, "why": "Peer tool in newsletter and email automation."}
+{"from": "saas:postmark", "to": "saas:beehiiv", "kind": "alternative_to", "strength": 84, "why": "Peer tool in newsletter and email automation."}
+{"from": "saas:postmark", "to": "saas:kit-convertkit", "kind": "alternative_to", "strength": 84, "why": "Peer tool in newsletter and email automation."}
+{"from": "saas:zapier", "to": "saas:make-com", "kind": "alternative_to", "strength": 84, "why": "Peer tool in workflow automation platforms."}
+{"from": "saas:zapier", "to": "saas:n8n-cloud", "kind": "alternative_to", "strength": 84, "why": "Peer tool in workflow automation platforms."}
+{"from": "saas:make-com", "to": "saas:n8n-cloud", "kind": "alternative_to", "strength": 84, "why": "Peer tool in workflow automation platforms."}
+{"from": "saas:make-com", "to": "saas:zapier", "kind": "alternative_to", "strength": 84, "why": "Peer tool in workflow automation platforms."}
+{"from": "saas:n8n-cloud", "to": "saas:zapier", "kind": "alternative_to", "strength": 84, "why": "Peer tool in workflow automation platforms."}
+{"from": "saas:n8n-cloud", "to": "saas:make-com", "kind": "alternative_to", "strength": 84, "why": "Peer tool in workflow automation platforms."}
+{"from": "saas:notion", "to": "saas:airtable", "kind": "alternative_to", "strength": 84, "why": "Peer tool in team docs and project tools."}
+{"from": "saas:notion", "to": "saas:linear", "kind": "alternative_to", "strength": 84, "why": "Peer tool in team docs and project tools."}
+{"from": "saas:airtable", "to": "saas:linear", "kind": "alternative_to", "strength": 84, "why": "Peer tool in team docs and project tools."}
+{"from": "saas:airtable", "to": "saas:notion", "kind": "alternative_to", "strength": 84, "why": "Peer tool in team docs and project tools."}
+{"from": "saas:linear", "to": "saas:notion", "kind": "alternative_to", "strength": 84, "why": "Peer tool in team docs and project tools."}
+{"from": "saas:linear", "to": "saas:airtable", "kind": "alternative_to", "strength": 84, "why": "Peer tool in team docs and project tools."}
+{"from": "osssaas:calcom", "to": "saas:calendly", "kind": "alternative_to", "strength": 88, "why": "Self-hosted open-source alternative to commercial SaaS."}
+{"from": "osssaas:plausible", "to": "saas:hubspot", "kind": "alternative_to", "strength": 88, "why": "Self-hosted open-source alternative to commercial SaaS."}
+{"from": "osssaas:umami", "to": "osssaas:plausible", "kind": "alternative_to", "strength": 88, "why": "Self-hosted open-source alternative to commercial SaaS."}
+{"from": "osssaas:posthog", "to": "osssaas:plausible", "kind": "alternative_to", "strength": 88, "why": "Self-hosted open-source alternative to commercial SaaS."}
+{"from": "osssaas:plane", "to": "saas:linear", "kind": "alternative_to", "strength": 88, "why": "Self-hosted open-source alternative to commercial SaaS."}
+{"from": "osssaas:twenty-crm", "to": "saas:hubspot", "kind": "alternative_to", "strength": 88, "why": "Self-hosted open-source alternative to commercial SaaS."}
+{"from": "osssaas:erpnext", "to": "saas:quickbooks", "kind": "alternative_to", "strength": 88, "why": "Self-hosted open-source alternative to commercial SaaS."}
+{"from": "osssaas:medusa", "to": "saas:shopify", "kind": "alternative_to", "strength": 88, "why": "Self-hosted open-source alternative to commercial SaaS."}
+{"from": "osssaas:ghost", "to": "saas:beehiiv", "kind": "alternative_to", "strength": 88, "why": "Self-hosted open-source alternative to commercial SaaS."}
+{"from": "osssaas:listmonk", "to": "saas:kit-convertkit", "kind": "alternative_to", "strength": 88, "why": "Self-hosted open-source alternative to commercial SaaS."}
+{"from": "osssaas:chatwoot", "to": "saas:intercom", "kind": "alternative_to", "strength": 88, "why": "Self-hosted open-source alternative to commercial SaaS."}
+{"from": "osssaas:activepieces", "to": "saas:zapier", "kind": "alternative_to", "strength": 88, "why": "Self-hosted open-source alternative to commercial SaaS."}
+{"from": "osssaas:pocketbase", "to": "osssaas:supabase", "kind": "alternative_to", "strength": 88, "why": "Self-hosted open-source alternative to commercial SaaS."}
+{"from": "osssaas:coolify", "to": "osssaas:dokploy", "kind": "alternative_to", "strength": 88, "why": "Self-hosted open-source alternative to commercial SaaS."}
+{"from": "osssaas:dokploy", "to": "osssaas:coolify", "kind": "alternative_to", "strength": 88, "why": "Self-hosted open-source alternative to commercial SaaS."}
+{"from": "osssaas:lago", "to": "saas:stripe", "kind": "alternative_to", "strength": 88, "why": "Self-hosted open-source alternative to commercial SaaS."}
+{"from": "osssaas:invoice-ninja", "to": "saas:freshbooks", "kind": "alternative_to", "strength": 88, "why": "Self-hosted open-source alternative to commercial SaaS."}
+{"from": "osssaas:documenso", "to": "saas:clio", "kind": "alternative_to", "strength": 88, "why": "Self-hosted open-source alternative to commercial SaaS."}
+{"from": "osssaas:formbricks", "to": "saas:intercom", "kind": "alternative_to", "strength": 88, "why": "Self-hosted open-source alternative to commercial SaaS."}
+{"from": "osssaas:nocodb", "to": "saas:airtable", "kind": "alternative_to", "strength": 88, "why": "Self-hosted open-source alternative to commercial SaaS."}
+{"from": "osssaas:trigger-dev", "to": "sys:temporal", "kind": "alternative_to", "strength": 88, "why": "Self-hosted open-source alternative to commercial SaaS."}
+{"from": "osssaas:infisical", "to": "osssaas:zitadel", "kind": "alternative_to", "strength": 88, "why": "Self-hosted open-source alternative to commercial SaaS."}
+{"from": "osssaas:zitadel", "to": "osssaas:infisical", "kind": "alternative_to", "strength": 88, "why": "Self-hosted open-source alternative to commercial SaaS."}
+{"from": "osssaas:signoz", "to": "osssaas:posthog", "kind": "alternative_to", "strength": 88, "why": "Self-hosted open-source alternative to commercial SaaS."}
+{"from": "osssaas:penpot", "to": "saas:notion", "kind": "alternative_to", "strength": 88, "why": "Self-hosted open-source alternative to commercial SaaS."}
+{"from": "osssaas:outline", "to": "saas:notion", "kind": "alternative_to", "strength": 88, "why": "Self-hosted open-source alternative to commercial SaaS."}
 {"from": "math:lean4", "to": "math:mathlib4", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in formal proof assistants and lean 4."}
 {"from": "math:mathlib4", "to": "math:lean-fro", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in formal proof assistants and lean 4."}
 {"from": "math:lean-fro", "to": "math:carleson-lean", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in formal proof assistants and lean 4."}
