@@ -1,17 +1,17 @@
 # Teleion Flagship Public Intel Feed
 
-Structured public knowledge graph feed (`graph/items.jsonl` and `graph/connections.jsonl`) indexing **1029 public bits** and **1150 typed connections** across five flagship public research and open-source domains:
+Structured public knowledge graph feed (`graph/items.jsonl` and `graph/connections.jsonl`) indexing **2958 public bits** and **3906 typed connections** across flagship public research, reusable code nodes, and open-source directories:
 
-- **PACER Adaptive Architecture**: reference specs, configuration grids, Way A / Way B / Hybrid modules, ACH safety verifier, and Q4-I2-DP micro-benchmark.
-- **PIU-Bench and Bad Investigator**: public archive counts, red-team score replay tables, BM25 and TF-IDF retrieval baselines, MatrixBench 5-Axis Harbor, and Evaluation Evidence Kit skills.
-- **Migrant Worker Protection and DueCare**: 123 statutory migrant-worker protection rules (with English, Spanish, and Tagalog query variations), JEV and JED counter-trafficking benchmark tables, DueCare Research evaluation counts, and DueCare Journey Android.
-- **OSS Red-Teaming and AI Agent Security**: curated guardrails, prompt-injection detectors, LLM evaluation harnesses, 64 preconfigured Harmony Harness task agent bundles, deterministic loop-fence primitives, and public Kaggle security benchmarks.
-- **Open Datasets, Funding Programs, and AI Tool Directories**: 18 open engineering and safety Parquet/JSON datasets, 7 empirical telemetry files, startup cloud credit programs, posted federal grants, and curated AI developer tool catalogs.
+- **TAEDRI Code Graph, Universal Node Graph & Reusable Code Nodes**: 23 atomic TAEDRI Python primitives, 70 core TaedriCodeGraph modules, compiler-admitted UNG nodepacks (`nodepack-registry` and `nodepacker`), BrowserGraph, Interrogation Compiler, Polymodal 5W1H Ideation Graph Engine, and 30 novel standalone zero-dependency / numpy-only algorithm and agent tools (`bbstep`, `polyakstep`, `gapservo`, `backcheck`, `bootweight`, `indextune`, `bm25lite`, `codemap`, `cot-contracts`, `toolloop`, etc.).
+- **Open Harness Hub Composable Agent Components**: 855 public YAML specifications covering model adapters, harness tools, pipeline processors, design patterns and anti-patterns, domain classifier rule packs, evaluation benchmarks, rubrics, composable review harnesses, synthetic datasets, and domain knowledge packs.
+- **Authoritative Public Information Locations & Capability Patterns**: 240 curated official primary documentation hubs (NLM, CDC, FDA, NIST, OSHA, IRS, AWS, Google Cloud, Microsoft, Kubernetes, Model Context Protocol, OpenTelemetry, W3C, Schema.org, Stripe, GitHub), 9 ranked starting places, and 152 structured domain capability-action JSON pattern catalogs from `common-capability-actions`.
+- **AI Developer, Image API, Inference Engine & Creative AI Directories**: 92 AI agent tools, 41 AI image generation APIs across 7 pricing tiers, 33 LLM inference engines, 19 commit-pinned upstream agent skills, startup cloud credit programs, posted federal grants, and 340+ creative AI / 3D / shader / audio repositories.
+- **PACER, PIU-Bench, Migrant Worker Protection (DueCare) & OSS Red-Teaming**: PACER reference architecture and grids, PIU-Bench and Bad Investigator public archive counts and replay tables, 123 statutory migrant-worker protection rules (English, Spanish, Tagalog), JEV/JED counter-trafficking benchmarks, 64 Harmony Harness agent bundles, and 18 open Parquet/JSON engineering and safety datasets.
 
 ## Contents
 
-- `graph/items.jsonl`: 1029 JSONL bits in Teleion Intel Format 2 (`title`, `text`, `link`, `kind`, `topic`, `level`, `at`, `short`, `categories`, `labels`, `other_names`, `asked_as`, `in_languages`, `attributes`, `connections`).
-- `graph/connections.jsonl`: 1150 typed graph edges (`belongs_to`, `related_to`).
+- `graph/items.jsonl`: 2958 JSONL bits in Teleion Intel Format 2 (`title`, `text`, `link`, `kind`, `topic`, `level`, `at`, `short`, `categories`, `labels`, `other_names`, `asked_as`, `in_languages`, `attributes`, `connections`).
+- `graph/connections.jsonl`: 3906 typed graph edges (`belongs_to`, `related_to`).
 - `MANIFEST.json`: SHA-256 digests and per-kind / per-topic counts.
 - `verify.py`: zero-dependency offline integrity check.
 
@@ -19,22 +19,29 @@ Structured public knowledge graph feed (`graph/items.jsonl` and `graph/connectio
 
 | Kind | Count |
 |---|---:|
-| `tool` | 628 |
+| `tool` | 1234 |
+| `reference` | 310 |
+| `code` | 243 |
+| `configuration` | 234 |
+| `list` | 169 |
 | `rule` | 123 |
-| `skill` | 67 |
+| `skill` | 99 |
+| `module` | 67 |
+| `benchmark` | 65 |
+| `guide` | 60 |
+| `dataset` | 57 |
+| `specification` | 55 |
 | `program` | 54 |
+| `api` | 41 |
 | `paper` | 34 |
 | `repository` | 30 |
 | `fact` | 27 |
+| `to_do` | 20 |
 | `measurement` | 19 |
-| `dataset` | 18 |
-| `to_do` | 11 |
-| `configuration` | 6 |
-| `guide` | 4 |
-| `architecture` | 4 |
+| `search_system` | 9 |
+| `architecture` | 5 |
 | `competition` | 2 |
 | `test_set` | 1 |
-| `list` | 1 |
 
 ## Verify Offline
 
