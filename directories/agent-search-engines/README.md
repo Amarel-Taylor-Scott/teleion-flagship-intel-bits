@@ -19,6 +19,7 @@ python3 main.py locales
 python3 main.py list --quadrant regional_locale
 python3 main.py list --locale ja-JP
 python3 main.py plan "migrant worker recruitment regulations" --locales en-US,tl-PH,id-ID,es-419
+python3 live_multilingual_probe.py "deterministic simulation" --locales en-US,de-DE,es-419
 python3 test_directory.py
 ```
 

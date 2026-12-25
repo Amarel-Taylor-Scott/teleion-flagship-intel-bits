@@ -14,13 +14,20 @@ FORBIDDEN_INDUSTRY = ('realestate', 'mortgage', 'fintech', 'hospitality', 'ecomm
 
 
 def test_zero_hardcoded_values_ast_gate() -> None:
-    tree = ast.parse((ROOT / 'query_planner.py').read_text(encoding='utf-8'))
-    bad = []
-    for node in ast.walk(tree):
-        if isinstance(node, ast.Constant) and isinstance(node.value, (int, float)) and not isinstance(node.value, bool):
-            if node.value not in ALLOWED_NUMERIC_IDENTITIES:
-                bad.append((getattr(node, 'lineno', 0), node.value))
-    assert not bad, f'Hardcoded magic numbers in query_planner.py: {bad}'
+    for fname in ('query_planner.py', 'live_multilingual_probe.py'):
+        tree = ast.parse((ROOT / fname).read_text(encoding='utf-8'))
+        bad = []
+        for node in ast.walk(tree):
+            if isinstance(node, ast.Constant) and isinstance(node.value, (int, float)) and not isinstance(node.value, bool):
+                if node.value not in ALLOWED_NUMERIC_IDENTITIES:
+                    bad.append((getattr(node, 'lineno', 0), node.value))
+        assert not bad, f'Hardcoded magic numbers in {fname}: {bad}'
+
+
+def test_live_probe_module_imports_cleanly() -> None:
+    import live_multilingual_probe as lmp
+
+    assert callable(getattr(lmp, 'run_live_probe', None))
 
 
 def test_domain_agnostic_naming_gate() -> None:
@@ -48,6 +55,7 @@ def test_catalog_and_4_quadrant_multilingual_plan() -> None:
 
 if __name__ == '__main__':
     test_zero_hardcoded_values_ast_gate()
+    test_live_probe_module_imports_cleanly()
     test_domain_agnostic_naming_gate()
     test_catalog_and_4_quadrant_multilingual_plan()
     print('ALL AGENT SEARCH ENGINES DIRECTORY TESTS PASSED!')

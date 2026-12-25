@@ -1,6 +1,6 @@
 {
-  "grid_id": "realtime-source-harvester-grid-v2",
-  "generation": 2,
+  "grid_id": "realtime-source-harvester-grid-v3",
+  "generation": 3,
   "axes": {
     "http_timeout_seconds": {"kind": "integer_range", "low": 5, "high": 60, "default": 15},
     "max_items_per_endpoint": {"kind": "integer_range", "low": 1, "high": 100, "default": 24},
@@ -63,7 +63,7 @@
     ],
     "social_page_hosts_for_post_kind": ["facebook.com"],
     "forbidden_social_path_fragments": ["/groups/", "/comment", "/photo", "/share/", "profile.php?id="],
-    "user_agent": "TeleionIntelSourceHarvester/2.0 (+https://intel.teleionlabs.com/work.txt)"
+    "user_agent": "TeleionIntelSourceHarvester/3.0 (+https://intel.teleionlabs.com/work.txt)"
   },
   "endpoints": [
     {
@@ -240,6 +240,78 @@
       "categories": ["research_and_science", "machine_learning"],
       "labels": ["near-realtime", "arxiv", "research-paper"],
       "max_items": 8
+    },
+    {
+      "endpoint_id": "lobsters-systems-rust",
+      "adapter": "json_api_feed",
+      "url": "https://lobste.rs/t/rust.json",
+      "items_path": "",
+      "title_field": "title",
+      "title_prefix": "Lobsters Rust: ",
+      "link_field": "url",
+      "summary_field": "title",
+      "extra_fields": ["score", "comment_count", "short_id_url"],
+      "date_field": "created_at",
+      "summary_prefix": "Curated systems engineering find on Lobste.rs (rust tag)",
+      "topic": "indie systems engineering",
+      "kind": "article",
+      "categories": ["development", "code", "tools"],
+      "labels": ["near-realtime", "lobsters", "rust", "systems-engineering"],
+      "max_items": 8
+    },
+    {
+      "endpoint_id": "lobsters-databases",
+      "adapter": "json_api_feed",
+      "url": "https://lobste.rs/t/databases.json",
+      "items_path": "",
+      "title_field": "title",
+      "title_prefix": "Lobsters Databases: ",
+      "link_field": "url",
+      "summary_field": "title",
+      "extra_fields": ["score", "comment_count", "short_id_url"],
+      "date_field": "created_at",
+      "summary_prefix": "Curated database internals find on Lobste.rs (databases tag)",
+      "topic": "indie systems engineering",
+      "kind": "article",
+      "categories": ["databases", "development"],
+      "labels": ["near-realtime", "lobsters", "databases"],
+      "max_items": 8
+    },
+    {
+      "endpoint_id": "openalex-multilingual-es",
+      "adapter": "json_api_feed",
+      "url": "https://api.openalex.org/works?search=artificial+intelligence+agents&filter=language:es,is_oa:true&sort=cited_by_count:desc&per-page=6",
+      "items_path": "results",
+      "title_field": "display_name",
+      "title_prefix": "OpenAlex (ES): ",
+      "link_field": "id",
+      "summary_field": "display_name",
+      "extra_fields": ["publication_year", "cited_by_count", "doi"],
+      "date_field": "publication_date",
+      "summary_prefix": "Open-access Spanish scholarly work indexed on OpenAlex",
+      "topic": "multilingual scholarly discovery",
+      "kind": "paper",
+      "categories": ["research_and_science", "web_search"],
+      "labels": ["near-realtime", "openalex", "multilingual", "es"],
+      "max_items": 6
+    },
+    {
+      "endpoint_id": "openalex-multilingual-de",
+      "adapter": "json_api_feed",
+      "url": "https://api.openalex.org/works?search=distributed+systems+simulation&filter=language:de,is_oa:true&sort=cited_by_count:desc&per-page=6",
+      "items_path": "results",
+      "title_field": "display_name",
+      "title_prefix": "OpenAlex (DE): ",
+      "link_field": "id",
+      "summary_field": "display_name",
+      "extra_fields": ["publication_year", "cited_by_count", "doi"],
+      "date_field": "publication_date",
+      "summary_prefix": "Open-access German scholarly work indexed on OpenAlex",
+      "topic": "multilingual scholarly discovery",
+      "kind": "paper",
+      "categories": ["research_and_science", "web_search"],
+      "labels": ["near-realtime", "openalex", "multilingual", "de"],
+      "max_items": 6
     },
     {
       "endpoint_id": "official-x-v2-template",

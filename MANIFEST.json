@@ -1,47 +1,48 @@
 {
-  "generated_utc": "2026-12-25T21:32:50Z",
-  "items_count": 8222,
+  "generated_utc": "2026-12-25T21:45:48Z",
+  "items_count": 9207,
   "shard_max_items": 1990,
   "shards": [
     {
       "file": "graph/items.jsonl",
       "count": 1990,
-      "sha256": "b7c300edae4223fe8795c19e060ef3ea205f6ab92914b0f33010d629a4d5c066",
+      "sha256": "315e3fa20059d419d8e8d758bcbe2c2208db4f9b4e085b91f0c461f39fc65549",
       "raw_url": "https://raw.githubusercontent.com/Amarel-Taylor-Scott/teleion-flagship-intel-bits/main/graph/items.jsonl"
     },
     {
       "file": "graph/part-02.jsonl",
       "count": 1990,
-      "sha256": "e957edd9708526c84e0a7900a6653610ef9624c85e9f648583d67a425d6bfd0d",
+      "sha256": "3d0ef9796114c9690e196927443341043ebb8181762472df4ff26bc2a6e7c05b",
       "raw_url": "https://raw.githubusercontent.com/Amarel-Taylor-Scott/teleion-flagship-intel-bits/main/graph/part-02.jsonl"
     },
     {
       "file": "graph/part-03.jsonl",
       "count": 1990,
-      "sha256": "5573bc9b951e6860c129bc7a00b8dd1c4b58c884075d665323d8faf7b1663a6d",
+      "sha256": "749978d5ba24c017f467ab40b2c91ffe2ad59251109074c35c5f9e0bc4b4f9d7",
       "raw_url": "https://raw.githubusercontent.com/Amarel-Taylor-Scott/teleion-flagship-intel-bits/main/graph/part-03.jsonl"
     },
     {
       "file": "graph/part-04.jsonl",
       "count": 1990,
-      "sha256": "98bcb5b34fd0cb441becb58f685ba0306f5e0e96a835b5b0647cd2d5bbe645bc",
+      "sha256": "be37f9434bdc59232eacacc7b8e8f556e565607f563d495312e2820c3399dcc2",
       "raw_url": "https://raw.githubusercontent.com/Amarel-Taylor-Scott/teleion-flagship-intel-bits/main/graph/part-04.jsonl"
     },
     {
       "file": "graph/part-05.jsonl",
-      "count": 262,
-      "sha256": "67f8f0fb9b90266cf1b9f95e444cb3b3a10210605b5cafc336aec63c79861c96",
+      "count": 1247,
+      "sha256": "c58a62b63adbbd9e89dfa0ac06f338db7320231ab61f4fc6bed361953bbbe4f8",
       "raw_url": "https://raw.githubusercontent.com/Amarel-Taylor-Scott/teleion-flagship-intel-bits/main/graph/part-05.jsonl"
     }
   ],
-  "connections_count": 10675,
+  "connections_count": 12572,
   "filtered_out": 12,
-  "items_sha256": "b7c300edae4223fe8795c19e060ef3ea205f6ab92914b0f33010d629a4d5c066",
-  "connections_sha256": "8709289e2600b58786437acb1dae145c83684b77bc0f4d0a46e2f87805ef2d51",
+  "items_sha256": "315e3fa20059d419d8e8d758bcbe2c2208db4f9b4e085b91f0c461f39fc65549",
+  "connections_sha256": "28bc4e754c47c7525c9717d6023eb97533081ed2e3fa2d79ba8b4e0b6ac3528d",
   "kinds": {
-    "tool": 2516,
+    "tool": 2621,
     "reference": 1141,
-    "code": 709,
+    "code": 886,
+    "repository": 581,
     "configuration": 532,
     "official_page": 461,
     "architecture": 344,
@@ -53,22 +54,22 @@
     "search_system": 156,
     "api": 152,
     "texture": 149,
+    "paper": 131,
     "specification": 121,
     "skill": 99,
     "mcp_server": 96,
+    "article": 84,
     "program": 70,
-    "paper": 67,
     "module": 67,
     "benchmark": 65,
-    "to_do": 62,
+    "to_do": 64,
     "release": 58,
     "recall": 50,
-    "repository": 36,
     "competition": 32,
     "standard": 32,
     "market": 31,
+    "measurement": 27,
     "fact": 27,
-    "measurement": 19,
     "game": 2,
     "test_set": 1
   },
@@ -92,12 +93,12 @@
     "open harness hub rule packs": 119,
     "open harness hub rubrics": 116,
     "cisa kev security advisories": 110,
+    "rust novel systems crates": 107,
     "open harness hub harnesses": 106,
     "hugging face open models": 100,
     "Model Context Protocol servers": 98,
     "AI agent tools and frameworks": 92,
-    "hugging face open datasets": 80,
-    "rust crates ecosystem": 80
+    "f-droid open-source mobile apps": 80
   },
   "in_languages_counts": {
     "es": 444,
