@@ -1,9 +1,10 @@
 # Teleion Flagship Public Intel Feed
 
-Structured public knowledge graph feed indexing **27831 verified public bits** and **24760 typed connections** across sharded JSONL files (each strictly `<= 2,000` bits per [intel.teleionlabs.com/hosting](https://intel.teleionlabs.com/hosting)), bundled with our **Agent Bit Playbook** (`AGENT_BIT_PLAYBOOK.md`) and **Near-Real-Time Source Harvester** (`tools/harvester/`).
+Structured public knowledge graph feed indexing **27834 verified public bits** and **24764 typed connections** across sharded JSONL files (each strictly `<= 2,000` bits per [intel.teleionlabs.com/hosting](https://intel.teleionlabs.com/hosting)), bundled with our **Agent Bit Playbook** (`AGENT_BIT_PLAYBOOK.md`) and **Near-Real-Time Source Harvester** (`tools/harvester/`).
 
 ## Quick Start for People and Agents
 
+- Read [ROUTING_AND_SCHEMA_SPEC.md](ROUTING_AND_SCHEMA_SPEC.md) for the multi-layer routing architecture (`deterministic_tool -> micro_model -> intermediary_model -> frontier_model`), proposed schema (`solves`, `escalates_to`, `fallback_for`, `fails_when`, `verified_by`, `improves_on`), and tenant-isolated preference overlays (`tools/routing_engine/`).
 - Read [AGENT_BIT_PLAYBOOK.md](AGENT_BIT_PLAYBOOK.md) for step-by-step instructions to search, acquire, harvest, vary, and upload bits via MCP (`https://intel.teleionlabs.com/mcp`), plain HTTPS JSON (`items.json`, `wanted.json`, `schema.json`), private-only `intel_local.py`, `POST /bits`, or self-hosted `POST /feeds`.
 - Run the zero-dependency, configuration-grid-governed harvester (`tools/harvester/near_realtime_bit_harvester.py` + `harvester_grid.json`) to pull near-real-time updates from GitHub Releases Atom feeds, Hacker News, arXiv, public directories, official X API v2 (`X_BEARER_TOKEN`), and public Facebook Pages (`kind: "post"` per `work.txt`).
 
@@ -24,29 +25,29 @@ Structured public knowledge graph feed indexing **27831 verified public bits** a
 
 | Shard File | Bit Count | SHA-256 Prefix |
 |---|---:|---|
-| `graph/items.jsonl` | 1990 | `09c972ed5bc97e98...` |
-| `graph/part-02.jsonl` | 1990 | `67e96745152915d7...` |
-| `graph/part-03.jsonl` | 1990 | `950f0d6cd6743050...` |
-| `graph/part-04.jsonl` | 1990 | `8746365e43f2d416...` |
-| `graph/part-05.jsonl` | 1990 | `0cd35a447e8ed26d...` |
-| `graph/part-06.jsonl` | 1990 | `be75b050085a74ef...` |
-| `graph/part-07.jsonl` | 1990 | `cbed191765617890...` |
-| `graph/part-08.jsonl` | 1990 | `852a5ad9cc16597c...` |
-| `graph/part-09.jsonl` | 1990 | `384c93db5ab29df6...` |
-| `graph/part-10.jsonl` | 1990 | `203d1ce52a0ed868...` |
-| `graph/part-11.jsonl` | 1990 | `eb676a57366e5291...` |
-| `graph/part-12.jsonl` | 1990 | `ecdd1177ef9bbb0c...` |
-| `graph/part-13.jsonl` | 1990 | `a575f192e8323a46...` |
-| `graph/part-14.jsonl` | 1961 | `7085d6073f1ea383...` |
+| `graph/items.jsonl` | 1990 | `28be35ab6e85d667...` |
+| `graph/part-02.jsonl` | 1990 | `1fc13401c2986f79...` |
+| `graph/part-03.jsonl` | 1990 | `4d384b25ee59daf1...` |
+| `graph/part-04.jsonl` | 1990 | `f0d161999b37d8f5...` |
+| `graph/part-05.jsonl` | 1990 | `43c9f33b6e97fa8a...` |
+| `graph/part-06.jsonl` | 1990 | `2d934b9954656228...` |
+| `graph/part-07.jsonl` | 1990 | `e27e0b27a355b0b5...` |
+| `graph/part-08.jsonl` | 1990 | `ad26c1ca80c0f5b7...` |
+| `graph/part-09.jsonl` | 1990 | `e42822bdfd9128f5...` |
+| `graph/part-10.jsonl` | 1990 | `4dbdeaeab2a3bd1f...` |
+| `graph/part-11.jsonl` | 1990 | `0f94112cfb3513c1...` |
+| `graph/part-12.jsonl` | 1990 | `c32e72dd892c8daa...` |
+| `graph/part-13.jsonl` | 1990 | `fa13f152a731b71c...` |
+| `graph/part-14.jsonl` | 1964 | `69886874a0ee94b0...` |
 
 ## Counts by Kind
 
 | Kind | Count |
 |---|---:|
-| `tool` | 6821 |
+| `tool` | 6822 |
 | `rule` | 3947 |
 | `code` | 3407 |
-| `documentation` | 2059 |
+| `documentation` | 2060 |
 | `repository` | 1713 |
 | `paper` | 1392 |
 | `dataset` | 1160 |
@@ -61,7 +62,7 @@ Structured public knowledge graph feed indexing **27831 verified public bits** a
 | `guide` | 275 |
 | `article` | 256 |
 | `list` | 193 |
-| `benchmark` | 170 |
+| `benchmark` | 171 |
 | `note` | 168 |
 | `search_system` | 156 |
 | `api` | 152 |
@@ -88,6 +89,7 @@ python3 verify.py
 python3 tools/harvester/test_harvester_conformance.py
 python3 tools/bit_factory/test_factory_conformance.py
 python3 tools/retrieval_bench/test_bench_conformance.py
+python3 tools/routing_engine/test_router_conformance.py
 python3 directories/agent-search-engines/test_directory.py
 ```
 

@@ -21,6 +21,10 @@
 {"from": "todo:agent:expand-harvester-grid-with-pypi-npm-socrata", "to": "config:near-realtime-harvester-grid", "kind": "about", "strength": 90, "why": "Action item linked to playbook guide or tool."}
 {"from": "todo:agent:enrich-top-100-code-nodes-with-examples", "to": "playbook:intel:agent-prompt-templates", "kind": "about", "strength": 90, "why": "Action item linked to playbook guide or tool."}
 {"from": "todo:agent:publish-local-private-intel-starter-guide", "to": "playbook:intel:private-local-mcp-intel-local", "kind": "about", "strength": 90, "why": "Action item linked to playbook guide or tool."}
+{"from": "routing:spec:multilayer-preference-architecture", "to": "routing:tool:preference-router", "kind": "verified_by", "strength": 95, "why": "Implemented and conformance-tested in tools/routing_engine/preference_router.py."}
+{"from": "routing:tool:preference-router", "to": "routing:spec:multilayer-preference-architecture", "kind": "belongs_to", "strength": 95, "why": "Reference implementation of ROUTING_AND_SCHEMA_SPEC.md."}
+{"from": "routing:tool:preference-router", "to": "sit:ai-bot-cost-runaway-guard", "kind": "solves", "strength": 92, "why": "Prevents hosted LLM spend spikes by routing deterministic layers first under tenant cost bands."}
+{"from": "bench:tool:eval-intel-retrieval-60q", "to": "routing:tool:preference-router", "kind": "verified_by", "strength": 90, "why": "Measures empirical Top-1 retrieval confidence for routing feedback loops."}
 {"from": "saas:quickbooks", "to": "saas:xero", "kind": "alternative_to", "strength": 84, "why": "Peer tool in smb accounting and payroll software."}
 {"from": "saas:quickbooks", "to": "saas:wave", "kind": "alternative_to", "strength": 84, "why": "Peer tool in smb accounting and payroll software."}
 {"from": "saas:xero", "to": "saas:wave", "kind": "alternative_to", "strength": 84, "why": "Peer tool in smb accounting and payroll software."}

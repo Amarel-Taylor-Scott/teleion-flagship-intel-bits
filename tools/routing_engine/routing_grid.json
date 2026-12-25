@@ -1,0 +1,89 @@
+{
+  "grid_id": "preference-multilayer-router-grid-v1",
+  "generation": 1,
+  "axes": {
+    "usable_confidence_floor": {"kind": "integer_range", "low": 50, "high": 95, "default": 70},
+    "max_escalation_hops": {"kind": "integer_range", "low": 1, "high": 6, "default": 4},
+    "max_candidates_returned": {"kind": "integer_range", "low": 1, "high": 20, "default": 5},
+    "score_ceiling": {"kind": "integer_range", "low": 100, "high": 100, "default": 100},
+    "verified_bonus": {"kind": "integer_range", "low": 0, "high": 25, "default": 10},
+    "solves_bonus": {"kind": "integer_range", "low": 0, "high": 30, "default": 15},
+    "failure_penalty": {"kind": "integer_range", "low": 0, "high": 50, "default": 25},
+    "preference_axis_bonus": {"kind": "integer_range", "low": 0, "high": 20, "default": 8},
+    "deterministic_bonus": {"kind": "integer_range", "low": 0, "high": 25, "default": 12},
+    "offline_mismatch_penalty": {"kind": "integer_range", "low": 0, "high": 100, "default": 100}
+  },
+  "active_cell": {
+    "usable_confidence_floor": 70,
+    "max_escalation_hops": 4,
+    "max_candidates_returned": 5,
+    "score_ceiling": 100,
+    "verified_bonus": 10,
+    "solves_bonus": 15,
+    "failure_penalty": 45,
+    "preference_axis_bonus": 8,
+    "deterministic_bonus": 12,
+    "offline_mismatch_penalty": 100
+  },
+  "layer_order": [
+    "deterministic_tool",
+    "micro_model",
+    "intermediary_model",
+    "frontier_model",
+    "human_gate"
+  ],
+  "cost_band_rank": {
+    "zero_dollar": 0,
+    "sub_cent": 1,
+    "standard": 2,
+    "heavy": 3
+  },
+  "latency_band_rank": {
+    "sub_10ms": 0,
+    "sub_100ms": 1,
+    "sub_1s": 2,
+    "multi_second": 3
+  },
+  "default_tenant_profiles": {
+    "speed_first_smb": {
+      "tenant_scope": "private_overlay_only",
+      "usable_confidence_floor": 70,
+      "max_cost_band": "sub_cent",
+      "max_latency_band": "sub_1s",
+      "require_offline": false,
+      "prefer_deterministic_first": true,
+      "priority_axes": ["speed", "low_cost", "plain_language"],
+      "learned_node_boosts": {}
+    },
+    "zero_dollar_offline": {
+      "tenant_scope": "private_overlay_only",
+      "usable_confidence_floor": 70,
+      "max_cost_band": "zero_dollar",
+      "max_latency_band": "sub_100ms",
+      "require_offline": true,
+      "prefer_deterministic_first": true,
+      "priority_axes": ["offline_privacy", "low_cost", "speed"],
+      "learned_node_boosts": {}
+    },
+    "formal_verification_strict": {
+      "tenant_scope": "private_overlay_only",
+      "usable_confidence_floor": 85,
+      "max_cost_band": "standard",
+      "max_latency_band": "multi_second",
+      "require_offline": false,
+      "prefer_deterministic_first": true,
+      "priority_axes": ["formal_proof", "reproducibility"],
+      "learned_node_boosts": {}
+    },
+    "deep_research_balanced": {
+      "tenant_scope": "private_overlay_only",
+      "usable_confidence_floor": 75,
+      "max_cost_band": "standard",
+      "max_latency_band": "multi_second",
+      "require_offline": false,
+      "prefer_deterministic_first": false,
+      "priority_axes": ["depth", "multilingual", "citations"],
+      "learned_node_boosts": {}
+    }
+  }
+}

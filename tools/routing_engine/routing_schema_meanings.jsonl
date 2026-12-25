@@ -1,0 +1,13 @@
+{"what": "connection_kind", "name": "solves", "meaning": "fixes or answers this problem or situation"}
+{"what": "connection_kind", "name": "escalates_to", "meaning": "hands off to a stronger or costlier layer when confidence is below threshold"}
+{"what": "connection_kind", "name": "fallback_for", "meaning": "takes over when the primary tool or source is offline or unavailable"}
+{"what": "connection_kind", "name": "fails_when", "meaning": "names a tested failure condition or dead end"}
+{"what": "connection_kind", "name": "verified_by", "meaning": "backed by a measured test, benchmark, or formal proof"}
+{"what": "connection_kind", "name": "improves_on", "meaning": "measured improvement over an older method or baseline"}
+{"what": "attribute", "name": "execution_layer", "meaning": "which compute tier runs it: tool, micro model, intermediary, frontier, or human", "value_type": "text"}
+{"what": "attribute", "name": "determinism", "meaning": "whether repeated runs give the same output or vary", "value_type": "text"}
+{"what": "attribute", "name": "cost_band", "meaning": "typical money cost per call: zero dollar, sub cent, standard, or heavy", "value_type": "text"}
+{"what": "attribute", "name": "latency_band", "meaning": "typical wall-clock speed: sub 10ms, sub 100ms, sub 1s, or multi second", "value_type": "text"}
+{"what": "attribute", "name": "offline_capable", "meaning": "whether it runs locally without internet access", "value_type": "yes_no"}
+{"what": "attribute", "name": "improves_via", "meaning": "how it gets better: static, benchmark eval, grid auto expand, or feedback loop", "value_type": "text"}
+{"what": "attribute", "name": "preference_axes", "meaning": "user preference goals this node serves, such as speed, low cost, or privacy", "value_type": "text"}
