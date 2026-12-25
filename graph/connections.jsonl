@@ -21,6 +21,699 @@
 {"from": "todo:agent:expand-harvester-grid-with-pypi-npm-socrata", "to": "config:near-realtime-harvester-grid", "kind": "about", "strength": 90, "why": "Action item linked to playbook guide or tool."}
 {"from": "todo:agent:enrich-top-100-code-nodes-with-examples", "to": "playbook:intel:agent-prompt-templates", "kind": "about", "strength": 90, "why": "Action item linked to playbook guide or tool."}
 {"from": "todo:agent:publish-local-private-intel-starter-guide", "to": "playbook:intel:private-local-mcp-intel-local", "kind": "about", "strength": 90, "why": "Action item linked to playbook guide or tool."}
+{"from": "searchdir:eng:mojeek", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:mojeek", "to": "searchdir:eng:marginalia", "kind": "alternative_to", "strength": 82, "why": "Alternative independent web search engine."}
+{"from": "searchdir:eng:mojeek", "to": "searchdir:eng:brave-search", "kind": "alternative_to", "strength": 82, "why": "Alternative independent web search engine."}
+{"from": "searchdir:eng:mojeek", "to": "searchdir:eng:searxng", "kind": "alternative_to", "strength": 82, "why": "Alternative independent web search engine."}
+{"from": "searchdir:eng:marginalia", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:marginalia", "to": "searchdir:eng:brave-search", "kind": "alternative_to", "strength": 82, "why": "Alternative independent web search engine."}
+{"from": "searchdir:eng:marginalia", "to": "searchdir:eng:searxng", "kind": "alternative_to", "strength": 82, "why": "Alternative independent web search engine."}
+{"from": "searchdir:eng:marginalia", "to": "searchdir:eng:stract", "kind": "alternative_to", "strength": 82, "why": "Alternative independent web search engine."}
+{"from": "searchdir:eng:brave-search", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:brave-search", "to": "searchdir:eng:searxng", "kind": "alternative_to", "strength": 82, "why": "Alternative independent web search engine."}
+{"from": "searchdir:eng:brave-search", "to": "searchdir:eng:stract", "kind": "alternative_to", "strength": 82, "why": "Alternative independent web search engine."}
+{"from": "searchdir:eng:brave-search", "to": "searchdir:eng:yacy", "kind": "alternative_to", "strength": 82, "why": "Alternative independent web search engine."}
+{"from": "searchdir:eng:searxng", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:searxng", "to": "searchdir:eng:stract", "kind": "alternative_to", "strength": 82, "why": "Alternative independent web search engine."}
+{"from": "searchdir:eng:searxng", "to": "searchdir:eng:yacy", "kind": "alternative_to", "strength": 82, "why": "Alternative independent web search engine."}
+{"from": "searchdir:eng:searxng", "to": "searchdir:eng:wiby", "kind": "alternative_to", "strength": 82, "why": "Alternative independent web search engine."}
+{"from": "searchdir:eng:stract", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:stract", "to": "searchdir:eng:yacy", "kind": "alternative_to", "strength": 82, "why": "Alternative independent web search engine."}
+{"from": "searchdir:eng:stract", "to": "searchdir:eng:wiby", "kind": "alternative_to", "strength": 82, "why": "Alternative independent web search engine."}
+{"from": "searchdir:eng:stract", "to": "searchdir:eng:kagi", "kind": "alternative_to", "strength": 82, "why": "Alternative independent web search engine."}
+{"from": "searchdir:eng:yacy", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:yacy", "to": "searchdir:eng:wiby", "kind": "alternative_to", "strength": 82, "why": "Alternative independent web search engine."}
+{"from": "searchdir:eng:yacy", "to": "searchdir:eng:kagi", "kind": "alternative_to", "strength": 82, "why": "Alternative independent web search engine."}
+{"from": "searchdir:eng:yacy", "to": "searchdir:eng:qwant", "kind": "alternative_to", "strength": 82, "why": "Alternative independent web search engine."}
+{"from": "searchdir:eng:wiby", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:wiby", "to": "searchdir:eng:kagi", "kind": "alternative_to", "strength": 82, "why": "Alternative independent web search engine."}
+{"from": "searchdir:eng:wiby", "to": "searchdir:eng:qwant", "kind": "alternative_to", "strength": 82, "why": "Alternative independent web search engine."}
+{"from": "searchdir:eng:wiby", "to": "searchdir:eng:ecosia", "kind": "alternative_to", "strength": 82, "why": "Alternative independent web search engine."}
+{"from": "searchdir:eng:kagi", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:kagi", "to": "searchdir:eng:qwant", "kind": "alternative_to", "strength": 82, "why": "Alternative independent web search engine."}
+{"from": "searchdir:eng:kagi", "to": "searchdir:eng:ecosia", "kind": "alternative_to", "strength": 82, "why": "Alternative independent web search engine."}
+{"from": "searchdir:eng:kagi", "to": "searchdir:eng:metager", "kind": "alternative_to", "strength": 82, "why": "Alternative independent web search engine."}
+{"from": "searchdir:eng:qwant", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:qwant", "to": "searchdir:eng:ecosia", "kind": "alternative_to", "strength": 82, "why": "Alternative independent web search engine."}
+{"from": "searchdir:eng:qwant", "to": "searchdir:eng:metager", "kind": "alternative_to", "strength": 82, "why": "Alternative independent web search engine."}
+{"from": "searchdir:eng:qwant", "to": "searchdir:eng:swisscows", "kind": "alternative_to", "strength": 82, "why": "Alternative independent web search engine."}
+{"from": "searchdir:eng:ecosia", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:ecosia", "to": "searchdir:eng:metager", "kind": "alternative_to", "strength": 82, "why": "Alternative independent web search engine."}
+{"from": "searchdir:eng:ecosia", "to": "searchdir:eng:swisscows", "kind": "alternative_to", "strength": 82, "why": "Alternative independent web search engine."}
+{"from": "searchdir:eng:ecosia", "to": "searchdir:eng:duckduckgo", "kind": "alternative_to", "strength": 82, "why": "Alternative independent web search engine."}
+{"from": "searchdir:eng:metager", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:metager", "to": "searchdir:eng:swisscows", "kind": "alternative_to", "strength": 82, "why": "Alternative independent web search engine."}
+{"from": "searchdir:eng:metager", "to": "searchdir:eng:duckduckgo", "kind": "alternative_to", "strength": 82, "why": "Alternative independent web search engine."}
+{"from": "searchdir:eng:metager", "to": "searchdir:eng:startpage", "kind": "alternative_to", "strength": 82, "why": "Alternative independent web search engine."}
+{"from": "searchdir:eng:swisscows", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:swisscows", "to": "searchdir:eng:duckduckgo", "kind": "alternative_to", "strength": 82, "why": "Alternative independent web search engine."}
+{"from": "searchdir:eng:swisscows", "to": "searchdir:eng:startpage", "kind": "alternative_to", "strength": 82, "why": "Alternative independent web search engine."}
+{"from": "searchdir:eng:swisscows", "to": "searchdir:eng:yep", "kind": "alternative_to", "strength": 82, "why": "Alternative independent web search engine."}
+{"from": "searchdir:eng:duckduckgo", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:duckduckgo", "to": "searchdir:eng:startpage", "kind": "alternative_to", "strength": 82, "why": "Alternative independent web search engine."}
+{"from": "searchdir:eng:duckduckgo", "to": "searchdir:eng:yep", "kind": "alternative_to", "strength": 82, "why": "Alternative independent web search engine."}
+{"from": "searchdir:eng:duckduckgo", "to": "searchdir:eng:exa-search", "kind": "alternative_to", "strength": 82, "why": "Alternative independent web search engine."}
+{"from": "searchdir:eng:startpage", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:startpage", "to": "searchdir:eng:yep", "kind": "alternative_to", "strength": 82, "why": "Alternative independent web search engine."}
+{"from": "searchdir:eng:startpage", "to": "searchdir:eng:exa-search", "kind": "alternative_to", "strength": 82, "why": "Alternative independent web search engine."}
+{"from": "searchdir:eng:startpage", "to": "searchdir:eng:tavily-search", "kind": "alternative_to", "strength": 82, "why": "Alternative independent web search engine."}
+{"from": "searchdir:eng:yep", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:yep", "to": "searchdir:eng:exa-search", "kind": "alternative_to", "strength": 82, "why": "Alternative independent web search engine."}
+{"from": "searchdir:eng:yep", "to": "searchdir:eng:tavily-search", "kind": "alternative_to", "strength": 82, "why": "Alternative independent web search engine."}
+{"from": "searchdir:eng:yep", "to": "searchdir:eng:jina-search", "kind": "alternative_to", "strength": 82, "why": "Alternative independent web search engine."}
+{"from": "searchdir:eng:exa-search", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:exa-search", "to": "searchdir:eng:tavily-search", "kind": "alternative_to", "strength": 82, "why": "Alternative independent web search engine."}
+{"from": "searchdir:eng:exa-search", "to": "searchdir:eng:jina-search", "kind": "alternative_to", "strength": 82, "why": "Alternative independent web search engine."}
+{"from": "searchdir:eng:exa-search", "to": "searchdir:eng:mojeek", "kind": "alternative_to", "strength": 82, "why": "Alternative independent web search engine."}
+{"from": "searchdir:eng:tavily-search", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:tavily-search", "to": "searchdir:eng:jina-search", "kind": "alternative_to", "strength": 82, "why": "Alternative independent web search engine."}
+{"from": "searchdir:eng:tavily-search", "to": "searchdir:eng:mojeek", "kind": "alternative_to", "strength": 82, "why": "Alternative independent web search engine."}
+{"from": "searchdir:eng:tavily-search", "to": "searchdir:eng:marginalia", "kind": "alternative_to", "strength": 82, "why": "Alternative independent web search engine."}
+{"from": "searchdir:eng:jina-search", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:jina-search", "to": "searchdir:eng:mojeek", "kind": "alternative_to", "strength": 82, "why": "Alternative independent web search engine."}
+{"from": "searchdir:eng:jina-search", "to": "searchdir:eng:marginalia", "kind": "alternative_to", "strength": 82, "why": "Alternative independent web search engine."}
+{"from": "searchdir:eng:jina-search", "to": "searchdir:eng:brave-search", "kind": "alternative_to", "strength": 82, "why": "Alternative independent web search engine."}
+{"from": "searchdir:eng:yahoo-japan", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:yahoo-japan", "to": "searchdir:eng:j-stage", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:yahoo-japan", "to": "searchdir:eng:cinii-research", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:yahoo-japan", "to": "searchdir:eng:ndl-digital", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:j-stage", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:j-stage", "to": "searchdir:eng:cinii-research", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:j-stage", "to": "searchdir:eng:ndl-digital", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:j-stage", "to": "searchdir:eng:qiita", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:cinii-research", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:cinii-research", "to": "searchdir:eng:ndl-digital", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:cinii-research", "to": "searchdir:eng:qiita", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:cinii-research", "to": "searchdir:eng:zenn", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:ndl-digital", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:ndl-digital", "to": "searchdir:eng:qiita", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:ndl-digital", "to": "searchdir:eng:zenn", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:ndl-digital", "to": "searchdir:eng:naver", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:qiita", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:qiita", "to": "searchdir:eng:zenn", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:qiita", "to": "searchdir:eng:naver", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:qiita", "to": "searchdir:eng:daum", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:zenn", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:zenn", "to": "searchdir:eng:naver", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:zenn", "to": "searchdir:eng:daum", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:zenn", "to": "searchdir:eng:kci-korea", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:naver", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:naver", "to": "searchdir:eng:daum", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:naver", "to": "searchdir:eng:kci-korea", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:naver", "to": "searchdir:eng:riss-korea", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:daum", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:daum", "to": "searchdir:eng:kci-korea", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:daum", "to": "searchdir:eng:riss-korea", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:daum", "to": "searchdir:eng:baidu", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:kci-korea", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:kci-korea", "to": "searchdir:eng:riss-korea", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:kci-korea", "to": "searchdir:eng:baidu", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:kci-korea", "to": "searchdir:eng:sogou", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:riss-korea", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:riss-korea", "to": "searchdir:eng:baidu", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:riss-korea", "to": "searchdir:eng:sogou", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:riss-korea", "to": "searchdir:eng:so-360", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:baidu", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:baidu", "to": "searchdir:eng:sogou", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:baidu", "to": "searchdir:eng:so-360", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:baidu", "to": "searchdir:eng:gitee", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:sogou", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:sogou", "to": "searchdir:eng:so-360", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:sogou", "to": "searchdir:eng:gitee", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:sogou", "to": "searchdir:eng:ndltd-taiwan", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:so-360", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:so-360", "to": "searchdir:eng:gitee", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:so-360", "to": "searchdir:eng:ndltd-taiwan", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:so-360", "to": "searchdir:eng:seznam", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:gitee", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:gitee", "to": "searchdir:eng:ndltd-taiwan", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:gitee", "to": "searchdir:eng:seznam", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:gitee", "to": "searchdir:eng:base-search", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:ndltd-taiwan", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:ndltd-taiwan", "to": "searchdir:eng:seznam", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:ndltd-taiwan", "to": "searchdir:eng:base-search", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:ndltd-taiwan", "to": "searchdir:eng:hal-france", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:seznam", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:seznam", "to": "searchdir:eng:base-search", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:seznam", "to": "searchdir:eng:hal-france", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:seznam", "to": "searchdir:eng:gallica-bnf", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:base-search", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:base-search", "to": "searchdir:eng:hal-france", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:base-search", "to": "searchdir:eng:gallica-bnf", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:base-search", "to": "searchdir:eng:eur-lex", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:hal-france", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:hal-france", "to": "searchdir:eng:gallica-bnf", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:hal-france", "to": "searchdir:eng:eur-lex", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:hal-france", "to": "searchdir:eng:europeana", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:gallica-bnf", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:gallica-bnf", "to": "searchdir:eng:eur-lex", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:gallica-bnf", "to": "searchdir:eng:europeana", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:gallica-bnf", "to": "searchdir:eng:cordis-eu", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:eur-lex", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:eur-lex", "to": "searchdir:eng:europeana", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:eur-lex", "to": "searchdir:eng:cordis-eu", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:eur-lex", "to": "searchdir:eng:openaire", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:europeana", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:europeana", "to": "searchdir:eng:cordis-eu", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:europeana", "to": "searchdir:eng:openaire", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:europeana", "to": "searchdir:eng:yandex-search", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:cordis-eu", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:cordis-eu", "to": "searchdir:eng:openaire", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:cordis-eu", "to": "searchdir:eng:yandex-search", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:cordis-eu", "to": "searchdir:eng:cyberleninka", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:openaire", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:openaire", "to": "searchdir:eng:yandex-search", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:openaire", "to": "searchdir:eng:cyberleninka", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:openaire", "to": "searchdir:eng:yaani-turkey", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:yandex-search", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:yandex-search", "to": "searchdir:eng:cyberleninka", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:yandex-search", "to": "searchdir:eng:yaani-turkey", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:yandex-search", "to": "searchdir:eng:scielo", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:cyberleninka", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:cyberleninka", "to": "searchdir:eng:yaani-turkey", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:cyberleninka", "to": "searchdir:eng:scielo", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:cyberleninka", "to": "searchdir:eng:redalyc", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:yaani-turkey", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:yaani-turkey", "to": "searchdir:eng:scielo", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:yaani-turkey", "to": "searchdir:eng:redalyc", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:yaani-turkey", "to": "searchdir:eng:dialnet", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:scielo", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:scielo", "to": "searchdir:eng:redalyc", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:scielo", "to": "searchdir:eng:dialnet", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:scielo", "to": "searchdir:eng:coccoc-vietnam", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:redalyc", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:redalyc", "to": "searchdir:eng:dialnet", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:redalyc", "to": "searchdir:eng:coccoc-vietnam", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:redalyc", "to": "searchdir:eng:garuda-indonesia", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:dialnet", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:dialnet", "to": "searchdir:eng:coccoc-vietnam", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:dialnet", "to": "searchdir:eng:garuda-indonesia", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:dialnet", "to": "searchdir:eng:neliti-indonesia", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:coccoc-vietnam", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:coccoc-vietnam", "to": "searchdir:eng:garuda-indonesia", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:coccoc-vietnam", "to": "searchdir:eng:neliti-indonesia", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:coccoc-vietnam", "to": "searchdir:eng:lawphil-ph", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:garuda-indonesia", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:garuda-indonesia", "to": "searchdir:eng:neliti-indonesia", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:garuda-indonesia", "to": "searchdir:eng:lawphil-ph", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:garuda-indonesia", "to": "searchdir:eng:official-gazette-ph", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:neliti-indonesia", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:neliti-indonesia", "to": "searchdir:eng:lawphil-ph", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:neliti-indonesia", "to": "searchdir:eng:official-gazette-ph", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:neliti-indonesia", "to": "searchdir:eng:shodhganga-india", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:lawphil-ph", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:lawphil-ph", "to": "searchdir:eng:official-gazette-ph", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:lawphil-ph", "to": "searchdir:eng:shodhganga-india", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:lawphil-ph", "to": "searchdir:eng:ajol-africa", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:official-gazette-ph", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:official-gazette-ph", "to": "searchdir:eng:shodhganga-india", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:official-gazette-ph", "to": "searchdir:eng:ajol-africa", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:official-gazette-ph", "to": "searchdir:eng:espacenet", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:shodhganga-india", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:shodhganga-india", "to": "searchdir:eng:ajol-africa", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:shodhganga-india", "to": "searchdir:eng:espacenet", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:shodhganga-india", "to": "searchdir:eng:canlii", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:ajol-africa", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:ajol-africa", "to": "searchdir:eng:espacenet", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:ajol-africa", "to": "searchdir:eng:canlii", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:ajol-africa", "to": "searchdir:eng:bailii", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:openalex", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:openalex", "to": "searchdir:eng:semantic-scholar", "kind": "alternative_to", "strength": 82, "why": "Alternative primary academic gov search engine."}
+{"from": "searchdir:eng:openalex", "to": "searchdir:eng:arxiv", "kind": "alternative_to", "strength": 82, "why": "Alternative primary academic gov search engine."}
+{"from": "searchdir:eng:openalex", "to": "searchdir:eng:biorxiv-medrxiv", "kind": "alternative_to", "strength": 82, "why": "Alternative primary academic gov search engine."}
+{"from": "searchdir:eng:semantic-scholar", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:semantic-scholar", "to": "searchdir:eng:arxiv", "kind": "alternative_to", "strength": 82, "why": "Alternative primary academic gov search engine."}
+{"from": "searchdir:eng:semantic-scholar", "to": "searchdir:eng:biorxiv-medrxiv", "kind": "alternative_to", "strength": 82, "why": "Alternative primary academic gov search engine."}
+{"from": "searchdir:eng:semantic-scholar", "to": "searchdir:eng:crossref", "kind": "alternative_to", "strength": 82, "why": "Alternative primary academic gov search engine."}
+{"from": "searchdir:eng:arxiv", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:arxiv", "to": "searchdir:eng:biorxiv-medrxiv", "kind": "alternative_to", "strength": 82, "why": "Alternative primary academic gov search engine."}
+{"from": "searchdir:eng:arxiv", "to": "searchdir:eng:crossref", "kind": "alternative_to", "strength": 82, "why": "Alternative primary academic gov search engine."}
+{"from": "searchdir:eng:arxiv", "to": "searchdir:eng:core-ac-uk", "kind": "alternative_to", "strength": 82, "why": "Alternative primary academic gov search engine."}
+{"from": "searchdir:eng:biorxiv-medrxiv", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:biorxiv-medrxiv", "to": "searchdir:eng:crossref", "kind": "alternative_to", "strength": 82, "why": "Alternative primary academic gov search engine."}
+{"from": "searchdir:eng:biorxiv-medrxiv", "to": "searchdir:eng:core-ac-uk", "kind": "alternative_to", "strength": 82, "why": "Alternative primary academic gov search engine."}
+{"from": "searchdir:eng:biorxiv-medrxiv", "to": "searchdir:eng:pubmed-pmc", "kind": "alternative_to", "strength": 82, "why": "Alternative primary academic gov search engine."}
+{"from": "searchdir:eng:crossref", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:crossref", "to": "searchdir:eng:core-ac-uk", "kind": "alternative_to", "strength": 82, "why": "Alternative primary academic gov search engine."}
+{"from": "searchdir:eng:crossref", "to": "searchdir:eng:pubmed-pmc", "kind": "alternative_to", "strength": 82, "why": "Alternative primary academic gov search engine."}
+{"from": "searchdir:eng:crossref", "to": "searchdir:eng:europe-pmc", "kind": "alternative_to", "strength": 82, "why": "Alternative primary academic gov search engine."}
+{"from": "searchdir:eng:core-ac-uk", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:core-ac-uk", "to": "searchdir:eng:pubmed-pmc", "kind": "alternative_to", "strength": 82, "why": "Alternative primary academic gov search engine."}
+{"from": "searchdir:eng:core-ac-uk", "to": "searchdir:eng:europe-pmc", "kind": "alternative_to", "strength": 82, "why": "Alternative primary academic gov search engine."}
+{"from": "searchdir:eng:core-ac-uk", "to": "searchdir:eng:dblp", "kind": "alternative_to", "strength": 82, "why": "Alternative primary academic gov search engine."}
+{"from": "searchdir:eng:pubmed-pmc", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:pubmed-pmc", "to": "searchdir:eng:europe-pmc", "kind": "alternative_to", "strength": 82, "why": "Alternative primary academic gov search engine."}
+{"from": "searchdir:eng:pubmed-pmc", "to": "searchdir:eng:dblp", "kind": "alternative_to", "strength": 82, "why": "Alternative primary academic gov search engine."}
+{"from": "searchdir:eng:pubmed-pmc", "to": "searchdir:eng:lens-org", "kind": "alternative_to", "strength": 82, "why": "Alternative primary academic gov search engine."}
+{"from": "searchdir:eng:europe-pmc", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:europe-pmc", "to": "searchdir:eng:dblp", "kind": "alternative_to", "strength": 82, "why": "Alternative primary academic gov search engine."}
+{"from": "searchdir:eng:europe-pmc", "to": "searchdir:eng:lens-org", "kind": "alternative_to", "strength": 82, "why": "Alternative primary academic gov search engine."}
+{"from": "searchdir:eng:europe-pmc", "to": "searchdir:eng:google-patents", "kind": "alternative_to", "strength": 82, "why": "Alternative primary academic gov search engine."}
+{"from": "searchdir:eng:dblp", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:dblp", "to": "searchdir:eng:lens-org", "kind": "alternative_to", "strength": 82, "why": "Alternative primary academic gov search engine."}
+{"from": "searchdir:eng:dblp", "to": "searchdir:eng:google-patents", "kind": "alternative_to", "strength": 82, "why": "Alternative primary academic gov search engine."}
+{"from": "searchdir:eng:dblp", "to": "searchdir:eng:patentscope", "kind": "alternative_to", "strength": 82, "why": "Alternative primary academic gov search engine."}
+{"from": "searchdir:eng:lens-org", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:lens-org", "to": "searchdir:eng:google-patents", "kind": "alternative_to", "strength": 82, "why": "Alternative primary academic gov search engine."}
+{"from": "searchdir:eng:lens-org", "to": "searchdir:eng:patentscope", "kind": "alternative_to", "strength": 82, "why": "Alternative primary academic gov search engine."}
+{"from": "searchdir:eng:lens-org", "to": "searchdir:eng:zenodo", "kind": "alternative_to", "strength": 82, "why": "Alternative primary academic gov search engine."}
+{"from": "searchdir:eng:google-patents", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:google-patents", "to": "searchdir:eng:patentscope", "kind": "alternative_to", "strength": 82, "why": "Alternative primary academic gov search engine."}
+{"from": "searchdir:eng:google-patents", "to": "searchdir:eng:zenodo", "kind": "alternative_to", "strength": 82, "why": "Alternative primary academic gov search engine."}
+{"from": "searchdir:eng:google-patents", "to": "searchdir:eng:nasa-ntrs", "kind": "alternative_to", "strength": 82, "why": "Alternative primary academic gov search engine."}
+{"from": "searchdir:eng:espacenet", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:espacenet", "to": "searchdir:eng:canlii", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:espacenet", "to": "searchdir:eng:bailii", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:espacenet", "to": "searchdir:eng:austlii", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:patentscope", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:patentscope", "to": "searchdir:eng:zenodo", "kind": "alternative_to", "strength": 82, "why": "Alternative primary academic gov search engine."}
+{"from": "searchdir:eng:patentscope", "to": "searchdir:eng:nasa-ntrs", "kind": "alternative_to", "strength": 82, "why": "Alternative primary academic gov search engine."}
+{"from": "searchdir:eng:patentscope", "to": "searchdir:eng:osti-doe", "kind": "alternative_to", "strength": 82, "why": "Alternative primary academic gov search engine."}
+{"from": "searchdir:eng:zenodo", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:zenodo", "to": "searchdir:eng:nasa-ntrs", "kind": "alternative_to", "strength": 82, "why": "Alternative primary academic gov search engine."}
+{"from": "searchdir:eng:zenodo", "to": "searchdir:eng:osti-doe", "kind": "alternative_to", "strength": 82, "why": "Alternative primary academic gov search engine."}
+{"from": "searchdir:eng:zenodo", "to": "searchdir:eng:ietf-datatracker", "kind": "alternative_to", "strength": 82, "why": "Alternative primary academic gov search engine."}
+{"from": "searchdir:eng:nasa-ntrs", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:nasa-ntrs", "to": "searchdir:eng:osti-doe", "kind": "alternative_to", "strength": 82, "why": "Alternative primary academic gov search engine."}
+{"from": "searchdir:eng:nasa-ntrs", "to": "searchdir:eng:ietf-datatracker", "kind": "alternative_to", "strength": 82, "why": "Alternative primary academic gov search engine."}
+{"from": "searchdir:eng:nasa-ntrs", "to": "searchdir:eng:w3c-specs", "kind": "alternative_to", "strength": 82, "why": "Alternative primary academic gov search engine."}
+{"from": "searchdir:eng:osti-doe", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:osti-doe", "to": "searchdir:eng:ietf-datatracker", "kind": "alternative_to", "strength": 82, "why": "Alternative primary academic gov search engine."}
+{"from": "searchdir:eng:osti-doe", "to": "searchdir:eng:w3c-specs", "kind": "alternative_to", "strength": 82, "why": "Alternative primary academic gov search engine."}
+{"from": "searchdir:eng:osti-doe", "to": "searchdir:eng:nist-pubs", "kind": "alternative_to", "strength": 82, "why": "Alternative primary academic gov search engine."}
+{"from": "searchdir:eng:ietf-datatracker", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:ietf-datatracker", "to": "searchdir:eng:w3c-specs", "kind": "alternative_to", "strength": 82, "why": "Alternative primary academic gov search engine."}
+{"from": "searchdir:eng:ietf-datatracker", "to": "searchdir:eng:nist-pubs", "kind": "alternative_to", "strength": 82, "why": "Alternative primary academic gov search engine."}
+{"from": "searchdir:eng:ietf-datatracker", "to": "searchdir:eng:courtlistener", "kind": "alternative_to", "strength": 82, "why": "Alternative primary academic gov search engine."}
+{"from": "searchdir:eng:w3c-specs", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:w3c-specs", "to": "searchdir:eng:nist-pubs", "kind": "alternative_to", "strength": 82, "why": "Alternative primary academic gov search engine."}
+{"from": "searchdir:eng:w3c-specs", "to": "searchdir:eng:courtlistener", "kind": "alternative_to", "strength": 82, "why": "Alternative primary academic gov search engine."}
+{"from": "searchdir:eng:w3c-specs", "to": "searchdir:eng:federal-register", "kind": "alternative_to", "strength": 82, "why": "Alternative primary academic gov search engine."}
+{"from": "searchdir:eng:nist-pubs", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:nist-pubs", "to": "searchdir:eng:courtlistener", "kind": "alternative_to", "strength": 82, "why": "Alternative primary academic gov search engine."}
+{"from": "searchdir:eng:nist-pubs", "to": "searchdir:eng:federal-register", "kind": "alternative_to", "strength": 82, "why": "Alternative primary academic gov search engine."}
+{"from": "searchdir:eng:nist-pubs", "to": "searchdir:eng:regulations-gov", "kind": "alternative_to", "strength": 82, "why": "Alternative primary academic gov search engine."}
+{"from": "searchdir:eng:courtlistener", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:courtlistener", "to": "searchdir:eng:federal-register", "kind": "alternative_to", "strength": 82, "why": "Alternative primary academic gov search engine."}
+{"from": "searchdir:eng:courtlistener", "to": "searchdir:eng:regulations-gov", "kind": "alternative_to", "strength": 82, "why": "Alternative primary academic gov search engine."}
+{"from": "searchdir:eng:courtlistener", "to": "searchdir:eng:sec-edgar", "kind": "alternative_to", "strength": 82, "why": "Alternative primary academic gov search engine."}
+{"from": "searchdir:eng:canlii", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:canlii", "to": "searchdir:eng:bailii", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:canlii", "to": "searchdir:eng:austlii", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:canlii", "to": "searchdir:eng:dados-gov-br", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:bailii", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:bailii", "to": "searchdir:eng:austlii", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:bailii", "to": "searchdir:eng:dados-gov-br", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:bailii", "to": "searchdir:eng:datos-gob-mx", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:austlii", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:austlii", "to": "searchdir:eng:dados-gov-br", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:austlii", "to": "searchdir:eng:datos-gob-mx", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:austlii", "to": "searchdir:eng:data-gov-in", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:federal-register", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:federal-register", "to": "searchdir:eng:regulations-gov", "kind": "alternative_to", "strength": 82, "why": "Alternative primary academic gov search engine."}
+{"from": "searchdir:eng:federal-register", "to": "searchdir:eng:sec-edgar", "kind": "alternative_to", "strength": 82, "why": "Alternative primary academic gov search engine."}
+{"from": "searchdir:eng:federal-register", "to": "searchdir:eng:opencorporates", "kind": "alternative_to", "strength": 82, "why": "Alternative primary academic gov search engine."}
+{"from": "searchdir:eng:regulations-gov", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:regulations-gov", "to": "searchdir:eng:sec-edgar", "kind": "alternative_to", "strength": 82, "why": "Alternative primary academic gov search engine."}
+{"from": "searchdir:eng:regulations-gov", "to": "searchdir:eng:opencorporates", "kind": "alternative_to", "strength": 82, "why": "Alternative primary academic gov search engine."}
+{"from": "searchdir:eng:regulations-gov", "to": "searchdir:eng:usaspending", "kind": "alternative_to", "strength": 82, "why": "Alternative primary academic gov search engine."}
+{"from": "searchdir:eng:sec-edgar", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:sec-edgar", "to": "searchdir:eng:opencorporates", "kind": "alternative_to", "strength": 82, "why": "Alternative primary academic gov search engine."}
+{"from": "searchdir:eng:sec-edgar", "to": "searchdir:eng:usaspending", "kind": "alternative_to", "strength": 82, "why": "Alternative primary academic gov search engine."}
+{"from": "searchdir:eng:sec-edgar", "to": "searchdir:eng:data-gov", "kind": "alternative_to", "strength": 82, "why": "Alternative primary academic gov search engine."}
+{"from": "searchdir:eng:opencorporates", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:opencorporates", "to": "searchdir:eng:usaspending", "kind": "alternative_to", "strength": 82, "why": "Alternative primary academic gov search engine."}
+{"from": "searchdir:eng:opencorporates", "to": "searchdir:eng:data-gov", "kind": "alternative_to", "strength": 82, "why": "Alternative primary academic gov search engine."}
+{"from": "searchdir:eng:opencorporates", "to": "searchdir:eng:data-europa", "kind": "alternative_to", "strength": 82, "why": "Alternative primary academic gov search engine."}
+{"from": "searchdir:eng:usaspending", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:usaspending", "to": "searchdir:eng:data-gov", "kind": "alternative_to", "strength": 82, "why": "Alternative primary academic gov search engine."}
+{"from": "searchdir:eng:usaspending", "to": "searchdir:eng:data-europa", "kind": "alternative_to", "strength": 82, "why": "Alternative primary academic gov search engine."}
+{"from": "searchdir:eng:usaspending", "to": "searchdir:eng:socrata-odn", "kind": "alternative_to", "strength": 82, "why": "Alternative primary academic gov search engine."}
+{"from": "searchdir:eng:data-gov", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:data-gov", "to": "searchdir:eng:data-europa", "kind": "alternative_to", "strength": 82, "why": "Alternative primary academic gov search engine."}
+{"from": "searchdir:eng:data-gov", "to": "searchdir:eng:socrata-odn", "kind": "alternative_to", "strength": 82, "why": "Alternative primary academic gov search engine."}
+{"from": "searchdir:eng:data-gov", "to": "searchdir:eng:world-bank-data", "kind": "alternative_to", "strength": 82, "why": "Alternative primary academic gov search engine."}
+{"from": "searchdir:eng:data-europa", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:data-europa", "to": "searchdir:eng:socrata-odn", "kind": "alternative_to", "strength": 82, "why": "Alternative primary academic gov search engine."}
+{"from": "searchdir:eng:data-europa", "to": "searchdir:eng:world-bank-data", "kind": "alternative_to", "strength": 82, "why": "Alternative primary academic gov search engine."}
+{"from": "searchdir:eng:data-europa", "to": "searchdir:eng:fred-stlouisfed", "kind": "alternative_to", "strength": 82, "why": "Alternative primary academic gov search engine."}
+{"from": "searchdir:eng:socrata-odn", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:socrata-odn", "to": "searchdir:eng:world-bank-data", "kind": "alternative_to", "strength": 82, "why": "Alternative primary academic gov search engine."}
+{"from": "searchdir:eng:socrata-odn", "to": "searchdir:eng:fred-stlouisfed", "kind": "alternative_to", "strength": 82, "why": "Alternative primary academic gov search engine."}
+{"from": "searchdir:eng:socrata-odn", "to": "searchdir:eng:oecd-data", "kind": "alternative_to", "strength": 82, "why": "Alternative primary academic gov search engine."}
+{"from": "searchdir:eng:world-bank-data", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:world-bank-data", "to": "searchdir:eng:fred-stlouisfed", "kind": "alternative_to", "strength": 82, "why": "Alternative primary academic gov search engine."}
+{"from": "searchdir:eng:world-bank-data", "to": "searchdir:eng:oecd-data", "kind": "alternative_to", "strength": 82, "why": "Alternative primary academic gov search engine."}
+{"from": "searchdir:eng:world-bank-data", "to": "searchdir:eng:harvard-dataverse", "kind": "alternative_to", "strength": 82, "why": "Alternative primary academic gov search engine."}
+{"from": "searchdir:eng:fred-stlouisfed", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:fred-stlouisfed", "to": "searchdir:eng:oecd-data", "kind": "alternative_to", "strength": 82, "why": "Alternative primary academic gov search engine."}
+{"from": "searchdir:eng:fred-stlouisfed", "to": "searchdir:eng:harvard-dataverse", "kind": "alternative_to", "strength": 82, "why": "Alternative primary academic gov search engine."}
+{"from": "searchdir:eng:fred-stlouisfed", "to": "searchdir:eng:kaggle-datasets-se", "kind": "alternative_to", "strength": 82, "why": "Alternative primary academic gov search engine."}
+{"from": "searchdir:eng:oecd-data", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:oecd-data", "to": "searchdir:eng:harvard-dataverse", "kind": "alternative_to", "strength": 82, "why": "Alternative primary academic gov search engine."}
+{"from": "searchdir:eng:oecd-data", "to": "searchdir:eng:kaggle-datasets-se", "kind": "alternative_to", "strength": 82, "why": "Alternative primary academic gov search engine."}
+{"from": "searchdir:eng:oecd-data", "to": "searchdir:eng:hf-hub-search", "kind": "alternative_to", "strength": 82, "why": "Alternative primary academic gov search engine."}
+{"from": "searchdir:eng:dados-gov-br", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:dados-gov-br", "to": "searchdir:eng:datos-gob-mx", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:dados-gov-br", "to": "searchdir:eng:data-gov-in", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:dados-gov-br", "to": "searchdir:eng:openafrica", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:datos-gob-mx", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:datos-gob-mx", "to": "searchdir:eng:data-gov-in", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:datos-gob-mx", "to": "searchdir:eng:openafrica", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:datos-gob-mx", "to": "searchdir:eng:saudi-open-data", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:data-gov-in", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:data-gov-in", "to": "searchdir:eng:openafrica", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:data-gov-in", "to": "searchdir:eng:saudi-open-data", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:data-gov-in", "to": "searchdir:eng:yahoo-japan", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:openafrica", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:openafrica", "to": "searchdir:eng:saudi-open-data", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:openafrica", "to": "searchdir:eng:yahoo-japan", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:openafrica", "to": "searchdir:eng:j-stage", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:saudi-open-data", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:saudi-open-data", "to": "searchdir:eng:yahoo-japan", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:saudi-open-data", "to": "searchdir:eng:j-stage", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:saudi-open-data", "to": "searchdir:eng:cinii-research", "kind": "alternative_to", "strength": 82, "why": "Alternative regional locale search engine."}
+{"from": "searchdir:eng:harvard-dataverse", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:harvard-dataverse", "to": "searchdir:eng:kaggle-datasets-se", "kind": "alternative_to", "strength": 82, "why": "Alternative primary academic gov search engine."}
+{"from": "searchdir:eng:harvard-dataverse", "to": "searchdir:eng:hf-hub-search", "kind": "alternative_to", "strength": 82, "why": "Alternative primary academic gov search engine."}
+{"from": "searchdir:eng:harvard-dataverse", "to": "searchdir:eng:clinicaltrials-api-se", "kind": "alternative_to", "strength": 82, "why": "Alternative primary academic gov search engine."}
+{"from": "searchdir:eng:kaggle-datasets-se", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:kaggle-datasets-se", "to": "searchdir:eng:hf-hub-search", "kind": "alternative_to", "strength": 82, "why": "Alternative primary academic gov search engine."}
+{"from": "searchdir:eng:kaggle-datasets-se", "to": "searchdir:eng:clinicaltrials-api-se", "kind": "alternative_to", "strength": 82, "why": "Alternative primary academic gov search engine."}
+{"from": "searchdir:eng:kaggle-datasets-se", "to": "searchdir:eng:openfda-api-se", "kind": "alternative_to", "strength": 82, "why": "Alternative primary academic gov search engine."}
+{"from": "searchdir:eng:hf-hub-search", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:hf-hub-search", "to": "searchdir:eng:clinicaltrials-api-se", "kind": "alternative_to", "strength": 82, "why": "Alternative primary academic gov search engine."}
+{"from": "searchdir:eng:hf-hub-search", "to": "searchdir:eng:openfda-api-se", "kind": "alternative_to", "strength": 82, "why": "Alternative primary academic gov search engine."}
+{"from": "searchdir:eng:hf-hub-search", "to": "searchdir:eng:openalex", "kind": "alternative_to", "strength": 82, "why": "Alternative primary academic gov search engine."}
+{"from": "searchdir:eng:common-crawl-cdx", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:common-crawl-cdx", "to": "searchdir:eng:wayback-cdx", "kind": "alternative_to", "strength": 82, "why": "Alternative archive code community search engine."}
+{"from": "searchdir:eng:common-crawl-cdx", "to": "searchdir:eng:gdelt-doc", "kind": "alternative_to", "strength": 82, "why": "Alternative archive code community search engine."}
+{"from": "searchdir:eng:common-crawl-cdx", "to": "searchdir:eng:wikidata-sparql", "kind": "alternative_to", "strength": 82, "why": "Alternative archive code community search engine."}
+{"from": "searchdir:eng:wayback-cdx", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:wayback-cdx", "to": "searchdir:eng:gdelt-doc", "kind": "alternative_to", "strength": 82, "why": "Alternative archive code community search engine."}
+{"from": "searchdir:eng:wayback-cdx", "to": "searchdir:eng:wikidata-sparql", "kind": "alternative_to", "strength": 82, "why": "Alternative archive code community search engine."}
+{"from": "searchdir:eng:wayback-cdx", "to": "searchdir:eng:osm-nominatim", "kind": "alternative_to", "strength": 82, "why": "Alternative archive code community search engine."}
+{"from": "searchdir:eng:gdelt-doc", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:gdelt-doc", "to": "searchdir:eng:wikidata-sparql", "kind": "alternative_to", "strength": 82, "why": "Alternative archive code community search engine."}
+{"from": "searchdir:eng:gdelt-doc", "to": "searchdir:eng:osm-nominatim", "kind": "alternative_to", "strength": 82, "why": "Alternative archive code community search engine."}
+{"from": "searchdir:eng:gdelt-doc", "to": "searchdir:eng:sourcegraph", "kind": "alternative_to", "strength": 82, "why": "Alternative archive code community search engine."}
+{"from": "searchdir:eng:wikidata-sparql", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:wikidata-sparql", "to": "searchdir:eng:osm-nominatim", "kind": "alternative_to", "strength": 82, "why": "Alternative archive code community search engine."}
+{"from": "searchdir:eng:wikidata-sparql", "to": "searchdir:eng:sourcegraph", "kind": "alternative_to", "strength": 82, "why": "Alternative archive code community search engine."}
+{"from": "searchdir:eng:wikidata-sparql", "to": "searchdir:eng:grep-app", "kind": "alternative_to", "strength": 82, "why": "Alternative archive code community search engine."}
+{"from": "searchdir:eng:osm-nominatim", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:osm-nominatim", "to": "searchdir:eng:sourcegraph", "kind": "alternative_to", "strength": 82, "why": "Alternative archive code community search engine."}
+{"from": "searchdir:eng:osm-nominatim", "to": "searchdir:eng:grep-app", "kind": "alternative_to", "strength": 82, "why": "Alternative archive code community search engine."}
+{"from": "searchdir:eng:osm-nominatim", "to": "searchdir:eng:github-code-search", "kind": "alternative_to", "strength": 82, "why": "Alternative archive code community search engine."}
+{"from": "searchdir:eng:sourcegraph", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:sourcegraph", "to": "searchdir:eng:grep-app", "kind": "alternative_to", "strength": 82, "why": "Alternative archive code community search engine."}
+{"from": "searchdir:eng:sourcegraph", "to": "searchdir:eng:github-code-search", "kind": "alternative_to", "strength": 82, "why": "Alternative archive code community search engine."}
+{"from": "searchdir:eng:sourcegraph", "to": "searchdir:eng:searchcode", "kind": "alternative_to", "strength": 82, "why": "Alternative archive code community search engine."}
+{"from": "searchdir:eng:grep-app", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:grep-app", "to": "searchdir:eng:github-code-search", "kind": "alternative_to", "strength": 82, "why": "Alternative archive code community search engine."}
+{"from": "searchdir:eng:grep-app", "to": "searchdir:eng:searchcode", "kind": "alternative_to", "strength": 82, "why": "Alternative archive code community search engine."}
+{"from": "searchdir:eng:grep-app", "to": "searchdir:eng:deps-dev", "kind": "alternative_to", "strength": 82, "why": "Alternative archive code community search engine."}
+{"from": "searchdir:eng:github-code-search", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:github-code-search", "to": "searchdir:eng:searchcode", "kind": "alternative_to", "strength": 82, "why": "Alternative archive code community search engine."}
+{"from": "searchdir:eng:github-code-search", "to": "searchdir:eng:deps-dev", "kind": "alternative_to", "strength": 82, "why": "Alternative archive code community search engine."}
+{"from": "searchdir:eng:github-code-search", "to": "searchdir:eng:libraries-io", "kind": "alternative_to", "strength": 82, "why": "Alternative archive code community search engine."}
+{"from": "searchdir:eng:searchcode", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:searchcode", "to": "searchdir:eng:deps-dev", "kind": "alternative_to", "strength": 82, "why": "Alternative archive code community search engine."}
+{"from": "searchdir:eng:searchcode", "to": "searchdir:eng:libraries-io", "kind": "alternative_to", "strength": 82, "why": "Alternative archive code community search engine."}
+{"from": "searchdir:eng:searchcode", "to": "searchdir:eng:pypi-search", "kind": "alternative_to", "strength": 82, "why": "Alternative archive code community search engine."}
+{"from": "searchdir:eng:deps-dev", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:deps-dev", "to": "searchdir:eng:libraries-io", "kind": "alternative_to", "strength": 82, "why": "Alternative archive code community search engine."}
+{"from": "searchdir:eng:deps-dev", "to": "searchdir:eng:pypi-search", "kind": "alternative_to", "strength": 82, "why": "Alternative archive code community search engine."}
+{"from": "searchdir:eng:deps-dev", "to": "searchdir:eng:npm-registry", "kind": "alternative_to", "strength": 82, "why": "Alternative archive code community search engine."}
+{"from": "searchdir:eng:libraries-io", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:libraries-io", "to": "searchdir:eng:pypi-search", "kind": "alternative_to", "strength": 82, "why": "Alternative archive code community search engine."}
+{"from": "searchdir:eng:libraries-io", "to": "searchdir:eng:npm-registry", "kind": "alternative_to", "strength": 82, "why": "Alternative archive code community search engine."}
+{"from": "searchdir:eng:libraries-io", "to": "searchdir:eng:crates-io-se", "kind": "alternative_to", "strength": 82, "why": "Alternative archive code community search engine."}
+{"from": "searchdir:eng:pypi-search", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:pypi-search", "to": "searchdir:eng:npm-registry", "kind": "alternative_to", "strength": 82, "why": "Alternative archive code community search engine."}
+{"from": "searchdir:eng:pypi-search", "to": "searchdir:eng:crates-io-se", "kind": "alternative_to", "strength": 82, "why": "Alternative archive code community search engine."}
+{"from": "searchdir:eng:pypi-search", "to": "searchdir:eng:pkg-go-dev", "kind": "alternative_to", "strength": 82, "why": "Alternative archive code community search engine."}
+{"from": "searchdir:eng:npm-registry", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:npm-registry", "to": "searchdir:eng:crates-io-se", "kind": "alternative_to", "strength": 82, "why": "Alternative archive code community search engine."}
+{"from": "searchdir:eng:npm-registry", "to": "searchdir:eng:pkg-go-dev", "kind": "alternative_to", "strength": 82, "why": "Alternative archive code community search engine."}
+{"from": "searchdir:eng:npm-registry", "to": "searchdir:eng:homebrew-api", "kind": "alternative_to", "strength": 82, "why": "Alternative archive code community search engine."}
+{"from": "searchdir:eng:crates-io-se", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:crates-io-se", "to": "searchdir:eng:pkg-go-dev", "kind": "alternative_to", "strength": 82, "why": "Alternative archive code community search engine."}
+{"from": "searchdir:eng:crates-io-se", "to": "searchdir:eng:homebrew-api", "kind": "alternative_to", "strength": 82, "why": "Alternative archive code community search engine."}
+{"from": "searchdir:eng:crates-io-se", "to": "searchdir:eng:osv-dev", "kind": "alternative_to", "strength": 82, "why": "Alternative archive code community search engine."}
+{"from": "searchdir:eng:pkg-go-dev", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:pkg-go-dev", "to": "searchdir:eng:homebrew-api", "kind": "alternative_to", "strength": 82, "why": "Alternative archive code community search engine."}
+{"from": "searchdir:eng:pkg-go-dev", "to": "searchdir:eng:osv-dev", "kind": "alternative_to", "strength": 82, "why": "Alternative archive code community search engine."}
+{"from": "searchdir:eng:pkg-go-dev", "to": "searchdir:eng:nvd-nist", "kind": "alternative_to", "strength": 82, "why": "Alternative archive code community search engine."}
+{"from": "searchdir:eng:homebrew-api", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:homebrew-api", "to": "searchdir:eng:osv-dev", "kind": "alternative_to", "strength": 82, "why": "Alternative archive code community search engine."}
+{"from": "searchdir:eng:homebrew-api", "to": "searchdir:eng:nvd-nist", "kind": "alternative_to", "strength": 82, "why": "Alternative archive code community search engine."}
+{"from": "searchdir:eng:homebrew-api", "to": "searchdir:eng:cisa-kev-se", "kind": "alternative_to", "strength": 82, "why": "Alternative archive code community search engine."}
+{"from": "searchdir:eng:osv-dev", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:osv-dev", "to": "searchdir:eng:nvd-nist", "kind": "alternative_to", "strength": 82, "why": "Alternative archive code community search engine."}
+{"from": "searchdir:eng:osv-dev", "to": "searchdir:eng:cisa-kev-se", "kind": "alternative_to", "strength": 82, "why": "Alternative archive code community search engine."}
+{"from": "searchdir:eng:osv-dev", "to": "searchdir:eng:shodan", "kind": "alternative_to", "strength": 82, "why": "Alternative archive code community search engine."}
+{"from": "searchdir:eng:nvd-nist", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:nvd-nist", "to": "searchdir:eng:cisa-kev-se", "kind": "alternative_to", "strength": 82, "why": "Alternative archive code community search engine."}
+{"from": "searchdir:eng:nvd-nist", "to": "searchdir:eng:shodan", "kind": "alternative_to", "strength": 82, "why": "Alternative archive code community search engine."}
+{"from": "searchdir:eng:nvd-nist", "to": "searchdir:eng:censys", "kind": "alternative_to", "strength": 82, "why": "Alternative archive code community search engine."}
+{"from": "searchdir:eng:cisa-kev-se", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:cisa-kev-se", "to": "searchdir:eng:shodan", "kind": "alternative_to", "strength": 82, "why": "Alternative archive code community search engine."}
+{"from": "searchdir:eng:cisa-kev-se", "to": "searchdir:eng:censys", "kind": "alternative_to", "strength": 82, "why": "Alternative archive code community search engine."}
+{"from": "searchdir:eng:cisa-kev-se", "to": "searchdir:eng:crt-sh", "kind": "alternative_to", "strength": 82, "why": "Alternative archive code community search engine."}
+{"from": "searchdir:eng:shodan", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:shodan", "to": "searchdir:eng:censys", "kind": "alternative_to", "strength": 82, "why": "Alternative archive code community search engine."}
+{"from": "searchdir:eng:shodan", "to": "searchdir:eng:crt-sh", "kind": "alternative_to", "strength": 82, "why": "Alternative archive code community search engine."}
+{"from": "searchdir:eng:shodan", "to": "searchdir:eng:openverse", "kind": "alternative_to", "strength": 82, "why": "Alternative archive code community search engine."}
+{"from": "searchdir:eng:censys", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:censys", "to": "searchdir:eng:crt-sh", "kind": "alternative_to", "strength": 82, "why": "Alternative archive code community search engine."}
+{"from": "searchdir:eng:censys", "to": "searchdir:eng:openverse", "kind": "alternative_to", "strength": 82, "why": "Alternative archive code community search engine."}
+{"from": "searchdir:eng:censys", "to": "searchdir:eng:wikimedia-commons", "kind": "alternative_to", "strength": 82, "why": "Alternative archive code community search engine."}
+{"from": "searchdir:eng:crt-sh", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:crt-sh", "to": "searchdir:eng:openverse", "kind": "alternative_to", "strength": 82, "why": "Alternative archive code community search engine."}
+{"from": "searchdir:eng:crt-sh", "to": "searchdir:eng:wikimedia-commons", "kind": "alternative_to", "strength": 82, "why": "Alternative archive code community search engine."}
+{"from": "searchdir:eng:crt-sh", "to": "searchdir:eng:freesound", "kind": "alternative_to", "strength": 82, "why": "Alternative archive code community search engine."}
+{"from": "searchdir:eng:openverse", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:openverse", "to": "searchdir:eng:wikimedia-commons", "kind": "alternative_to", "strength": 82, "why": "Alternative archive code community search engine."}
+{"from": "searchdir:eng:openverse", "to": "searchdir:eng:freesound", "kind": "alternative_to", "strength": 82, "why": "Alternative archive code community search engine."}
+{"from": "searchdir:eng:openverse", "to": "searchdir:eng:polyhaven-api-se", "kind": "alternative_to", "strength": 82, "why": "Alternative archive code community search engine."}
+{"from": "searchdir:eng:wikimedia-commons", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:wikimedia-commons", "to": "searchdir:eng:freesound", "kind": "alternative_to", "strength": 82, "why": "Alternative archive code community search engine."}
+{"from": "searchdir:eng:wikimedia-commons", "to": "searchdir:eng:polyhaven-api-se", "kind": "alternative_to", "strength": 82, "why": "Alternative archive code community search engine."}
+{"from": "searchdir:eng:wikimedia-commons", "to": "searchdir:eng:godot-assetlib-se", "kind": "alternative_to", "strength": 82, "why": "Alternative archive code community search engine."}
+{"from": "searchdir:eng:freesound", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:freesound", "to": "searchdir:eng:polyhaven-api-se", "kind": "alternative_to", "strength": 82, "why": "Alternative archive code community search engine."}
+{"from": "searchdir:eng:freesound", "to": "searchdir:eng:godot-assetlib-se", "kind": "alternative_to", "strength": 82, "why": "Alternative archive code community search engine."}
+{"from": "searchdir:eng:freesound", "to": "searchdir:eng:internet-archive-se", "kind": "alternative_to", "strength": 82, "why": "Alternative archive code community search engine."}
+{"from": "searchdir:eng:polyhaven-api-se", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:polyhaven-api-se", "to": "searchdir:eng:godot-assetlib-se", "kind": "alternative_to", "strength": 82, "why": "Alternative archive code community search engine."}
+{"from": "searchdir:eng:polyhaven-api-se", "to": "searchdir:eng:internet-archive-se", "kind": "alternative_to", "strength": 82, "why": "Alternative archive code community search engine."}
+{"from": "searchdir:eng:polyhaven-api-se", "to": "searchdir:eng:hn-algolia", "kind": "alternative_to", "strength": 82, "why": "Alternative archive code community search engine."}
+{"from": "searchdir:eng:godot-assetlib-se", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:godot-assetlib-se", "to": "searchdir:eng:internet-archive-se", "kind": "alternative_to", "strength": 82, "why": "Alternative archive code community search engine."}
+{"from": "searchdir:eng:godot-assetlib-se", "to": "searchdir:eng:hn-algolia", "kind": "alternative_to", "strength": 82, "why": "Alternative archive code community search engine."}
+{"from": "searchdir:eng:godot-assetlib-se", "to": "searchdir:eng:lobsters-se", "kind": "alternative_to", "strength": 82, "why": "Alternative archive code community search engine."}
+{"from": "searchdir:eng:internet-archive-se", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:internet-archive-se", "to": "searchdir:eng:hn-algolia", "kind": "alternative_to", "strength": 82, "why": "Alternative archive code community search engine."}
+{"from": "searchdir:eng:internet-archive-se", "to": "searchdir:eng:lobsters-se", "kind": "alternative_to", "strength": 82, "why": "Alternative archive code community search engine."}
+{"from": "searchdir:eng:internet-archive-se", "to": "searchdir:eng:devpost-api-se", "kind": "alternative_to", "strength": 82, "why": "Alternative archive code community search engine."}
+{"from": "searchdir:eng:hn-algolia", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:hn-algolia", "to": "searchdir:eng:lobsters-se", "kind": "alternative_to", "strength": 82, "why": "Alternative archive code community search engine."}
+{"from": "searchdir:eng:hn-algolia", "to": "searchdir:eng:devpost-api-se", "kind": "alternative_to", "strength": 82, "why": "Alternative archive code community search engine."}
+{"from": "searchdir:eng:hn-algolia", "to": "searchdir:eng:openalternative-se", "kind": "alternative_to", "strength": 82, "why": "Alternative archive code community search engine."}
+{"from": "searchdir:eng:lobsters-se", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:lobsters-se", "to": "searchdir:eng:devpost-api-se", "kind": "alternative_to", "strength": 82, "why": "Alternative archive code community search engine."}
+{"from": "searchdir:eng:lobsters-se", "to": "searchdir:eng:openalternative-se", "kind": "alternative_to", "strength": 82, "why": "Alternative archive code community search engine."}
+{"from": "searchdir:eng:lobsters-se", "to": "searchdir:eng:alternativeto-se", "kind": "alternative_to", "strength": 82, "why": "Alternative archive code community search engine."}
+{"from": "searchdir:eng:devpost-api-se", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:devpost-api-se", "to": "searchdir:eng:openalternative-se", "kind": "alternative_to", "strength": 82, "why": "Alternative archive code community search engine."}
+{"from": "searchdir:eng:devpost-api-se", "to": "searchdir:eng:alternativeto-se", "kind": "alternative_to", "strength": 82, "why": "Alternative archive code community search engine."}
+{"from": "searchdir:eng:devpost-api-se", "to": "searchdir:eng:itch-jams-se", "kind": "alternative_to", "strength": 82, "why": "Alternative archive code community search engine."}
+{"from": "searchdir:eng:openalternative-se", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:openalternative-se", "to": "searchdir:eng:alternativeto-se", "kind": "alternative_to", "strength": 82, "why": "Alternative archive code community search engine."}
+{"from": "searchdir:eng:openalternative-se", "to": "searchdir:eng:itch-jams-se", "kind": "alternative_to", "strength": 82, "why": "Alternative archive code community search engine."}
+{"from": "searchdir:eng:openalternative-se", "to": "searchdir:eng:common-crawl-cdx", "kind": "alternative_to", "strength": 82, "why": "Alternative archive code community search engine."}
+{"from": "searchdir:eng:alternativeto-se", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:alternativeto-se", "to": "searchdir:eng:itch-jams-se", "kind": "alternative_to", "strength": 82, "why": "Alternative archive code community search engine."}
+{"from": "searchdir:eng:alternativeto-se", "to": "searchdir:eng:common-crawl-cdx", "kind": "alternative_to", "strength": 82, "why": "Alternative archive code community search engine."}
+{"from": "searchdir:eng:alternativeto-se", "to": "searchdir:eng:wayback-cdx", "kind": "alternative_to", "strength": 82, "why": "Alternative archive code community search engine."}
+{"from": "searchdir:eng:itch-jams-se", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:itch-jams-se", "to": "searchdir:eng:common-crawl-cdx", "kind": "alternative_to", "strength": 82, "why": "Alternative archive code community search engine."}
+{"from": "searchdir:eng:itch-jams-se", "to": "searchdir:eng:wayback-cdx", "kind": "alternative_to", "strength": 82, "why": "Alternative archive code community search engine."}
+{"from": "searchdir:eng:itch-jams-se", "to": "searchdir:eng:gdelt-doc", "kind": "alternative_to", "strength": 82, "why": "Alternative archive code community search engine."}
+{"from": "searchdir:eng:clinicaltrials-api-se", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:clinicaltrials-api-se", "to": "searchdir:eng:openfda-api-se", "kind": "alternative_to", "strength": 82, "why": "Alternative primary academic gov search engine."}
+{"from": "searchdir:eng:clinicaltrials-api-se", "to": "searchdir:eng:openalex", "kind": "alternative_to", "strength": 82, "why": "Alternative primary academic gov search engine."}
+{"from": "searchdir:eng:clinicaltrials-api-se", "to": "searchdir:eng:semantic-scholar", "kind": "alternative_to", "strength": 82, "why": "Alternative primary academic gov search engine."}
+{"from": "searchdir:eng:openfda-api-se", "to": "searchdir:overview", "kind": "belongs_to", "strength": 92, "why": "Cataloged in Agent Search Engines Directory."}
+{"from": "searchdir:eng:openfda-api-se", "to": "searchdir:eng:openalex", "kind": "alternative_to", "strength": 82, "why": "Alternative primary academic gov search engine."}
+{"from": "searchdir:eng:openfda-api-se", "to": "searchdir:eng:semantic-scholar", "kind": "alternative_to", "strength": 82, "why": "Alternative primary academic gov search engine."}
+{"from": "searchdir:eng:openfda-api-se", "to": "searchdir:eng:arxiv", "kind": "alternative_to", "strength": 82, "why": "Alternative primary academic gov search engine."}
+{"from": "chaos:chaos-mesh", "to": "chaos:litmuschaos", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in chaos engineering toolkits."}
+{"from": "chaos:chaos-mesh", "to": "chaos:chaostoolkit", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in chaos engineering toolkits."}
+{"from": "chaos:chaos-mesh", "to": "chaos:toxiproxy", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in chaos engineering toolkits."}
+{"from": "chaos:litmuschaos", "to": "chaos:chaostoolkit", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in chaos engineering toolkits."}
+{"from": "chaos:litmuschaos", "to": "chaos:toxiproxy", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in chaos engineering toolkits."}
+{"from": "chaos:litmuschaos", "to": "chaos:pumba", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in chaos engineering toolkits."}
+{"from": "chaos:chaostoolkit", "to": "chaos:toxiproxy", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in chaos engineering toolkits."}
+{"from": "chaos:chaostoolkit", "to": "chaos:pumba", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in chaos engineering toolkits."}
+{"from": "chaos:chaostoolkit", "to": "chaos:chaosblade", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in chaos engineering toolkits."}
+{"from": "chaos:toxiproxy", "to": "chaos:pumba", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in chaos engineering toolkits."}
+{"from": "chaos:toxiproxy", "to": "chaos:chaosblade", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in chaos engineering toolkits."}
+{"from": "chaos:toxiproxy", "to": "chaos:krkn", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in chaos engineering toolkits."}
+{"from": "chaos:pumba", "to": "chaos:chaosblade", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in chaos engineering toolkits."}
+{"from": "chaos:pumba", "to": "chaos:krkn", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in chaos engineering toolkits."}
+{"from": "chaos:pumba", "to": "chaos:chaos-monkey", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in chaos engineering toolkits."}
+{"from": "chaos:chaosblade", "to": "chaos:krkn", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in chaos engineering toolkits."}
+{"from": "chaos:chaosblade", "to": "chaos:chaos-monkey", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in chaos engineering toolkits."}
+{"from": "chaos:chaosblade", "to": "chaos:powerfulseal", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in chaos engineering toolkits."}
+{"from": "chaos:krkn", "to": "chaos:chaos-monkey", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in chaos engineering toolkits."}
+{"from": "chaos:krkn", "to": "chaos:powerfulseal", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in chaos engineering toolkits."}
+{"from": "chaos:krkn", "to": "chaos:chaoskube", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in chaos engineering toolkits."}
+{"from": "chaos:chaos-monkey", "to": "chaos:powerfulseal", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in chaos engineering toolkits."}
+{"from": "chaos:chaos-monkey", "to": "chaos:chaoskube", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in chaos engineering toolkits."}
+{"from": "chaos:chaos-monkey", "to": "chaos:kube-monkey", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in chaos engineering toolkits."}
+{"from": "chaos:powerfulseal", "to": "chaos:chaoskube", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in chaos engineering toolkits."}
+{"from": "chaos:powerfulseal", "to": "chaos:kube-monkey", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in chaos engineering toolkits."}
+{"from": "chaos:powerfulseal", "to": "chaos:aws-fis", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in chaos engineering toolkits."}
+{"from": "chaos:chaoskube", "to": "chaos:kube-monkey", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in chaos engineering toolkits."}
+{"from": "chaos:chaoskube", "to": "chaos:aws-fis", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in chaos engineering toolkits."}
+{"from": "chaos:chaoskube", "to": "chaos:azure-chaos-studio", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in chaos engineering toolkits."}
+{"from": "chaos:kube-monkey", "to": "chaos:aws-fis", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in chaos engineering toolkits."}
+{"from": "chaos:kube-monkey", "to": "chaos:azure-chaos-studio", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in chaos engineering toolkits."}
+{"from": "chaos:kube-monkey", "to": "chaos:istio-fault", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in chaos engineering toolkits."}
+{"from": "chaos:aws-fis", "to": "chaos:azure-chaos-studio", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in chaos engineering toolkits."}
+{"from": "chaos:aws-fis", "to": "chaos:istio-fault", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in chaos engineering toolkits."}
+{"from": "chaos:aws-fis", "to": "chaos:steadybit", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in chaos engineering toolkits."}
+{"from": "chaos:azure-chaos-studio", "to": "chaos:istio-fault", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in chaos engineering toolkits."}
+{"from": "chaos:azure-chaos-studio", "to": "chaos:steadybit", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in chaos engineering toolkits."}
+{"from": "chaos:azure-chaos-studio", "to": "chaos:gremlin", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in chaos engineering toolkits."}
+{"from": "chaos:istio-fault", "to": "chaos:steadybit", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in chaos engineering toolkits."}
+{"from": "chaos:istio-fault", "to": "chaos:gremlin", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in chaos engineering toolkits."}
+{"from": "chaos:istio-fault", "to": "chaos:chaos-mesh", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in chaos engineering toolkits."}
+{"from": "chaos:steadybit", "to": "chaos:gremlin", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in chaos engineering toolkits."}
+{"from": "chaos:steadybit", "to": "chaos:chaos-mesh", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in chaos engineering toolkits."}
+{"from": "chaos:steadybit", "to": "chaos:litmuschaos", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in chaos engineering toolkits."}
+{"from": "chaos:gremlin", "to": "chaos:chaos-mesh", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in chaos engineering toolkits."}
+{"from": "chaos:gremlin", "to": "chaos:litmuschaos", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in chaos engineering toolkits."}
+{"from": "chaos:gremlin", "to": "chaos:chaostoolkit", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in chaos engineering toolkits."}
+{"from": "dst:jepsen", "to": "dst:turmoil", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in deterministic simulation and fuzzing."}
+{"from": "dst:jepsen", "to": "dst:madsim", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in deterministic simulation and fuzzing."}
+{"from": "dst:jepsen", "to": "dst:foundationdb-sim", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in deterministic simulation and fuzzing."}
+{"from": "dst:turmoil", "to": "dst:madsim", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in deterministic simulation and fuzzing."}
+{"from": "dst:turmoil", "to": "dst:foundationdb-sim", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in deterministic simulation and fuzzing."}
+{"from": "dst:turmoil", "to": "dst:tigerbeetle-vopr", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in deterministic simulation and fuzzing."}
+{"from": "dst:madsim", "to": "dst:foundationdb-sim", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in deterministic simulation and fuzzing."}
+{"from": "dst:madsim", "to": "dst:tigerbeetle-vopr", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in deterministic simulation and fuzzing."}
+{"from": "dst:madsim", "to": "dst:antithesis", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in deterministic simulation and fuzzing."}
+{"from": "dst:foundationdb-sim", "to": "dst:tigerbeetle-vopr", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in deterministic simulation and fuzzing."}
+{"from": "dst:foundationdb-sim", "to": "dst:antithesis", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in deterministic simulation and fuzzing."}
+{"from": "dst:foundationdb-sim", "to": "dst:hypothesis", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in deterministic simulation and fuzzing."}
+{"from": "dst:tigerbeetle-vopr", "to": "dst:antithesis", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in deterministic simulation and fuzzing."}
+{"from": "dst:tigerbeetle-vopr", "to": "dst:hypothesis", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in deterministic simulation and fuzzing."}
+{"from": "dst:tigerbeetle-vopr", "to": "dst:proptest", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in deterministic simulation and fuzzing."}
+{"from": "dst:antithesis", "to": "dst:hypothesis", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in deterministic simulation and fuzzing."}
+{"from": "dst:antithesis", "to": "dst:proptest", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in deterministic simulation and fuzzing."}
+{"from": "dst:antithesis", "to": "dst:aflplusplus", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in deterministic simulation and fuzzing."}
+{"from": "dst:hypothesis", "to": "dst:proptest", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in deterministic simulation and fuzzing."}
+{"from": "dst:hypothesis", "to": "dst:aflplusplus", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in deterministic simulation and fuzzing."}
+{"from": "dst:hypothesis", "to": "dst:oss-fuzz", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in deterministic simulation and fuzzing."}
+{"from": "dst:proptest", "to": "dst:aflplusplus", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in deterministic simulation and fuzzing."}
+{"from": "dst:proptest", "to": "dst:oss-fuzz", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in deterministic simulation and fuzzing."}
+{"from": "dst:proptest", "to": "dst:stateright", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in deterministic simulation and fuzzing."}
+{"from": "dst:aflplusplus", "to": "dst:oss-fuzz", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in deterministic simulation and fuzzing."}
+{"from": "dst:aflplusplus", "to": "dst:stateright", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in deterministic simulation and fuzzing."}
+{"from": "dst:aflplusplus", "to": "dst:tlaplus", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in deterministic simulation and fuzzing."}
+{"from": "dst:oss-fuzz", "to": "dst:stateright", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in deterministic simulation and fuzzing."}
+{"from": "dst:oss-fuzz", "to": "dst:tlaplus", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in deterministic simulation and fuzzing."}
+{"from": "dst:oss-fuzz", "to": "dst:jepsen", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in deterministic simulation and fuzzing."}
+{"from": "dst:stateright", "to": "dst:tlaplus", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in deterministic simulation and fuzzing."}
+{"from": "dst:stateright", "to": "dst:jepsen", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in deterministic simulation and fuzzing."}
+{"from": "dst:stateright", "to": "dst:turmoil", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in deterministic simulation and fuzzing."}
+{"from": "dst:tlaplus", "to": "dst:jepsen", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in deterministic simulation and fuzzing."}
+{"from": "dst:tlaplus", "to": "dst:turmoil", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in deterministic simulation and fuzzing."}
+{"from": "dst:tlaplus", "to": "dst:madsim", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in deterministic simulation and fuzzing."}
+{"from": "swarm:openai-agents-sdk", "to": "swarm:langgraph", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in swarm and multi-agent toolkits."}
+{"from": "swarm:openai-agents-sdk", "to": "swarm:autogen", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in swarm and multi-agent toolkits."}
+{"from": "swarm:openai-agents-sdk", "to": "swarm:crewai", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in swarm and multi-agent toolkits."}
+{"from": "swarm:langgraph", "to": "swarm:autogen", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in swarm and multi-agent toolkits."}
+{"from": "swarm:langgraph", "to": "swarm:crewai", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in swarm and multi-agent toolkits."}
+{"from": "swarm:langgraph", "to": "swarm:pydantic-ai", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in swarm and multi-agent toolkits."}
+{"from": "swarm:autogen", "to": "swarm:crewai", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in swarm and multi-agent toolkits."}
+{"from": "swarm:autogen", "to": "swarm:pydantic-ai", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in swarm and multi-agent toolkits."}
+{"from": "swarm:autogen", "to": "swarm:strands-agents", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in swarm and multi-agent toolkits."}
+{"from": "swarm:crewai", "to": "swarm:pydantic-ai", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in swarm and multi-agent toolkits."}
+{"from": "swarm:crewai", "to": "swarm:strands-agents", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in swarm and multi-agent toolkits."}
+{"from": "swarm:crewai", "to": "swarm:google-adk", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in swarm and multi-agent toolkits."}
+{"from": "swarm:pydantic-ai", "to": "swarm:strands-agents", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in swarm and multi-agent toolkits."}
+{"from": "swarm:pydantic-ai", "to": "swarm:google-adk", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in swarm and multi-agent toolkits."}
+{"from": "swarm:pydantic-ai", "to": "swarm:claude-agent-sdk", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in swarm and multi-agent toolkits."}
+{"from": "swarm:strands-agents", "to": "swarm:google-adk", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in swarm and multi-agent toolkits."}
+{"from": "swarm:strands-agents", "to": "swarm:claude-agent-sdk", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in swarm and multi-agent toolkits."}
+{"from": "swarm:strands-agents", "to": "swarm:ray-rllib", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in swarm and multi-agent toolkits."}
+{"from": "swarm:google-adk", "to": "swarm:claude-agent-sdk", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in swarm and multi-agent toolkits."}
+{"from": "swarm:google-adk", "to": "swarm:ray-rllib", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in swarm and multi-agent toolkits."}
+{"from": "swarm:google-adk", "to": "swarm:pettingzoo", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in swarm and multi-agent toolkits."}
+{"from": "swarm:claude-agent-sdk", "to": "swarm:ray-rllib", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in swarm and multi-agent toolkits."}
+{"from": "swarm:claude-agent-sdk", "to": "swarm:pettingzoo", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in swarm and multi-agent toolkits."}
+{"from": "swarm:claude-agent-sdk", "to": "swarm:mesa", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in swarm and multi-agent toolkits."}
+{"from": "swarm:ray-rllib", "to": "swarm:pettingzoo", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in swarm and multi-agent toolkits."}
+{"from": "swarm:ray-rllib", "to": "swarm:mesa", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in swarm and multi-agent toolkits."}
+{"from": "swarm:ray-rllib", "to": "swarm:netlogo", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in swarm and multi-agent toolkits."}
+{"from": "swarm:pettingzoo", "to": "swarm:mesa", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in swarm and multi-agent toolkits."}
+{"from": "swarm:pettingzoo", "to": "swarm:netlogo", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in swarm and multi-agent toolkits."}
+{"from": "swarm:pettingzoo", "to": "swarm:flamegpu2", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in swarm and multi-agent toolkits."}
+{"from": "swarm:mesa", "to": "swarm:netlogo", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in swarm and multi-agent toolkits."}
+{"from": "swarm:mesa", "to": "swarm:flamegpu2", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in swarm and multi-agent toolkits."}
+{"from": "swarm:mesa", "to": "swarm:camel-ai", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in swarm and multi-agent toolkits."}
+{"from": "swarm:netlogo", "to": "swarm:flamegpu2", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in swarm and multi-agent toolkits."}
+{"from": "swarm:netlogo", "to": "swarm:camel-ai", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in swarm and multi-agent toolkits."}
+{"from": "swarm:netlogo", "to": "swarm:metagpt", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in swarm and multi-agent toolkits."}
+{"from": "swarm:flamegpu2", "to": "swarm:camel-ai", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in swarm and multi-agent toolkits."}
+{"from": "swarm:flamegpu2", "to": "swarm:metagpt", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in swarm and multi-agent toolkits."}
+{"from": "swarm:flamegpu2", "to": "swarm:swarms-framework", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in swarm and multi-agent toolkits."}
+{"from": "swarm:pyribs", "to": "swarm:qdax", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in quality diversity and evolutionary swarms."}
+{"from": "swarm:pyribs", "to": "swarm:deap", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in quality diversity and evolutionary swarms."}
+{"from": "swarm:pyribs", "to": "swarm:evox", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in quality diversity and evolutionary swarms."}
+{"from": "swarm:qdax", "to": "swarm:deap", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in quality diversity and evolutionary swarms."}
+{"from": "swarm:qdax", "to": "swarm:evox", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in quality diversity and evolutionary swarms."}
+{"from": "swarm:qdax", "to": "swarm:openevolve", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in quality diversity and evolutionary swarms."}
+{"from": "swarm:deap", "to": "swarm:evox", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in quality diversity and evolutionary swarms."}
+{"from": "swarm:deap", "to": "swarm:openevolve", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in quality diversity and evolutionary swarms."}
+{"from": "swarm:deap", "to": "swarm:nevergrad", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in quality diversity and evolutionary swarms."}
+{"from": "swarm:evox", "to": "swarm:openevolve", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in quality diversity and evolutionary swarms."}
+{"from": "swarm:evox", "to": "swarm:nevergrad", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in quality diversity and evolutionary swarms."}
+{"from": "swarm:evox", "to": "swarm:optuna", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in quality diversity and evolutionary swarms."}
+{"from": "swarm:openevolve", "to": "swarm:nevergrad", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in quality diversity and evolutionary swarms."}
+{"from": "swarm:openevolve", "to": "swarm:optuna", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in quality diversity and evolutionary swarms."}
+{"from": "swarm:openevolve", "to": "swarm:pymoo", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in quality diversity and evolutionary swarms."}
+{"from": "swarm:nevergrad", "to": "swarm:optuna", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in quality diversity and evolutionary swarms."}
+{"from": "swarm:nevergrad", "to": "swarm:pymoo", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in quality diversity and evolutionary swarms."}
+{"from": "swarm:nevergrad", "to": "swarm:pyswarms", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in quality diversity and evolutionary swarms."}
+{"from": "swarm:optuna", "to": "swarm:pymoo", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in quality diversity and evolutionary swarms."}
+{"from": "swarm:optuna", "to": "swarm:pyswarms", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in quality diversity and evolutionary swarms."}
+{"from": "swarm:optuna", "to": "swarm:harmony-pareto-evolver", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in quality diversity and evolutionary swarms."}
+{"from": "swarm:camel-ai", "to": "swarm:metagpt", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in swarm and multi-agent toolkits."}
+{"from": "swarm:camel-ai", "to": "swarm:swarms-framework", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in swarm and multi-agent toolkits."}
+{"from": "swarm:camel-ai", "to": "swarm:multi-agent-debate", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in swarm and multi-agent toolkits."}
+{"from": "swarm:metagpt", "to": "swarm:swarms-framework", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in swarm and multi-agent toolkits."}
+{"from": "swarm:metagpt", "to": "swarm:multi-agent-debate", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in swarm and multi-agent toolkits."}
+{"from": "swarm:metagpt", "to": "swarm:openai-agents-sdk", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in swarm and multi-agent toolkits."}
+{"from": "swarm:swarms-framework", "to": "swarm:multi-agent-debate", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in swarm and multi-agent toolkits."}
+{"from": "swarm:swarms-framework", "to": "swarm:openai-agents-sdk", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in swarm and multi-agent toolkits."}
+{"from": "swarm:swarms-framework", "to": "swarm:langgraph", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in swarm and multi-agent toolkits."}
+{"from": "swarm:pymoo", "to": "swarm:pyswarms", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in quality diversity and evolutionary swarms."}
+{"from": "swarm:pymoo", "to": "swarm:harmony-pareto-evolver", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in quality diversity and evolutionary swarms."}
+{"from": "swarm:pymoo", "to": "swarm:pyribs", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in quality diversity and evolutionary swarms."}
+{"from": "swarm:pyswarms", "to": "swarm:harmony-pareto-evolver", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in quality diversity and evolutionary swarms."}
+{"from": "swarm:pyswarms", "to": "swarm:pyribs", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in quality diversity and evolutionary swarms."}
+{"from": "swarm:pyswarms", "to": "swarm:qdax", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in quality diversity and evolutionary swarms."}
+{"from": "swarm:harmony-pareto-evolver", "to": "swarm:pyribs", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in quality diversity and evolutionary swarms."}
+{"from": "swarm:harmony-pareto-evolver", "to": "swarm:qdax", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in quality diversity and evolutionary swarms."}
+{"from": "swarm:harmony-pareto-evolver", "to": "swarm:deap", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in quality diversity and evolutionary swarms."}
+{"from": "swarm:multi-agent-debate", "to": "swarm:openai-agents-sdk", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in swarm and multi-agent toolkits."}
+{"from": "swarm:multi-agent-debate", "to": "swarm:langgraph", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in swarm and multi-agent toolkits."}
+{"from": "swarm:multi-agent-debate", "to": "swarm:autogen", "kind": "alternative_to", "strength": 84, "why": "Peer toolkit in swarm and multi-agent toolkits."}
 {"from": "wanted:lawn:jobber", "to": "wanted:lawn:service-autopilot", "kind": "alternative_to", "strength": 84, "why": "Alternative option in the same landscaping route scheduling software category."}
 {"from": "wanted:lawn:jobber", "to": "wanted:lawn:yardbook", "kind": "alternative_to", "strength": 84, "why": "Alternative option in the same landscaping route scheduling software category."}
 {"from": "wanted:lawn:jobber", "to": "wanted:lawn:housecallpro", "kind": "alternative_to", "strength": 84, "why": "Alternative option in the same landscaping route scheduling software category."}

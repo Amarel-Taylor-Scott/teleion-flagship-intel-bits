@@ -1,0 +1,2237 @@
+{
+  "schema": "agent-search-engines-directory.v1",
+  "updated_at": "2026-12-25",
+  "engine_count": 132,
+  "engines": [
+    {
+      "id": "mojeek",
+      "name": "Mojeek",
+      "quadrant": "independent_web",
+      "category": "independent_index",
+      "locales": [
+        "global",
+        "en-US",
+        "en-GB"
+      ],
+      "url": "https://www.mojeek.com/",
+      "query_url_template": "https://www.mojeek.com/search?q={q}",
+      "has_api": true,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "Independent UK-based search engine running its own web crawler and multi-billion-page index without relying on Google or Bing results, plus a paid JSON search API."
+    },
+    {
+      "id": "marginalia",
+      "name": "Marginalia Search",
+      "quadrant": "independent_web",
+      "category": "indie_web_index",
+      "locales": [
+        "global",
+        "en-US"
+      ],
+      "url": "https://search.marginalia.nu/",
+      "query_url_template": "https://search.marginalia.nu/search?query={q}",
+      "has_api": true,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "Open-source independent search engine favoring small, text-heavy, non-commercial indie blogs, documentation, and personal technical sites while downranking ad/tracker-heavy SEO pages."
+    },
+    {
+      "id": "brave-search",
+      "name": "Brave Search",
+      "quadrant": "independent_web",
+      "category": "independent_index",
+      "locales": [
+        "global",
+        "en-US",
+        "ja-JP",
+        "de-DE",
+        "fr-FR",
+        "es-ES",
+        "pt-BR"
+      ],
+      "url": "https://search.brave.com/",
+      "query_url_template": "https://search.brave.com/search?q={q}",
+      "has_api": true,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "Independent web search index built from scratch with zero Google/Bing fallback, exposing an official Search API supporting search_lang and country locale parameters and a free monthly query tier."
+    },
+    {
+      "id": "searxng",
+      "name": "SearXNG",
+      "quadrant": "independent_web",
+      "category": "metasearch",
+      "locales": [
+        "global",
+        "en-US",
+        "de-DE",
+        "fr-FR",
+        "es-ES",
+        "ja-JP",
+        "pt-BR",
+        "zh-CN"
+      ],
+      "url": "https://github.com/searxng/searxng",
+      "query_url_template": "https://docs.searxng.org/",
+      "has_api": true,
+      "independent_index": false,
+      "free_tier": true,
+      "description": "Open-source AGPL self-hostable metasearch engine aggregating 70+ web, academic, news, code, and regional search engines with configurable JSON output and per-locale fan-out."
+    },
+    {
+      "id": "stract",
+      "name": "Stract",
+      "quadrant": "independent_web",
+      "category": "independent_index",
+      "locales": [
+        "global",
+        "en-US"
+      ],
+      "url": "https://stract.com/",
+      "query_url_template": "https://stract.com/search?q={q}",
+      "has_api": true,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "Open-source independent web search engine with transparent ranking optics allowing users and agents to customize domain boosts, opt-outs, and open index queries."
+    },
+    {
+      "id": "yacy",
+      "name": "YaCy Peer-to-Peer Search",
+      "quadrant": "independent_web",
+      "category": "decentralized_p2p",
+      "locales": [
+        "global",
+        "en-US",
+        "de-DE"
+      ],
+      "url": "https://yacy.net/",
+      "query_url_template": "https://yacy.net/",
+      "has_api": true,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "Free open-source decentralized peer-to-peer search engine and local intranet crawler exposing JSON/XML search endpoints without a central ranking gatekeeper."
+    },
+    {
+      "id": "wiby",
+      "name": "Wiby Classic Web Search",
+      "quadrant": "independent_web",
+      "category": "indie_web_index",
+      "locales": [
+        "global",
+        "en-US"
+      ],
+      "url": "https://wiby.me/",
+      "query_url_template": "https://wiby.me/?q={q}",
+      "has_api": false,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "Curated independent search engine indexing classic, lightweight, ad-free HTML hobbyist, technical, and educational pages across the small web."
+    },
+    {
+      "id": "kagi",
+      "name": "Kagi Search",
+      "quadrant": "independent_web",
+      "category": "curated_search",
+      "locales": [
+        "global",
+        "en-US",
+        "de-DE",
+        "fr-FR",
+        "ja-JP"
+      ],
+      "url": "https://kagi.com/",
+      "query_url_template": "https://kagi.com/search?q={q}",
+      "has_api": true,
+      "independent_index": true,
+      "free_tier": false,
+      "description": "Ad-free paid search engine combining its own Teclis non-commercial index with custom Lenses, domain downranking, region switching, and Search/Enrichment APIs."
+    },
+    {
+      "id": "qwant",
+      "name": "Qwant",
+      "quadrant": "independent_web",
+      "category": "privacy_eu",
+      "locales": [
+        "fr-FR",
+        "de-DE",
+        "es-ES",
+        "en-US",
+        "eu"
+      ],
+      "url": "https://www.qwant.com/",
+      "query_url_template": "https://www.qwant.com/?q={q}&l={lang}",
+      "has_api": false,
+      "independent_index": false,
+      "free_tier": true,
+      "description": "French/European privacy-focused search engine with strong French and EU regional coverage and explicit locale selection."
+    },
+    {
+      "id": "ecosia",
+      "name": "Ecosia",
+      "quadrant": "independent_web",
+      "category": "privacy_eu",
+      "locales": [
+        "de-DE",
+        "en-US",
+        "fr-FR",
+        "es-ES",
+        "global"
+      ],
+      "url": "https://www.ecosia.org/",
+      "query_url_template": "https://www.ecosia.org/search?q={q}",
+      "has_api": false,
+      "independent_index": false,
+      "free_tier": true,
+      "description": "Berlin-based search engine supporting multi-country regional switches and dedicating search revenue to reforestation projects."
+    },
+    {
+      "id": "metager",
+      "name": "MetaGer",
+      "quadrant": "independent_web",
+      "category": "metasearch",
+      "locales": [
+        "de-DE",
+        "en-US",
+        "es-ES"
+      ],
+      "url": "https://metager.org/",
+      "query_url_template": "https://metager.org/meta/meta.ger3?eingabe={q}",
+      "has_api": false,
+      "independent_index": false,
+      "free_tier": true,
+      "description": "German non-profit open-source metasearch engine combining multiple indexes with strong German-language coverage and anonymous proxy opening."
+    },
+    {
+      "id": "swisscows",
+      "name": "Swisscows",
+      "quadrant": "independent_web",
+      "category": "privacy_eu",
+      "locales": [
+        "de-DE",
+        "fr-FR",
+        "en-US"
+      ],
+      "url": "https://swisscows.com/",
+      "query_url_template": "https://swisscows.com/en/web?query={q}",
+      "has_api": false,
+      "independent_index": false,
+      "free_tier": true,
+      "description": "Swiss privacy-oriented semantic search engine hosted in Switzerland with strong DACH (Germany, Austria, Switzerland) coverage."
+    },
+    {
+      "id": "duckduckgo",
+      "name": "DuckDuckGo",
+      "quadrant": "independent_web",
+      "category": "privacy_search",
+      "locales": [
+        "global",
+        "en-US",
+        "de-DE",
+        "fr-FR",
+        "es-ES",
+        "ja-JP",
+        "pt-BR"
+      ],
+      "url": "https://duckduckgo.com/",
+      "query_url_template": "https://duckduckgo.com/?q={q}&kl={region}-{lang}",
+      "has_api": true,
+      "independent_index": false,
+      "free_tier": true,
+      "description": "Privacy search engine supporting 50+ explicit region-language codes via the kl parameter (e.g. jp-jp, de-de, br-pt, ph-en) plus an Instant Answer JSON API."
+    },
+    {
+      "id": "startpage",
+      "name": "Startpage",
+      "quadrant": "independent_web",
+      "category": "privacy_search",
+      "locales": [
+        "global",
+        "en-US",
+        "nl-NL",
+        "de-DE"
+      ],
+      "url": "https://www.startpage.com/",
+      "query_url_template": "https://www.startpage.com/sp/search?query={q}",
+      "has_api": false,
+      "independent_index": false,
+      "free_tier": true,
+      "description": "Dutch privacy search proxy delivering unpersonalized web results without user profile tracking or bubble-filter drift."
+    },
+    {
+      "id": "yep",
+      "name": "Yep Search (Ahrefs)",
+      "quadrant": "independent_web",
+      "category": "independent_index",
+      "locales": [
+        "global",
+        "en-US"
+      ],
+      "url": "https://yep.com/",
+      "query_url_template": "https://yep.com/web?q={q}",
+      "has_api": false,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "Independent web search engine powered by the AhrefsBot crawler index, providing an alternative ranking signal outside Google and Bing."
+    },
+    {
+      "id": "exa-search",
+      "name": "Exa Neural Search API",
+      "quadrant": "independent_web",
+      "category": "agent_search_api",
+      "locales": [
+        "global",
+        "en-US"
+      ],
+      "url": "https://exa.ai/",
+      "query_url_template": "https://exa.ai/",
+      "has_api": true,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "Neural embedding web search engine and contents API built specifically for AI agents to find semantically similar pages, papers, companies, and repositories."
+    },
+    {
+      "id": "tavily-search",
+      "name": "Tavily Agent Search API",
+      "quadrant": "independent_web",
+      "category": "agent_search_api",
+      "locales": [
+        "global",
+        "en-US"
+      ],
+      "url": "https://tavily.com/",
+      "query_url_template": "https://tavily.com/",
+      "has_api": true,
+      "independent_index": false,
+      "free_tier": true,
+      "description": "AI-agent search and extraction REST API returning clean ranked snippets, raw content, and domain-filtered answers with free monthly research credits."
+    },
+    {
+      "id": "jina-search",
+      "name": "Jina Search and Reader (s.jina.ai / r.jina.ai)",
+      "quadrant": "independent_web",
+      "category": "agent_search_api",
+      "locales": [
+        "global",
+        "en-US",
+        "zh-CN"
+      ],
+      "url": "https://jina.ai/reader/",
+      "query_url_template": "https://s.jina.ai/{q}",
+      "has_api": true,
+      "independent_index": false,
+      "free_tier": true,
+      "description": "Agent-friendly web search and URL-to-Markdown conversion endpoints turning live web search results and pages into clean LLM-ready Markdown."
+    },
+    {
+      "id": "yahoo-japan",
+      "name": "Yahoo! JAPAN Search",
+      "quadrant": "regional_locale",
+      "category": "regional_web",
+      "locales": [
+        "ja-JP",
+        "ja"
+      ],
+      "url": "https://search.yahoo.co.jp/",
+      "query_url_template": "https://search.yahoo.co.jp/search?p={q}",
+      "has_api": false,
+      "independent_index": false,
+      "free_tier": true,
+      "description": "Leading Japanese-language consumer and local business search portal surfacing domestic Japanese companies, municipal notices, and local product pricing."
+    },
+    {
+      "id": "j-stage",
+      "name": "J-STAGE (Japan Science and Technology Agency)",
+      "quadrant": "regional_locale",
+      "category": "regional_academic",
+      "locales": [
+        "ja-JP",
+        "ja",
+        "en-US"
+      ],
+      "url": "https://www.jstage.jst.go.jp/",
+      "query_url_template": "https://www.jstage.jst.go.jp/result/global/-char/en?globalSearchKey={q}",
+      "has_api": true,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "Official Japanese open-access electronic journal platform hosting millions of Japanese and English peer-reviewed science, engineering, and medical papers with open metadata APIs."
+    },
+    {
+      "id": "cinii-research",
+      "name": "CiNii Research (NII Japan)",
+      "quadrant": "regional_locale",
+      "category": "regional_academic",
+      "locales": [
+        "ja-JP",
+        "ja",
+        "en-US"
+      ],
+      "url": "https://cir.nii.ac.jp/",
+      "query_url_template": "https://cir.nii.ac.jp/all?q={q}",
+      "has_api": true,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "National Institute of Informatics (Japan) unified research search engine indexing Japanese papers, datasets, doctoral dissertations, and research grants with OpenSearch API."
+    },
+    {
+      "id": "ndl-digital",
+      "name": "National Diet Library Digital Collections (Japan)",
+      "quadrant": "regional_locale",
+      "category": "regional_archive",
+      "locales": [
+        "ja-JP",
+        "ja"
+      ],
+      "url": "https://dl.ndl.go.jp/",
+      "query_url_template": "https://dl.ndl.go.jp/search/searchResult?keyword={q}",
+      "has_api": true,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "Official Japanese National Diet Library digital archive providing SRU/OpenSearch API access to digitized books, statutes, government publications, and historical archives."
+    },
+    {
+      "id": "qiita",
+      "name": "Qiita (Japanese Engineering Knowledge Hub)",
+      "quadrant": "regional_locale",
+      "category": "regional_dev",
+      "locales": [
+        "ja-JP",
+        "ja"
+      ],
+      "url": "https://qiita.com/",
+      "query_url_template": "https://qiita.com/search?q={q}",
+      "has_api": true,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "Major Japanese developer technical article platform with a public REST API covering practical Japanese software, cloud, and AI engineering writeups."
+    },
+    {
+      "id": "zenn",
+      "name": "Zenn (Japanese Developer Technical Books & Articles)",
+      "quadrant": "regional_locale",
+      "category": "regional_dev",
+      "locales": [
+        "ja-JP",
+        "ja"
+      ],
+      "url": "https://zenn.dev/",
+      "query_url_template": "https://zenn.dev/search?q={q}",
+      "has_api": false,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "Modern Japanese software engineering publication hub indexing deep technical guides, open-source architecture notes, and developer books in Japanese."
+    },
+    {
+      "id": "naver",
+      "name": "Naver Search & Naver Open API (South Korea)",
+      "quadrant": "regional_locale",
+      "category": "regional_web",
+      "locales": [
+        "ko-KR",
+        "ko"
+      ],
+      "url": "https://www.naver.com/",
+      "query_url_template": "https://search.naver.com/search.naver?query={q}",
+      "has_api": true,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "Dominant South Korean independent search engine indexing Korean blogs, cafes, encyclopedias, shopping, news, and academic entries, with an official Open API."
+    },
+    {
+      "id": "daum",
+      "name": "Daum Search (Kakao, South Korea)",
+      "quadrant": "regional_locale",
+      "category": "regional_web",
+      "locales": [
+        "ko-KR",
+        "ko"
+      ],
+      "url": "https://www.daum.net/",
+      "query_url_template": "https://search.daum.net/search?q={q}",
+      "has_api": true,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "Major South Korean web, news, and knowledge search portal offering an alternative Korean index alongside Naver and Kakao Open Search APIs."
+    },
+    {
+      "id": "kci-korea",
+      "name": "KCI (Korea Citation Index)",
+      "quadrant": "regional_locale",
+      "category": "regional_academic",
+      "locales": [
+        "ko-KR",
+        "ko",
+        "en-US"
+      ],
+      "url": "https://www.kci.go.kr/",
+      "query_url_template": "https://www.kci.go.kr/kciportal/po/search/poArtiSearList.kci",
+      "has_api": true,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "Official National Research Foundation of Korea academic journal and citation database indexing Korean scholarly papers with English abstracts."
+    },
+    {
+      "id": "riss-korea",
+      "name": "RISS (Research Information Sharing Service, Korea)",
+      "quadrant": "regional_locale",
+      "category": "regional_academic",
+      "locales": [
+        "ko-KR",
+        "ko"
+      ],
+      "url": "https://www.riss.kr/",
+      "query_url_template": "https://www.riss.kr/search/Search.do?query={q}",
+      "has_api": false,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "South Korean university consortium search engine covering Korean theses, dissertations, academic monographs, and domestic journal articles."
+    },
+    {
+      "id": "baidu",
+      "name": "Baidu Search (China)",
+      "quadrant": "regional_locale",
+      "category": "regional_web",
+      "locales": [
+        "zh-CN",
+        "zh"
+      ],
+      "url": "https://www.baidu.com/",
+      "query_url_template": "https://www.baidu.com/s?wd={q}",
+      "has_api": false,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "Largest Simplified Chinese independent web search engine covering Chinese tech documentation, Baidu Baike, domestic enterprises, and regulatory bulletins."
+    },
+    {
+      "id": "sogou",
+      "name": "Sogou Search (China)",
+      "quadrant": "regional_locale",
+      "category": "regional_web",
+      "locales": [
+        "zh-CN",
+        "zh"
+      ],
+      "url": "https://www.sogou.com/",
+      "query_url_template": "https://www.sogou.com/web?query={q}",
+      "has_api": false,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "Chinese search engine offering distinct Simplified Chinese web, encyclopedia, and public article search coverage outside Baidu."
+    },
+    {
+      "id": "so-360",
+      "name": "360 Search / So.com (China)",
+      "quadrant": "regional_locale",
+      "category": "regional_web",
+      "locales": [
+        "zh-CN",
+        "zh"
+      ],
+      "url": "https://www.so.com/",
+      "query_url_template": "https://www.so.com/s?q={q}",
+      "has_api": false,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "Independent Chinese web search index providing secondary verification for Simplified Chinese software, enterprise, and documentation searches."
+    },
+    {
+      "id": "gitee",
+      "name": "Gitee (Chinese Open-Source Code Search)",
+      "quadrant": "regional_locale",
+      "category": "regional_code",
+      "locales": [
+        "zh-CN",
+        "zh"
+      ],
+      "url": "https://gitee.com/",
+      "query_url_template": "https://so.gitee.com/?q={q}",
+      "has_api": true,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "Major Chinese Git code hosting and open-source repository search engine surfacing domestic Chinese AI models, embedded firmware, and industrial software projects."
+    },
+    {
+      "id": "ndltd-taiwan",
+      "name": "NDLTD Taiwan (National Digital Library of Theses)",
+      "quadrant": "regional_locale",
+      "category": "regional_academic",
+      "locales": [
+        "zh-TW",
+        "zh",
+        "en-US"
+      ],
+      "url": "https://ndltd.ncl.edu.tw/",
+      "query_url_template": "https://ndltd.ncl.edu.tw/",
+      "has_api": false,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "Official Taiwan National Central Library database indexing Traditional Chinese and English master theses and doctoral dissertations across Taiwanese universities."
+    },
+    {
+      "id": "seznam",
+      "name": "Seznam.cz Search (Czechia)",
+      "quadrant": "regional_locale",
+      "category": "regional_web",
+      "locales": [
+        "cs-CZ",
+        "cs"
+      ],
+      "url": "https://search.seznam.cz/",
+      "query_url_template": "https://search.seznam.cz/?q={q}",
+      "has_api": false,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "Independent Czech search engine operating its own crawler and ranking index with strong Czech and Central European local web, map, and directory coverage."
+    },
+    {
+      "id": "base-search",
+      "name": "BASE (Bielefeld Academic Search Engine, Germany)",
+      "quadrant": "regional_locale",
+      "category": "regional_academic",
+      "locales": [
+        "de-DE",
+        "global",
+        "en-US",
+        "fr-FR",
+        "es-ES"
+      ],
+      "url": "https://www.base-search.net/",
+      "query_url_template": "https://www.base-search.net/Search/Results?lookfor={q}",
+      "has_api": true,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "One of the largest academic search engines globally (400M+ documents across 11,000+ OAI-PMH content providers), operated by Bielefeld University Library with an open API."
+    },
+    {
+      "id": "hal-france",
+      "name": "HAL Open Science Archive (France)",
+      "quadrant": "regional_locale",
+      "category": "regional_academic",
+      "locales": [
+        "fr-FR",
+        "fr",
+        "en-US"
+      ],
+      "url": "https://hal.science/",
+      "query_url_template": "https://hal.science/search/index?q={q}",
+      "has_api": true,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "French national open-access multidisciplinary research archive (CNRS/Inria) exposing a fast public Solr JSON API across French and English scientific papers and preprints."
+    },
+    {
+      "id": "gallica-bnf",
+      "name": "Gallica (Bibliotheque nationale de France)",
+      "quadrant": "regional_locale",
+      "category": "regional_archive",
+      "locales": [
+        "fr-FR",
+        "fr"
+      ],
+      "url": "https://gallica.bnf.fr/",
+      "query_url_template": "https://gallica.bnf.fr/services/engine/search/sru?operation=searchRetrieve&version=1.2&query=gallica+all+%22{q}%22",
+      "has_api": true,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "Digital library of the National Library of France providing public SRU API access to millions of historical French books, newspapers, maps, and legal records."
+    },
+    {
+      "id": "eur-lex",
+      "name": "EUR-Lex (Official European Union Law in 24 Languages)",
+      "quadrant": "regional_locale",
+      "category": "regional_legal",
+      "locales": [
+        "eu",
+        "en-US",
+        "de-DE",
+        "fr-FR",
+        "es-ES",
+        "pt-BR",
+        "cs-CZ"
+      ],
+      "url": "https://eur-lex.europa.eu/",
+      "query_url_template": "https://eur-lex.europa.eu/search.html?scope=EURLEX&text={q}&type=quick",
+      "has_api": true,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "Official EU law search engine indexing treaties, regulations (AI Act, GDPR, DSA), directives, and ECJ case law across all 24 official EU languages with SPARQL/REST APIs."
+    },
+    {
+      "id": "europeana",
+      "name": "Europeana Cultural Heritage Search",
+      "quadrant": "regional_locale",
+      "category": "regional_archive",
+      "locales": [
+        "eu",
+        "en-US",
+        "de-DE",
+        "fr-FR",
+        "es-ES"
+      ],
+      "url": "https://www.europeana.eu/",
+      "query_url_template": "https://www.europeana.eu/en/search?query={q}",
+      "has_api": true,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "Pan-European cultural heritage search engine and Search API indexing 50M+ digitized artworks, books, recordings, and historical artifacts from European institutions."
+    },
+    {
+      "id": "cordis-eu",
+      "name": "CORDIS (EU Research & Horizon Projects Search)",
+      "quadrant": "regional_locale",
+      "category": "regional_gov",
+      "locales": [
+        "eu",
+        "en-US",
+        "de-DE",
+        "fr-FR",
+        "es-ES"
+      ],
+      "url": "https://cordis.europa.eu/",
+      "query_url_template": "https://cordis.europa.eu/search?q={q}",
+      "has_api": true,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "Official European Commission search portal indexing Horizon Europe and Horizon 2020 funded research grants, deliverables, datasets, and consortium results."
+    },
+    {
+      "id": "openaire",
+      "name": "OpenAIRE Explore (European Open Science Graph)",
+      "quadrant": "regional_locale",
+      "category": "regional_academic",
+      "locales": [
+        "eu",
+        "global",
+        "en-US",
+        "de-DE",
+        "fr-FR"
+      ],
+      "url": "https://explore.openaire.eu/",
+      "query_url_template": "https://explore.openaire.eu/search/find?keyword={q}",
+      "has_api": true,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "European open science knowledge graph and REST API linking publications, research datasets, software repositories, and grant funding metadata."
+    },
+    {
+      "id": "yandex-search",
+      "name": "Yandex Search & Yandex Search API",
+      "quadrant": "regional_locale",
+      "category": "regional_web",
+      "locales": [
+        "ru-RU",
+        "ru",
+        "tr-TR"
+      ],
+      "url": "https://yandex.com/",
+      "query_url_template": "https://yandex.com/search/?text={q}",
+      "has_api": true,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "Independent web crawler and search engine with comprehensive Russian, Cyrillic, Eastern European, and Turkish language indexing plus an official cloud Search API."
+    },
+    {
+      "id": "cyberleninka",
+      "name": "CyberLeninka (Open Russian Scientific Library)",
+      "quadrant": "regional_locale",
+      "category": "regional_academic",
+      "locales": [
+        "ru-RU",
+        "ru"
+      ],
+      "url": "https://cyberleninka.ru/",
+      "query_url_template": "https://cyberleninka.ru/search?q={q}",
+      "has_api": false,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "Open-access Russian scientific electronic library indexing millions of Creative Commons peer-reviewed Russian articles across STEM, economics, and law."
+    },
+    {
+      "id": "yaani-turkey",
+      "name": "Yaani Search (Turkey)",
+      "quadrant": "regional_locale",
+      "category": "regional_web",
+      "locales": [
+        "tr-TR",
+        "tr"
+      ],
+      "url": "https://www.yaani.com.tr/",
+      "query_url_template": "https://www.yaani.com.tr/#q={q}",
+      "has_api": false,
+      "independent_index": false,
+      "free_tier": true,
+      "description": "Turkish local web, news, and directory search engine tailored for Turkish-language queries and regional sources."
+    },
+    {
+      "id": "scielo",
+      "name": "SciELO (Scientific Electronic Library Online - LatAm & Iberia)",
+      "quadrant": "regional_locale",
+      "category": "regional_academic",
+      "locales": [
+        "pt-BR",
+        "es-419",
+        "es-ES",
+        "en-US"
+      ],
+      "url": "https://search.scielo.org/",
+      "query_url_template": "https://search.scielo.org/?q={q}&lang={lang}",
+      "has_api": true,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "Leading open-access scientific search engine covering peer-reviewed journals from Brazil, Mexico, Colombia, Chile, Argentina, Spain, Portugal, and South Africa."
+    },
+    {
+      "id": "redalyc",
+      "name": "Redalyc (Latin America & Caribbean Open Access Network)",
+      "quadrant": "regional_locale",
+      "category": "regional_academic",
+      "locales": [
+        "es-419",
+        "pt-BR",
+        "es-ES"
+      ],
+      "url": "https://www.redalyc.org/",
+      "query_url_template": "https://www.redalyc.org/busquedaArticuloFiltros.oa?q={q}",
+      "has_api": false,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "Open-access scientific indexing system covering 1,500+ diamond open-access journals across Latin America, Spain, and Portugal."
+    },
+    {
+      "id": "dialnet",
+      "name": "Dialnet (Hispanic Academic & Legal Search Portal)",
+      "quadrant": "regional_locale",
+      "category": "regional_academic",
+      "locales": [
+        "es-ES",
+        "es-419"
+      ],
+      "url": "https://dialnet.unirioja.es/",
+      "query_url_template": "https://dialnet.unirioja.es/buscar/documentos?querysDismax.DOCUMENTAL_TODO={q}",
+      "has_api": false,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "Major Spanish-language bibliographic search portal indexing Hispanic journal articles, legal analyses, books, and doctoral theses."
+    },
+    {
+      "id": "coccoc-vietnam",
+      "name": "Coc Coc Search (Vietnam)",
+      "quadrant": "regional_locale",
+      "category": "regional_web",
+      "locales": [
+        "vi-VN",
+        "vi"
+      ],
+      "url": "https://coccoc.com/search",
+      "query_url_template": "https://coccoc.com/search?query={q}",
+      "has_api": false,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "Vietnamese local web search engine built with native Vietnamese tokenization, diacritic handling, and local Vietnamese business/government indexing."
+    },
+    {
+      "id": "garuda-indonesia",
+      "name": "Garuda (Garba Rujukan Digital - Indonesia)",
+      "quadrant": "regional_locale",
+      "category": "regional_academic",
+      "locales": [
+        "id-ID",
+        "id",
+        "en-US"
+      ],
+      "url": "https://garuda.kemdikbud.go.id/",
+      "query_url_template": "https://garuda.kemdikbud.go.id/documents?q={q}",
+      "has_api": false,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "Official Indonesian Ministry of Education academic search engine indexing millions of Indonesian scientific journal articles, proceedings, and university publications."
+    },
+    {
+      "id": "neliti-indonesia",
+      "name": "Neliti (Indonesian Research Repository)",
+      "quadrant": "regional_locale",
+      "category": "regional_academic",
+      "locales": [
+        "id-ID",
+        "id",
+        "en-US"
+      ],
+      "url": "https://www.neliti.com/",
+      "query_url_template": "https://www.neliti.com/search?q={q}",
+      "has_api": false,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "Indonesian research and policy repository aggregating Indonesian university journals, policy briefs, and public economic datasets."
+    },
+    {
+      "id": "lawphil-ph",
+      "name": "LawPhil Project (Philippine Laws & Jurisprudence Database)",
+      "quadrant": "regional_locale",
+      "category": "regional_legal",
+      "locales": [
+        "tl-PH",
+        "en-US"
+      ],
+      "url": "https://lawphil.net/",
+      "query_url_template": "https://lawphil.net/",
+      "has_api": false,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "Primary open Philippine legal search repository indexing Republic Acts, Presidential Decrees, Supreme Court jurisprudence, and labor/migrant-worker statutes."
+    },
+    {
+      "id": "official-gazette-ph",
+      "name": "Official Gazette of the Republic of the Philippines",
+      "quadrant": "regional_locale",
+      "category": "regional_gov",
+      "locales": [
+        "tl-PH",
+        "en-US"
+      ],
+      "url": "https://www.officialgazette.gov.ph/",
+      "query_url_template": "https://www.officialgazette.gov.ph/?s={q}",
+      "has_api": false,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "Official journal of the Republic of the Philippines publishing signed laws, executive orders, DMW/DOLE issuances, and public proclamations."
+    },
+    {
+      "id": "shodhganga-india",
+      "name": "Shodhganga (INFLIBNET Indian Theses Repository)",
+      "quadrant": "regional_locale",
+      "category": "regional_academic",
+      "locales": [
+        "hi-IN",
+        "en-US"
+      ],
+      "url": "https://shodhganga.inflibnet.ac.in/",
+      "query_url_template": "https://shodhganga.inflibnet.ac.in/simple-search?query={q}",
+      "has_api": false,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "Open-access digital repository of 500,000+ doctoral theses submitted to Indian universities across engineering, agriculture, economics, and public policy."
+    },
+    {
+      "id": "ajol-africa",
+      "name": "AJOL (African Journals Online)",
+      "quadrant": "regional_locale",
+      "category": "regional_academic",
+      "locales": [
+        "en-ZA",
+        "fr-AF",
+        "global"
+      ],
+      "url": "https://www.ajol.info/",
+      "query_url_template": "https://www.ajol.info/index.php/ajol/search/search?query={q}",
+      "has_api": false,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "Largest online collection of peer-reviewed African-published scholarly journals spanning health, agriculture, engineering, and social sciences across Africa."
+    },
+    {
+      "id": "openalex",
+      "name": "OpenAlex (250M+ Global Works Open API)",
+      "quadrant": "primary_academic_gov",
+      "category": "academic_graph",
+      "locales": [
+        "global",
+        "en-US",
+        "es-ES",
+        "ja-JP",
+        "de-DE",
+        "fr-FR",
+        "zh-CN",
+        "pt-BR"
+      ],
+      "url": "https://openalex.org/",
+      "query_url_template": "https://api.openalex.org/works?search={q}&filter=language:{lang}",
+      "has_api": true,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "Completely free CC0 open catalog of 250M+ global scholarly works, authors, institutions, concepts, and citation graphs with native language filtering via REST API."
+    },
+    {
+      "id": "semantic-scholar",
+      "name": "Semantic Scholar API",
+      "quadrant": "primary_academic_gov",
+      "category": "academic_graph",
+      "locales": [
+        "global",
+        "en-US"
+      ],
+      "url": "https://www.semanticscholar.org/",
+      "query_url_template": "https://www.semanticscholar.org/search?q={q}",
+      "has_api": true,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "AI2 scholarly search engine and REST API providing citation contexts, TLDRs, open-access PDF links, and influential-citation counts across 200M+ papers."
+    },
+    {
+      "id": "arxiv",
+      "name": "arXiv Preprint Search & Atom API",
+      "quadrant": "primary_academic_gov",
+      "category": "preprints",
+      "locales": [
+        "global",
+        "en-US"
+      ],
+      "url": "https://arxiv.org/",
+      "query_url_template": "https://export.arxiv.org/api/query?search_query=all:{q}",
+      "has_api": true,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "Open-access preprint repository for computer science, AI, physics, mathematics, quantitative finance, and statistics with unauthenticated Atom query API."
+    },
+    {
+      "id": "biorxiv-medrxiv",
+      "name": "bioRxiv and medRxiv Preprint API",
+      "quadrant": "primary_academic_gov",
+      "category": "preprints",
+      "locales": [
+        "global",
+        "en-US"
+      ],
+      "url": "https://www.biorxiv.org/",
+      "query_url_template": "https://www.biorxiv.org/search/{q}",
+      "has_api": true,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "Primary life-sciences and clinical health preprint servers offering public JSON metadata APIs and full-text XML downloads."
+    },
+    {
+      "id": "crossref",
+      "name": "Crossref Metadata REST API",
+      "quadrant": "primary_academic_gov",
+      "category": "academic_graph",
+      "locales": [
+        "global",
+        "en-US"
+      ],
+      "url": "https://search.crossref.org/",
+      "query_url_template": "https://api.crossref.org/works?query={q}",
+      "has_api": true,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "Official DOI registration agency exposing a free unauthenticated JSON API covering 150M+ scholarly journal articles, conference proceedings, datasets, and funding links."
+    },
+    {
+      "id": "core-ac-uk",
+      "name": "CORE (Global Open-Access Full-Text Search)",
+      "quadrant": "primary_academic_gov",
+      "category": "academic_fulltext",
+      "locales": [
+        "global",
+        "en-US",
+        "de-DE",
+        "fr-FR",
+        "es-ES"
+      ],
+      "url": "https://core.ac.uk/",
+      "query_url_template": "https://core.ac.uk/search?q={q}",
+      "has_api": true,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "World largest aggregator of full-text open-access research papers harvested from thousands of institutional repositories worldwide, with a public REST API."
+    },
+    {
+      "id": "pubmed-pmc",
+      "name": "PubMed & PubMed Central (NLM E-utilities API)",
+      "quadrant": "primary_academic_gov",
+      "category": "biomedical",
+      "locales": [
+        "global",
+        "en-US"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/",
+      "query_url_template": "https://pubmed.ncbi.nlm.nih.gov/?term={q}",
+      "has_api": true,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "U.S. National Library of Medicine search engine and E-utilities JSON/XML API indexing 37M+ biomedical and life-sciences citations and open-access full texts."
+    },
+    {
+      "id": "europe-pmc",
+      "name": "Europe PMC (Open Life-Sciences Full-Text API)",
+      "quadrant": "primary_academic_gov",
+      "category": "biomedical",
+      "locales": [
+        "eu",
+        "global",
+        "en-US"
+      ],
+      "url": "https://europepmc.org/",
+      "query_url_template": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query={q}&format=json",
+      "has_api": true,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "EMBL-EBI open biomedical search platform providing unauthenticated REST JSON queries across PubMed, preprints, patents, and text-mined biological entities."
+    },
+    {
+      "id": "dblp",
+      "name": "DBLP Computer Science Bibliography",
+      "quadrant": "primary_academic_gov",
+      "category": "academic_cs",
+      "locales": [
+        "global",
+        "en-US",
+        "de-DE"
+      ],
+      "url": "https://dblp.org/",
+      "query_url_template": "https://dblp.org/search/publ/api?q={q}&format=json",
+      "has_api": true,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "Authoritative computer science publication index (Schloss Dagstuhl) offering free JSON/XML search APIs across conferences, journals, and workshops."
+    },
+    {
+      "id": "lens-org",
+      "name": "Lens.org (Global Patents & Scholarly Literature)",
+      "quadrant": "primary_academic_gov",
+      "category": "patents",
+      "locales": [
+        "global",
+        "en-US"
+      ],
+      "url": "https://www.lens.org/",
+      "query_url_template": "https://www.lens.org/lens/search/patent/list?q={q}",
+      "has_api": true,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "Open global search engine linking 150M+ patent records (USPTO, EPO, WIPO, JPO, CNIPA) directly to citing scholarly papers and biological sequences."
+    },
+    {
+      "id": "google-patents",
+      "name": "Google Patents Public Search",
+      "quadrant": "primary_academic_gov",
+      "category": "patents",
+      "locales": [
+        "global",
+        "en-US",
+        "ja-JP",
+        "zh-CN",
+        "de-DE",
+        "ko-KR"
+      ],
+      "url": "https://patents.google.com/",
+      "query_url_template": "https://patents.google.com/?q={q}",
+      "has_api": false,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "Global patent search engine indexing 100+ patent offices with machine-translated English/native full text, CPC classification filters, and citation graphs."
+    },
+    {
+      "id": "espacenet",
+      "name": "Espacenet (European Patent Office)",
+      "quadrant": "regional_locale",
+      "category": "patents",
+      "locales": [
+        "eu",
+        "de-DE",
+        "fr-FR",
+        "en-US"
+      ],
+      "url": "https://worldwide.espacenet.com/",
+      "query_url_template": "https://worldwide.espacenet.com/patent/search?q={q}",
+      "has_api": true,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "Official European Patent Office search engine and Open Patent Services (OPS) API indexing 140M+ worldwide patent documents with CPC classifications."
+    },
+    {
+      "id": "patentscope",
+      "name": "WIPO PATENTSCOPE (International PCT Patents)",
+      "quadrant": "primary_academic_gov",
+      "category": "patents",
+      "locales": [
+        "global",
+        "en-US",
+        "fr-FR",
+        "es-ES",
+        "zh-CN",
+        "ja-JP",
+        "ar"
+      ],
+      "url": "https://patentscope.wipo.int/",
+      "query_url_template": "https://patentscope.wipo.int/search/en/search.jsf",
+      "has_api": false,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "World Intellectual Property Organization multilingual patent search engine offering Cross-Lingual Information Retrieval (CLIR) across international PCT filings."
+    },
+    {
+      "id": "zenodo",
+      "name": "Zenodo (CERN Open Research Data & Software)",
+      "quadrant": "primary_academic_gov",
+      "category": "open_data",
+      "locales": [
+        "global",
+        "eu",
+        "en-US"
+      ],
+      "url": "https://zenodo.org/",
+      "query_url_template": "https://zenodo.org/api/records?q={q}",
+      "has_api": true,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "CERN-hosted open repository for scientific datasets, code snapshots, benchmarks, and technical reports with DOI minting and unauthenticated REST search API."
+    },
+    {
+      "id": "nasa-ntrs",
+      "name": "NASA Technical Reports Server (NTRS)",
+      "quadrant": "primary_academic_gov",
+      "category": "gov_science",
+      "locales": [
+        "en-US",
+        "global"
+      ],
+      "url": "https://ntrs.nasa.gov/",
+      "query_url_template": "https://ntrs.nasa.gov/api/citations/search?q={q}",
+      "has_api": true,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "Public NASA aerospace, robotics, software engineering, and earth-science technical report database exposing a public JSON search API."
+    },
+    {
+      "id": "osti-doe",
+      "name": "DOE OSTI.gov (U.S. Dept. of Energy Science Search)",
+      "quadrant": "primary_academic_gov",
+      "category": "gov_science",
+      "locales": [
+        "en-US",
+        "global"
+      ],
+      "url": "https://www.osti.gov/",
+      "query_url_template": "https://www.osti.gov/api/v1/records?q={q}",
+      "has_api": true,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "U.S. Department of Energy scientific and technical information search engine and public JSON API covering energy, HPC, physics, and national lab software."
+    },
+    {
+      "id": "ietf-datatracker",
+      "name": "IETF Datatracker & RFC Search",
+      "quadrant": "primary_academic_gov",
+      "category": "standards",
+      "locales": [
+        "global",
+        "en-US"
+      ],
+      "url": "https://datatracker.ietf.org/",
+      "query_url_template": "https://datatracker.ietf.org/doc/search?name={q}",
+      "has_api": true,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "Official Internet Engineering Task Force search engine and JSON API for all internet RFC specifications, working group drafts, and protocol standards."
+    },
+    {
+      "id": "w3c-specs",
+      "name": "W3C Technical Reports & Web Standards Search",
+      "quadrant": "primary_academic_gov",
+      "category": "standards",
+      "locales": [
+        "global",
+        "en-US"
+      ],
+      "url": "https://www.w3.org/TR/",
+      "query_url_template": "https://www.w3.org/TR/",
+      "has_api": true,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "Official World Wide Web Consortium catalog and JSON API for HTML, CSS, WCAG accessibility, WebGPU, ARIA, and semantic web standards."
+    },
+    {
+      "id": "nist-pubs",
+      "name": "NIST Publications & Cybersecurity Standards Search",
+      "quadrant": "primary_academic_gov",
+      "category": "standards",
+      "locales": [
+        "en-US",
+        "global"
+      ],
+      "url": "https://csrc.nist.gov/publications",
+      "query_url_template": "https://csrc.nist.gov/publications/search?keywords-lg={q}",
+      "has_api": true,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "Official National Institute of Standards and Technology catalog of AI Risk Management Frameworks, FIPS cryptography, and SP 800 cybersecurity publications."
+    },
+    {
+      "id": "courtlistener",
+      "name": "CourtListener (Free Law Project U.S. Case Law API)",
+      "quadrant": "primary_academic_gov",
+      "category": "legal",
+      "locales": [
+        "en-US"
+      ],
+      "url": "https://www.courtlistener.com/",
+      "query_url_template": "https://www.courtlistener.com/api/rest/v4/search/?q={q}",
+      "has_api": true,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "Non-profit open legal search engine and REST API indexing millions of U.S. federal and state court opinions, PACER dockets, and oral arguments."
+    },
+    {
+      "id": "canlii",
+      "name": "CanLII (Canadian Legal Information Institute)",
+      "quadrant": "regional_locale",
+      "category": "legal",
+      "locales": [
+        "en-US",
+        "fr-FR"
+      ],
+      "url": "https://www.canlii.org/",
+      "query_url_template": "https://www.canlii.org/en/#search/text={q}",
+      "has_api": true,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "Free bilingual (English and French) Canadian legal search engine and API indexing federal/provincial statutes, regulations, and court decisions."
+    },
+    {
+      "id": "bailii",
+      "name": "BAILII (British and Irish Legal Information Institute)",
+      "quadrant": "regional_locale",
+      "category": "legal",
+      "locales": [
+        "en-GB",
+        "en-US"
+      ],
+      "url": "https://www.bailii.org/",
+      "query_url_template": "https://www.bailii.org/cgi-bin/lucy_search_1.cgi?query={q}",
+      "has_api": false,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "Free open-access search engine for UK and Irish legislation, Supreme Court judgments, and employment/commercial tribunal decisions."
+    },
+    {
+      "id": "austlii",
+      "name": "AustLII (Australasian Legal Information Institute)",
+      "quadrant": "regional_locale",
+      "category": "legal",
+      "locales": [
+        "en-AU",
+        "en-US"
+      ],
+      "url": "https://www.austlii.edu.au/",
+      "query_url_template": "https://www.austlii.edu.au/cgi-bin/sinosrch.cgi?query={q}",
+      "has_api": false,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "Free public legal research engine covering Australian and New Zealand statutes, court judgments, and industrial relations decisions."
+    },
+    {
+      "id": "federal-register",
+      "name": "U.S. Federal Register API",
+      "quadrant": "primary_academic_gov",
+      "category": "gov_legal",
+      "locales": [
+        "en-US"
+      ],
+      "url": "https://www.federalregister.gov/",
+      "query_url_template": "https://www.federalregister.gov/api/v1/documents.json?conditions[term]={q}",
+      "has_api": true,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "Daily official U.S. federal rulemaking, agency notices, and executive orders searchable in real time via an unauthenticated JSON REST API."
+    },
+    {
+      "id": "regulations-gov",
+      "name": "Regulations.gov Public Rulemaking & Dockets API",
+      "quadrant": "primary_academic_gov",
+      "category": "gov_legal",
+      "locales": [
+        "en-US"
+      ],
+      "url": "https://www.regulations.gov/",
+      "query_url_template": "https://www.regulations.gov/search?filter={q}",
+      "has_api": true,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "Official U.S. federal regulatory docket and public-comment search engine with an open government REST API."
+    },
+    {
+      "id": "sec-edgar",
+      "name": "SEC EDGAR Full-Text Corporate Filings Search",
+      "quadrant": "primary_academic_gov",
+      "category": "finance_gov",
+      "locales": [
+        "en-US",
+        "global"
+      ],
+      "url": "https://www.sec.gov/edgar/search/",
+      "query_url_template": "https://efts.sec.gov/LATEST/search-index?q={q}",
+      "has_api": true,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "Official U.S. Securities and Exchange Commission full-text search engine and JSON API across 10-K, 10-Q, 8-K, S-1, and XBRL financial filings."
+    },
+    {
+      "id": "opencorporates",
+      "name": "OpenCorporates Global Company Registry Search",
+      "quadrant": "primary_academic_gov",
+      "category": "corporate_registry",
+      "locales": [
+        "global",
+        "en-US",
+        "eu"
+      ],
+      "url": "https://opencorporates.com/",
+      "query_url_template": "https://opencorporates.com/companies?q={q}",
+      "has_api": true,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "Open global corporate registry database indexing 200M+ companies across 140+ national and state jurisdictions with an API."
+    },
+    {
+      "id": "usaspending",
+      "name": "USAspending.gov Federal Contracts & Grants API",
+      "quadrant": "primary_academic_gov",
+      "category": "gov_procurement",
+      "locales": [
+        "en-US"
+      ],
+      "url": "https://www.usaspending.gov/",
+      "query_url_template": "https://www.usaspending.gov/search",
+      "has_api": true,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "Official U.S. Treasury open-data engine and REST API tracking federal contracts, grants, sub-awards, and agency spending."
+    },
+    {
+      "id": "data-gov",
+      "name": "Data.gov (U.S. Federal Open Data Catalog API)",
+      "quadrant": "primary_academic_gov",
+      "category": "open_data",
+      "locales": [
+        "en-US"
+      ],
+      "url": "https://catalog.data.gov/",
+      "query_url_template": "https://catalog.data.gov/api/3/action/package_search?q={q}",
+      "has_api": true,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "Official U.S. government CKAN open-data catalog indexing 300,000+ federal, state, and local public datasets with unauthenticated CKAN JSON search API."
+    },
+    {
+      "id": "data-europa",
+      "name": "data.europa.eu (Official European Open Data Portal)",
+      "quadrant": "primary_academic_gov",
+      "category": "open_data",
+      "locales": [
+        "eu",
+        "en-US",
+        "de-DE",
+        "fr-FR",
+        "es-ES"
+      ],
+      "url": "https://data.europa.eu/",
+      "query_url_template": "https://data.europa.eu/data/datasets?query={q}",
+      "has_api": true,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "Official portal harvesting 1.7M+ open public datasets from 36 European countries and EU institutions in 24 languages with SPARQL and REST search APIs."
+    },
+    {
+      "id": "socrata-odn",
+      "name": "Socrata Open Data Network & Catalog API",
+      "quadrant": "primary_academic_gov",
+      "category": "open_data",
+      "locales": [
+        "en-US",
+        "global"
+      ],
+      "url": "https://www.opendatanetwork.com/",
+      "query_url_template": "https://api.us.socrata.com/api/catalog/v1?q={q}&only=datasets",
+      "has_api": true,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "Cross-municipal discovery API indexing thousands of U.S. and global city/state 311, crime, permit, transit, and budget open datasets."
+    },
+    {
+      "id": "world-bank-data",
+      "name": "World Bank Open Data & Indicators API",
+      "quadrant": "primary_academic_gov",
+      "category": "macro_data",
+      "locales": [
+        "global",
+        "en-US",
+        "es-ES",
+        "fr-FR",
+        "ar",
+        "zh-CN"
+      ],
+      "url": "https://data.worldbank.org/",
+      "query_url_template": "https://data.worldbank.org/indicator",
+      "has_api": true,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "Global socioeconomic, GDP, labor, migration, and infrastructure indicator database with free unauthenticated JSON/XML APIs across 200+ economies."
+    },
+    {
+      "id": "fred-stlouisfed",
+      "name": "FRED (Federal Reserve Economic Data)",
+      "quadrant": "primary_academic_gov",
+      "category": "macro_data",
+      "locales": [
+        "en-US",
+        "global"
+      ],
+      "url": "https://fred.stlouisfed.org/",
+      "query_url_template": "https://fred.stlouisfed.org/searchresults/?st={q}",
+      "has_api": true,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "St. Louis Fed time-series search engine indexing 800,000+ U.S. and international macroeconomic, inflation, wage, commodity, and interest-rate series."
+    },
+    {
+      "id": "oecd-data",
+      "name": "OECD Data Explorer (SDMX Open API)",
+      "quadrant": "primary_academic_gov",
+      "category": "macro_data",
+      "locales": [
+        "global",
+        "eu",
+        "en-US",
+        "fr-FR"
+      ],
+      "url": "https://data-explorer.oecd.org/",
+      "query_url_template": "https://data-explorer.oecd.org/",
+      "has_api": true,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "International economic, labor, education, tax, and R&D statistics across OECD economies searchable via open SDMX REST APIs."
+    },
+    {
+      "id": "dados-gov-br",
+      "name": "Dados.gov.br (Brazil Official Open Data Portal)",
+      "quadrant": "regional_locale",
+      "category": "open_data",
+      "locales": [
+        "pt-BR",
+        "pt"
+      ],
+      "url": "https://dados.gov.br/",
+      "query_url_template": "https://dados.gov.br/dados/conjuntos-dados",
+      "has_api": true,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "Official Brazilian federal open-data portal indexing thousands of Portuguese-language public health, labor, finance, and geospatial datasets via CKAN API."
+    },
+    {
+      "id": "datos-gob-mx",
+      "name": "Datos.gob.mx (Mexico Official Open Data Portal)",
+      "quadrant": "regional_locale",
+      "category": "open_data",
+      "locales": [
+        "es-419",
+        "es"
+      ],
+      "url": "https://datos.gob.mx/",
+      "query_url_template": "https://datos.gob.mx/busca/dataset?q={q}",
+      "has_api": true,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "Official Mexican government open-data catalog indexing Spanish-language public procurement, census, mobility, and regulatory datasets."
+    },
+    {
+      "id": "data-gov-in",
+      "name": "Open Government Data Platform India (data.gov.in)",
+      "quadrant": "regional_locale",
+      "category": "open_data",
+      "locales": [
+        "hi-IN",
+        "en-US"
+      ],
+      "url": "https://www.data.gov.in/",
+      "query_url_template": "https://www.data.gov.in/search?title={q}",
+      "has_api": true,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "Official Indian government open-data catalog and API platform covering Indian agriculture, demographics, trade, energy, and state statistics."
+    },
+    {
+      "id": "openafrica",
+      "name": "openAFRICA (Africa Civic Open Data Catalog)",
+      "quadrant": "regional_locale",
+      "category": "open_data",
+      "locales": [
+        "en-ZA",
+        "fr-AF",
+        "global"
+      ],
+      "url": "https://open.africa/",
+      "query_url_template": "https://open.africa/dataset?q={q}",
+      "has_api": true,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "Largest independent civic open-data platform on the African continent indexing thousands of public government, election, health, and census datasets via CKAN API."
+    },
+    {
+      "id": "saudi-open-data",
+      "name": "Saudi National Open Data Portal",
+      "quadrant": "regional_locale",
+      "category": "open_data",
+      "locales": [
+        "ar",
+        "en-US"
+      ],
+      "url": "https://open.data.gov.sa/",
+      "query_url_template": "https://open.data.gov.sa/en/datasets",
+      "has_api": true,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "Bilingual Arabic and English Saudi Arabian government open-data portal indexing official labor, economic, and municipal datasets with open API access."
+    },
+    {
+      "id": "harvard-dataverse",
+      "name": "Harvard Dataverse Open Research Repository",
+      "quadrant": "primary_academic_gov",
+      "category": "open_data",
+      "locales": [
+        "global",
+        "en-US"
+      ],
+      "url": "https://dataverse.harvard.edu/",
+      "query_url_template": "https://dataverse.harvard.edu/api/search?q={q}",
+      "has_api": true,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "Multidisciplinary open research data repository exposing an unauthenticated JSON search API across 180,000+ replication datasets."
+    },
+    {
+      "id": "kaggle-datasets-se",
+      "name": "Kaggle Public Datasets & Competitions Search",
+      "quadrant": "primary_academic_gov",
+      "category": "open_data",
+      "locales": [
+        "global",
+        "en-US"
+      ],
+      "url": "https://www.kaggle.com/datasets",
+      "query_url_template": "https://www.kaggle.com/search?q={q}",
+      "has_api": true,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "Searchable global repository of licensed tabular, vision, audio, and NLP datasets plus reproducible competition notebooks via official Kaggle CLI/API."
+    },
+    {
+      "id": "hf-hub-search",
+      "name": "Hugging Face Hub Models & Datasets Search API",
+      "quadrant": "primary_academic_gov",
+      "category": "ai_registry",
+      "locales": [
+        "global",
+        "en-US"
+      ],
+      "url": "https://huggingface.co/models",
+      "query_url_template": "https://huggingface.co/api/models?search={q}",
+      "has_api": true,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "Unauthenticated JSON API searching 1M+ open-weight AI models, GGUF quantizations, datasets, and interactive Spaces with license and download metadata."
+    },
+    {
+      "id": "common-crawl-cdx",
+      "name": "Common Crawl Index API (CDX Raw Web Archive)",
+      "quadrant": "archive_code_community",
+      "category": "web_archive",
+      "locales": [
+        "global",
+        "en-US",
+        "ja-JP",
+        "de-DE",
+        "fr-FR",
+        "es-ES",
+        "zh-CN",
+        "pt-BR"
+      ],
+      "url": "https://commoncrawl.org/",
+      "query_url_template": "https://index.commoncrawl.org/",
+      "has_api": true,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "Petabyte-scale open raw web crawl archive with a free CDX JSON index API supporting URL wildcard, country-TLD (*.go.jp, *.de), MIME, and ISO language filtering."
+    },
+    {
+      "id": "wayback-cdx",
+      "name": "Internet Archive Wayback Machine CDX API",
+      "quadrant": "archive_code_community",
+      "category": "web_archive",
+      "locales": [
+        "global",
+        "en-US"
+      ],
+      "url": "https://web.archive.org/",
+      "query_url_template": "https://web.archive.org/cdx/search/cdx?url={q}&output=json",
+      "has_api": true,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "Historical web snapshot search engine and free CDX JSON API allowing agents to inspect past pricing pages, dead documentation links, and historical changelogs."
+    },
+    {
+      "id": "gdelt-doc",
+      "name": "GDELT Project DOC 2.0 Global Multilingual News API",
+      "quadrant": "archive_code_community",
+      "category": "multilingual_news",
+      "locales": [
+        "global",
+        "en-US",
+        "es-ES",
+        "fr-FR",
+        "de-DE",
+        "ar",
+        "zh-CN",
+        "ja-JP",
+        "ru-RU",
+        "pt-BR"
+      ],
+      "url": "https://www.gdeltproject.org/",
+      "query_url_template": "https://api.gdeltproject.org/api/v2/doc/doc?query={q}&mode=ArtList&format=json",
+      "has_api": true,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "Real-time global news and event search engine monitoring broadcast, print, and web journalism across 100+ languages with unauthenticated sourcelang JSON queries."
+    },
+    {
+      "id": "wikidata-sparql",
+      "name": "Wikidata SPARQL Multilingual Knowledge Graph",
+      "quadrant": "archive_code_community",
+      "category": "knowledge_graph",
+      "locales": [
+        "global",
+        "en-US",
+        "es-ES",
+        "ja-JP",
+        "de-DE",
+        "fr-FR",
+        "zh-CN",
+        "ar",
+        "tl-PH"
+      ],
+      "url": "https://query.wikidata.org/",
+      "query_url_template": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search={q}&language={lang}&format=json",
+      "has_api": true,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "Structured CC0 multilingual knowledge graph linking entities, identifiers, standards, and labels across 300+ languages via free SPARQL and Action APIs."
+    },
+    {
+      "id": "osm-nominatim",
+      "name": "OpenStreetMap Nominatim & Overpass Geo Search",
+      "quadrant": "archive_code_community",
+      "category": "geospatial",
+      "locales": [
+        "global",
+        "en-US",
+        "de-DE",
+        "ja-JP",
+        "es-ES",
+        "fr-FR"
+      ],
+      "url": "https://nominatim.openstreetmap.org/",
+      "query_url_template": "https://nominatim.openstreetmap.org/search?q={q}&format=json",
+      "has_api": true,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "Open global geocoding and structured POI search engines (Nominatim + Overpass QL) querying real-world infrastructure, transit, and facilities worldwide."
+    },
+    {
+      "id": "sourcegraph",
+      "name": "Sourcegraph Universal Code Search",
+      "quadrant": "archive_code_community",
+      "category": "code_search",
+      "locales": [
+        "global",
+        "en-US"
+      ],
+      "url": "https://sourcegraph.com/search",
+      "query_url_template": "https://sourcegraph.com/search?q={q}",
+      "has_api": true,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "Structural, regex, and symbol-aware code search engine indexing millions of public open-source repositories across GitHub and GitLab."
+    },
+    {
+      "id": "grep-app",
+      "name": "grep.app Instant Regex Search Across Public GitHub",
+      "quadrant": "archive_code_community",
+      "category": "code_search",
+      "locales": [
+        "global",
+        "en-US"
+      ],
+      "url": "https://grep.app/",
+      "query_url_template": "https://grep.app/search?q={q}",
+      "has_api": false,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "Sub-second literal and regex search engine scanning half a million public GitHub repositories for exact API usage patterns, schemas, and code idioms."
+    },
+    {
+      "id": "github-code-search",
+      "name": "GitHub Code & Repository Search",
+      "quadrant": "archive_code_community",
+      "category": "code_search",
+      "locales": [
+        "global",
+        "en-US"
+      ],
+      "url": "https://github.com/search",
+      "query_url_template": "https://github.com/search?q={q}&type=code",
+      "has_api": true,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "Symbol-aware code, issue, PR, and repository search engine supporting language:, path:, org:, and regex qualifiers across public GitHub."
+    },
+    {
+      "id": "searchcode",
+      "name": "Searchcode Multi-Host Open-Source Code Search",
+      "quadrant": "archive_code_community",
+      "category": "code_search",
+      "locales": [
+        "global",
+        "en-US"
+      ],
+      "url": "https://searchcode.com/",
+      "query_url_template": "https://searchcode.com/api/codesearch_I/?q={q}",
+      "has_api": true,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "Open code search engine and JSON API indexing repositories across GitHub, GitLab, Bitbucket, and legacy open-source forges."
+    },
+    {
+      "id": "deps-dev",
+      "name": "Deps.dev (Google Open Source Insights Graph API)",
+      "quadrant": "archive_code_community",
+      "category": "package_registry",
+      "locales": [
+        "global",
+        "en-US"
+      ],
+      "url": "https://deps.dev/",
+      "query_url_template": "https://api.deps.dev/v3/systems/pypi/packages/{q}",
+      "has_api": true,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "Free public API mapping transitive dependency graphs, SPDX licenses, OpenSSF Scorecards, and OSV advisories across PyPI, npm, Cargo, Go, Maven, and NuGet."
+    },
+    {
+      "id": "libraries-io",
+      "name": "Libraries.io Cross-Ecosystem Package Search",
+      "quadrant": "archive_code_community",
+      "category": "package_registry",
+      "locales": [
+        "global",
+        "en-US"
+      ],
+      "url": "https://libraries.io/",
+      "query_url_template": "https://libraries.io/search?q={q}",
+      "has_api": true,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "Cross-ecosystem open-source package discovery engine indexing 32+ package managers with dependent counts, licenses, and release histories."
+    },
+    {
+      "id": "pypi-search",
+      "name": "PyPI Python Package Index & JSON API",
+      "quadrant": "archive_code_community",
+      "category": "package_registry",
+      "locales": [
+        "global",
+        "en-US"
+      ],
+      "url": "https://pypi.org/",
+      "query_url_template": "https://pypi.org/search/?q={q}",
+      "has_api": true,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "Official Python package repository exposing unauthenticated per-package JSON metadata, wheel hashes, Python version bounds, and release timestamps."
+    },
+    {
+      "id": "npm-registry",
+      "name": "npm Registry Search API",
+      "quadrant": "archive_code_community",
+      "category": "package_registry",
+      "locales": [
+        "global",
+        "en-US"
+      ],
+      "url": "https://www.npmjs.com/",
+      "query_url_template": "https://registry.npmjs.org/-/v1/search?text={q}",
+      "has_api": true,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "Official JavaScript/TypeScript package registry with unauthenticated JSON search API returning quality, popularity, maintenance scores, and versions."
+    },
+    {
+      "id": "crates-io-se",
+      "name": "Crates.io Rust Registry Search API",
+      "quadrant": "archive_code_community",
+      "category": "package_registry",
+      "locales": [
+        "global",
+        "en-US"
+      ],
+      "url": "https://crates.io/",
+      "query_url_template": "https://crates.io/api/v1/crates?q={q}",
+      "has_api": true,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "Official Rust package registry exposing a public JSON search API with download counts, MSRV, licenses, and reverse dependency metadata."
+    },
+    {
+      "id": "pkg-go-dev",
+      "name": "pkg.go.dev Go Module Discovery",
+      "quadrant": "archive_code_community",
+      "category": "package_registry",
+      "locales": [
+        "global",
+        "en-US"
+      ],
+      "url": "https://pkg.go.dev/",
+      "query_url_template": "https://pkg.go.dev/search?q={q}",
+      "has_api": false,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "Official Go module and symbol search engine with auto-generated API documentation, license checks, and importer counts."
+    },
+    {
+      "id": "homebrew-api",
+      "name": "Homebrew Formulae & Casks JSON API",
+      "quadrant": "archive_code_community",
+      "category": "package_registry",
+      "locales": [
+        "global",
+        "en-US"
+      ],
+      "url": "https://formulae.brew.sh/",
+      "query_url_template": "https://formulae.brew.sh/api/formula.json",
+      "has_api": true,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "Public JSON index of 8,800+ curated open-source developer CLI tools and desktop utilities with stable versions, licenses, and install analytics."
+    },
+    {
+      "id": "osv-dev",
+      "name": "OSV.dev Open-Source Vulnerability Search API",
+      "quadrant": "archive_code_community",
+      "category": "security_search",
+      "locales": [
+        "global",
+        "en-US"
+      ],
+      "url": "https://osv.dev/",
+      "query_url_template": "https://osv.dev/list?q={q}",
+      "has_api": true,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "Open-source distributed vulnerability database and free REST API covering PyPI, npm, Cargo, Go, Linux distros, and GitHub Security Advisories."
+    },
+    {
+      "id": "nvd-nist",
+      "name": "NVD (National Vulnerability Database) CVE Search API",
+      "quadrant": "archive_code_community",
+      "category": "security_search",
+      "locales": [
+        "en-US",
+        "global"
+      ],
+      "url": "https://nvd.nist.gov/vuln/search",
+      "query_url_template": "https://services.nvd.nist.gov/rest/json/cves/2.0?keywordSearch={q}",
+      "has_api": true,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "Official U.S. NIST CVE vulnerability repository providing CVSS scores, CWE weaknesses, CPE matches, and patch links via REST JSON API."
+    },
+    {
+      "id": "cisa-kev-se",
+      "name": "CISA KEV (Known Exploited Vulnerabilities) Live Feed",
+      "quadrant": "archive_code_community",
+      "category": "security_search",
+      "locales": [
+        "en-US",
+        "global"
+      ],
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "query_url_template": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+      "has_api": true,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "Official federal JSON feed of actively targeted software vulnerabilities prioritized for immediate defensive patching."
+    },
+    {
+      "id": "shodan",
+      "name": "Shodan Internet Infrastructure & Banner Search",
+      "quadrant": "archive_code_community",
+      "category": "security_search",
+      "locales": [
+        "global",
+        "en-US"
+      ],
+      "url": "https://www.shodan.io/",
+      "query_url_template": "https://www.shodan.io/search?query={q}",
+      "has_api": true,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "Search engine for internet-facing servers, TLS certificates, open ports, and protocol banners used for authorized defensive exposure audits."
+    },
+    {
+      "id": "censys",
+      "name": "Censys Internet Host & Certificate Search",
+      "quadrant": "archive_code_community",
+      "category": "security_search",
+      "locales": [
+        "global",
+        "en-US"
+      ],
+      "url": "https://search.censys.io/",
+      "query_url_template": "https://search.censys.io/search?resource=hosts&q={q}",
+      "has_api": true,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "Internet-wide host, TLS certificate transparency, and autonomous system search platform with an API for authorized attack-surface verification."
+    },
+    {
+      "id": "crt-sh",
+      "name": "crt.sh Certificate Transparency Log Search",
+      "quadrant": "archive_code_community",
+      "category": "security_search",
+      "locales": [
+        "global",
+        "en-US"
+      ],
+      "url": "https://crt.sh/",
+      "query_url_template": "https://crt.sh/?q={q}&output=json",
+      "has_api": true,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "Free public Certificate Transparency search engine with unauthenticated JSON output for inspecting public TLS certificates and authorized subdomains."
+    },
+    {
+      "id": "openverse",
+      "name": "Openverse (WordPress CC Image & Audio Search API)",
+      "quadrant": "archive_code_community",
+      "category": "media_cc",
+      "locales": [
+        "global",
+        "en-US"
+      ],
+      "url": "https://openverse.org/",
+      "query_url_template": "https://api.openverse.org/v1/images/?q={q}",
+      "has_api": true,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "Open-source search engine and REST API indexing 800M+ Creative Commons and public-domain images and audio files with explicit license filters."
+    },
+    {
+      "id": "wikimedia-commons",
+      "name": "Wikimedia Commons Open Media Search API",
+      "quadrant": "archive_code_community",
+      "category": "media_cc",
+      "locales": [
+        "global",
+        "en-US",
+        "es-ES",
+        "fr-FR",
+        "de-DE",
+        "ja-JP"
+      ],
+      "url": "https://commons.wikimedia.org/",
+      "query_url_template": "https://commons.wikimedia.org/w/api.php?action=query&list=search&srsearch={q}&format=json",
+      "has_api": true,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "Public repository of 100M+ freely licensed photographs, diagrams, maps, audio clips, and videos searchable via the MediaWiki JSON API."
+    },
+    {
+      "id": "freesound",
+      "name": "Freesound Creative Commons Audio & SFX Search API",
+      "quadrant": "archive_code_community",
+      "category": "media_cc",
+      "locales": [
+        "global",
+        "en-US"
+      ],
+      "url": "https://freesound.org/",
+      "query_url_template": "https://freesound.org/search/?q={q}",
+      "has_api": true,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "Collaborative CC0/CC-BY sound-effect, ambient audio, and instrument-sample database with a rich REST API for indie games and procedural video pipelines."
+    },
+    {
+      "id": "polyhaven-api-se",
+      "name": "Poly Haven CC0 3D, PBR Texture & HDRI API",
+      "quadrant": "archive_code_community",
+      "category": "media_3d",
+      "locales": [
+        "global",
+        "en-US"
+      ],
+      "url": "https://polyhaven.com/",
+      "query_url_template": "https://api.polyhaven.com/assets",
+      "has_api": true,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "Unauthenticated public JSON API listing 2,000+ completely free CC0 3D models, PBR texture sets, and HDRI lighting environments."
+    },
+    {
+      "id": "godot-assetlib-se",
+      "name": "Godot Engine Official Asset Library API",
+      "quadrant": "archive_code_community",
+      "category": "media_3d",
+      "locales": [
+        "global",
+        "en-US"
+      ],
+      "url": "https://godotengine.org/asset-library/asset",
+      "query_url_template": "https://godotengine.org/asset-library/api/asset?filter={q}",
+      "has_api": true,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "Unauthenticated JSON API searching MIT and CC0 Godot game plugins, shaders, tools, and starter templates."
+    },
+    {
+      "id": "internet-archive-se",
+      "name": "Internet Archive Advanced Search API",
+      "quadrant": "archive_code_community",
+      "category": "web_archive",
+      "locales": [
+        "global",
+        "en-US"
+      ],
+      "url": "https://archive.org/",
+      "query_url_template": "https://archive.org/advancedsearch.php?q={q}&output=json",
+      "has_api": true,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "Free JSON search API indexing tens of millions of public-domain books, software manuals, datasets, historical broadcasts, and audio recordings."
+    },
+    {
+      "id": "hn-algolia",
+      "name": "Hacker News Algolia Live Search API",
+      "quadrant": "archive_code_community",
+      "category": "community_tech",
+      "locales": [
+        "global",
+        "en-US"
+      ],
+      "url": "https://hn.algolia.com/",
+      "query_url_template": "https://hn.algolia.com/api/v1/search?query={q}",
+      "has_api": true,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "Unauthenticated real-time JSON API searching Show HN indie launches, engineering postmortems, benchmarks, and developer tool discussions."
+    },
+    {
+      "id": "lobsters-se",
+      "name": "Lobste.rs Computing Community Search & JSON Feeds",
+      "quadrant": "archive_code_community",
+      "category": "community_tech",
+      "locales": [
+        "global",
+        "en-US"
+      ],
+      "url": "https://lobste.rs/",
+      "query_url_template": "https://lobste.rs/search?q={q}&what=stories",
+      "has_api": true,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "Curated invite-only computing and systems-engineering link aggregator exposing public JSON/RSS feeds by tag (rust, databases, security, plt, compilers)."
+    },
+    {
+      "id": "devpost-api-se",
+      "name": "Devpost Open Hackathons JSON API",
+      "quadrant": "archive_code_community",
+      "category": "community_hackathons",
+      "locales": [
+        "global",
+        "en-US"
+      ],
+      "url": "https://devpost.com/hackathons",
+      "query_url_template": "https://devpost.com/api/hackathons?search={q}&status[]=open",
+      "has_api": true,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "Unauthenticated JSON API listing active global software, AI, and hardware hackathons with prizes, themes, deadlines, and winning submission links."
+    },
+    {
+      "id": "openalternative-se",
+      "name": "OpenAlternative Open-Source SaaS Discovery",
+      "quadrant": "archive_code_community",
+      "category": "community_indie",
+      "locales": [
+        "global",
+        "en-US"
+      ],
+      "url": "https://openalternative.co/",
+      "query_url_template": "https://openalternative.co/",
+      "has_api": false,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "Curated open-source indie software directory indexing self-hostable alternatives to commercial SaaS tools with license and GitHub star metadata."
+    },
+    {
+      "id": "alternativeto-se",
+      "name": "AlternativeTo Software Comparison Search",
+      "quadrant": "archive_code_community",
+      "category": "community_indie",
+      "locales": [
+        "global",
+        "en-US"
+      ],
+      "url": "https://alternativeto.net/",
+      "query_url_template": "https://alternativeto.net/browse/search/?q={q}",
+      "has_api": false,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "Crowdsourced software discovery engine comparing open-source, free, and commercial alternatives filtered by OS, license, and feature tags."
+    },
+    {
+      "id": "itch-jams-se",
+      "name": "itch.io Indie Games & Game Jams Search",
+      "quadrant": "archive_code_community",
+      "category": "community_indie",
+      "locales": [
+        "global",
+        "en-US"
+      ],
+      "url": "https://itch.io/games",
+      "query_url_template": "https://itch.io/search?q={q}",
+      "has_api": false,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "Primary independent game distribution and game-jam discovery platform hosting playable browser WebGL games, open asset packs, and jam entries."
+    },
+    {
+      "id": "clinicaltrials-api-se",
+      "name": "ClinicalTrials.gov v2 Global Study Search API",
+      "quadrant": "primary_academic_gov",
+      "category": "biomedical",
+      "locales": [
+        "global",
+        "en-US"
+      ],
+      "url": "https://clinicaltrials.gov/",
+      "query_url_template": "https://clinicaltrials.gov/api/v2/studies?query.term={q}",
+      "has_api": true,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "Official NLM REST v2 API searching 500,000+ clinical studies worldwide by condition, intervention, status, location, and sponsor."
+    },
+    {
+      "id": "openfda-api-se",
+      "name": "OpenFDA Public Drug, Device & Food Safety API",
+      "quadrant": "primary_academic_gov",
+      "category": "biomedical",
+      "locales": [
+        "en-US"
+      ],
+      "url": "https://open.fda.gov/",
+      "query_url_template": "https://api.fda.gov/drug/enforcement.json?search={q}",
+      "has_api": true,
+      "independent_index": true,
+      "free_tier": true,
+      "description": "Official U.S. FDA open JSON API searching adverse event reports, drug/device/food recall enforcements, and approved product labeling."
+    }
+  ]
+}

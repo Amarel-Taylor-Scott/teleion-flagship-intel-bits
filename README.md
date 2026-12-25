@@ -1,6 +1,6 @@
 # Teleion Flagship Public Intel Feed
 
-Structured public knowledge graph feed indexing **8026 verified public bits** and **9982 typed connections** across sharded JSONL files (each strictly `<= 2,000` bits per [intel.teleionlabs.com/hosting](https://intel.teleionlabs.com/hosting)), bundled with our **Agent Bit Playbook** (`AGENT_BIT_PLAYBOOK.md`) and **Near-Real-Time Source Harvester** (`tools/harvester/`).
+Structured public knowledge graph feed indexing **8222 verified public bits** and **10675 typed connections** across sharded JSONL files (each strictly `<= 2,000` bits per [intel.teleionlabs.com/hosting](https://intel.teleionlabs.com/hosting)), bundled with our **Agent Bit Playbook** (`AGENT_BIT_PLAYBOOK.md`) and **Near-Real-Time Source Harvester** (`tools/harvester/`).
 
 ## Quick Start for People and Agents
 
@@ -20,28 +20,29 @@ Structured public knowledge graph feed indexing **8026 verified public bits** an
 
 | Shard File | Bit Count | SHA-256 Prefix |
 |---|---:|---|
-| `graph/items.jsonl` | 1990 | `0b5c7fc90c8bd4eb...` |
-| `graph/part-02.jsonl` | 1990 | `0dc25f4121007fb1...` |
-| `graph/part-03.jsonl` | 1990 | `7b82224ebb5871d3...` |
-| `graph/part-04.jsonl` | 1990 | `f202d23adf78015b...` |
-| `graph/part-05.jsonl` | 66 | `4319fc3b7cbdb42a...` |
+| `graph/items.jsonl` | 1990 | `b7c300edae4223fe...` |
+| `graph/part-02.jsonl` | 1990 | `e957edd9708526c8...` |
+| `graph/part-03.jsonl` | 1990 | `5573bc9b951e6860...` |
+| `graph/part-04.jsonl` | 1990 | `98bcb5b34fd0cb44...` |
+| `graph/part-05.jsonl` | 262 | `67f8f0fb9b90266c...` |
 
 ## Counts by Kind
 
 | Kind | Count |
 |---|---:|
-| `tool` | 2483 |
+| `tool` | 2516 |
 | `reference` | 1141 |
-| `code` | 691 |
+| `code` | 709 |
 | `configuration` | 532 |
 | `official_page` | 461 |
-| `architecture` | 342 |
-| `guide` | 273 |
+| `architecture` | 344 |
+| `guide` | 275 |
 | `rule` | 251 |
 | `asset` | 210 |
 | `dataset` | 198 |
-| `list` | 192 |
-| `api` | 150 |
+| `list` | 193 |
+| `search_system` | 156 |
+| `api` | 152 |
 | `texture` | 149 |
 | `specification` | 121 |
 | `skill` | 99 |
@@ -50,15 +51,14 @@ Structured public knowledge graph feed indexing **8026 verified public bits** an
 | `paper` | 67 |
 | `module` | 67 |
 | `benchmark` | 65 |
+| `to_do` | 62 |
 | `release` | 58 |
-| `to_do` | 56 |
 | `recall` | 50 |
 | `repository` | 36 |
 | `competition` | 32 |
 | `standard` | 32 |
 | `market` | 31 |
 | `fact` | 27 |
-| `search_system` | 24 |
 | `measurement` | 19 |
 | `game` | 2 |
 | `test_set` | 1 |

@@ -1,0 +1,53 @@
+{
+  "grid_id": "multilingual-search-diversity-grid-v1",
+  "generation": 1,
+  "axes": {
+    "max_engines_per_plan": {"kind": "integer_range", "low": 2, "high": 24, "default": 8},
+    "min_independent_web_engines": {"kind": "integer_range", "low": 1, "high": 6, "default": 2},
+    "min_regional_engines": {"kind": "integer_range", "low": 1, "high": 8, "default": 2},
+    "min_primary_academic_or_gov_engines": {"kind": "integer_range", "low": 1, "high": 6, "default": 2},
+    "min_archive_or_community_engines": {"kind": "integer_range", "low": 1, "high": 4, "default": 2},
+    "max_locales_per_query": {"kind": "integer_range", "low": 1, "high": 16, "default": 5},
+    "max_query_chars": {"kind": "integer_range", "low": 24, "high": 240, "default": 160},
+    "diversity_mode": {
+      "kind": "choice",
+      "choices": ["four_quadrant_balanced", "regional_first", "primary_science_and_gov", "indie_and_archive"],
+      "default": "four_quadrant_balanced"
+    },
+    "prefer_open_api": {"kind": "boolean", "default": true}
+  },
+  "constraints": [
+    "min_independent_web_engines + min_regional_engines + min_primary_academic_or_gov_engines + min_archive_or_community_engines <= max_engines_per_plan"
+  ],
+  "active_cell": {
+    "max_engines_per_plan": 8,
+    "min_independent_web_engines": 2,
+    "min_regional_engines": 2,
+    "min_primary_academic_or_gov_engines": 2,
+    "min_archive_or_community_engines": 2,
+    "max_locales_per_query": 5,
+    "max_query_chars": 160,
+    "diversity_mode": "four_quadrant_balanced",
+    "prefer_open_api": true
+  },
+  "locale_profiles": {
+    "en-US": {"language": "en", "region": "US", "cctlds": [".gov", ".edu", ".org"], "url_params": {"hl": "en", "gl": "US", "mkt": "en-US"}, "accept_language": "en-US,en;q=0.9"},
+    "ja-JP": {"language": "ja", "region": "JP", "cctlds": [".jp", ".go.jp", ".ac.jp"], "url_params": {"hl": "ja", "gl": "JP", "mkt": "ja-JP"}, "accept_language": "ja-JP,ja;q=0.9"},
+    "ko-KR": {"language": "ko", "region": "KR", "cctlds": [".kr", ".go.kr", ".ac.kr"], "url_params": {"hl": "ko", "gl": "KR", "mkt": "ko-KR"}, "accept_language": "ko-KR,ko;q=0.9"},
+    "zh-CN": {"language": "zh", "region": "CN", "cctlds": [".cn", ".gov.cn", ".edu.cn"], "url_params": {"hl": "zh-CN", "gl": "CN", "mkt": "zh-CN"}, "accept_language": "zh-CN,zh;q=0.9"},
+    "zh-TW": {"language": "zh-Hant", "region": "TW", "cctlds": [".tw", ".gov.tw", ".edu.tw"], "url_params": {"hl": "zh-TW", "gl": "TW", "mkt": "zh-TW"}, "accept_language": "zh-TW,zh;q=0.9"},
+    "de-DE": {"language": "de", "region": "DE", "cctlds": [".de", ".bund.de", ".eu"], "url_params": {"hl": "de", "gl": "DE", "mkt": "de-DE"}, "accept_language": "de-DE,de;q=0.9"},
+    "fr-FR": {"language": "fr", "region": "FR", "cctlds": [".fr", ".gouv.fr", ".eu"], "url_params": {"hl": "fr", "gl": "FR", "mkt": "fr-FR"}, "accept_language": "fr-FR,fr;q=0.9"},
+    "es-ES": {"language": "es", "region": "ES", "cctlds": [".es", ".gob.es", ".eu"], "url_params": {"hl": "es", "gl": "ES", "mkt": "es-ES"}, "accept_language": "es-ES,es;q=0.9"},
+    "es-419": {"language": "es", "region": "MX", "cctlds": [".gob.mx", ".gov.co", ".gob.ar", ".gob.pe"], "url_params": {"hl": "es", "gl": "MX", "mkt": "es-MX"}, "accept_language": "es-419,es;q=0.9"},
+    "pt-BR": {"language": "pt", "region": "BR", "cctlds": [".br", ".gov.br", ".edu.br"], "url_params": {"hl": "pt-BR", "gl": "BR", "mkt": "pt-BR"}, "accept_language": "pt-BR,pt;q=0.9"},
+    "tl-PH": {"language": "tl", "region": "PH", "cctlds": [".ph", ".gov.ph", ".edu.ph"], "url_params": {"hl": "tl", "gl": "PH", "mkt": "en-PH"}, "accept_language": "tl-PH,fil;q=0.9,en-PH;q=0.8"},
+    "id-ID": {"language": "id", "region": "ID", "cctlds": [".id", ".go.id", ".ac.id"], "url_params": {"hl": "id", "gl": "ID", "mkt": "id-ID"}, "accept_language": "id-ID,id;q=0.9"},
+    "vi-VN": {"language": "vi", "region": "VN", "cctlds": [".vn", ".gov.vn", ".edu.vn"], "url_params": {"hl": "vi", "gl": "VN", "mkt": "vi-VN"}, "accept_language": "vi-VN,vi;q=0.9"},
+    "hi-IN": {"language": "hi", "region": "IN", "cctlds": [".in", ".gov.in", ".nic.in", ".ac.in"], "url_params": {"hl": "hi", "gl": "IN", "mkt": "en-IN"}, "accept_language": "hi-IN,hi;q=0.9,en-IN;q=0.8"},
+    "cs-CZ": {"language": "cs", "region": "CZ", "cctlds": [".cz", ".gov.cz"], "url_params": {"hl": "cs", "gl": "CZ", "mkt": "cs-CZ"}, "accept_language": "cs-CZ,cs;q=0.9"},
+    "ru-RU": {"language": "ru", "region": "RU", "cctlds": [".ru"], "url_params": {"hl": "ru", "gl": "RU", "mkt": "ru-RU"}, "accept_language": "ru-RU,ru;q=0.9"},
+    "tr-TR": {"language": "tr", "region": "TR", "cctlds": [".tr", ".gov.tr", ".edu.tr"], "url_params": {"hl": "tr", "gl": "TR", "mkt": "tr-TR"}, "accept_language": "tr-TR,tr;q=0.9"},
+    "ar": {"language": "ar", "region": "SA", "cctlds": [".gov.sa", ".gov.ae", ".eg"], "url_params": {"hl": "ar", "gl": "SA", "mkt": "ar-SA"}, "accept_language": "ar,en;q=0.7"}
+  }
+}
