@@ -1,0 +1,358 @@
+{
+  "grid_id": "realtime-source-harvester-grid-v1",
+  "generation": 1,
+  "axes": {
+    "http_timeout_seconds": {
+      "kind": "integer_range",
+      "low": 5,
+      "high": 60,
+      "default": 15
+    },
+    "max_items_per_endpoint": {
+      "kind": "integer_range",
+      "low": 1,
+      "high": 100,
+      "default": 12
+    },
+    "max_title_chars": {
+      "kind": "integer_range",
+      "low": 40,
+      "high": 140,
+      "default": 136
+    },
+    "max_text_chars": {
+      "kind": "integer_range",
+      "low": 120,
+      "high": 1200,
+      "default": 1160
+    },
+    "max_short_chars": {
+      "kind": "integer_range",
+      "low": 40,
+      "high": 140,
+      "default": 136
+    },
+    "min_text_chars": {
+      "kind": "integer_range",
+      "low": 20,
+      "high": 120,
+      "default": 36
+    },
+    "default_public_level": {
+      "kind": "integer_range",
+      "low": 50,
+      "high": 95,
+      "default": 82
+    },
+    "social_post_max_level": {
+      "kind": "integer_range",
+      "low": 40,
+      "high": 69,
+      "default": 65
+    },
+    "max_quote_chars": {
+      "kind": "integer_range",
+      "low": 40,
+      "high": 240,
+      "default": 160
+    },
+    "min_ascii_ratio_pct": {
+      "kind": "integer_range",
+      "low": 80,
+      "high": 100,
+      "default": 90
+    },
+    "max_labels": {
+      "kind": "integer_range",
+      "low": 2,
+      "high": 12,
+      "default": 6
+    },
+    "max_asked_as": {
+      "kind": "integer_range",
+      "low": 1,
+      "high": 10,
+      "default": 3
+    },
+    "max_retries": {
+      "kind": "integer_range",
+      "low": 1,
+      "high": 5,
+      "default": 2
+    },
+    "retry_backoff_seconds": {
+      "kind": "integer_range",
+      "low": 1,
+      "high": 15,
+      "default": 2
+    },
+    "ascii_codepoint_limit": {
+      "kind": "integer_range",
+      "low": 127,
+      "high": 128,
+      "default": 128
+    },
+    "percent_basis": {
+      "kind": "integer_range",
+      "low": 100,
+      "high": 100,
+      "default": 100
+    },
+    "iso_date_length": {
+      "kind": "integer_range",
+      "low": 10,
+      "high": 10,
+      "default": 10
+    },
+    "id_digest_length": {
+      "kind": "integer_range",
+      "low": 8,
+      "high": 16,
+      "default": 12
+    },
+    "alias_max_chars": {
+      "kind": "integer_range",
+      "low": 32,
+      "high": 100,
+      "default": 72
+    },
+    "query_subject_chars": {
+      "kind": "integer_range",
+      "low": 32,
+      "high": 100,
+      "default": 70
+    },
+    "route_mode": {
+      "kind": "choice",
+      "choices": [
+        "two_places_strict",
+        "private_only",
+        "public_verified_only"
+      ],
+      "default": "two_places_strict"
+    },
+    "emit_todo_variations": {
+      "kind": "boolean",
+      "default": true
+    }
+  },
+  "constraints": [
+    "min_text_chars < max_text_chars",
+    "social_post_max_level < default_public_level"
+  ],
+  "active_cell": {
+    "http_timeout_seconds": 15,
+    "max_items_per_endpoint": 12,
+    "max_title_chars": 136,
+    "max_text_chars": 1160,
+    "max_short_chars": 136,
+    "min_text_chars": 36,
+    "default_public_level": 82,
+    "social_post_max_level": 65,
+    "max_quote_chars": 160,
+    "min_ascii_ratio_pct": 90,
+    "max_labels": 6,
+    "max_asked_as": 3,
+    "max_retries": 2,
+    "retry_backoff_seconds": 2,
+    "ascii_codepoint_limit": 128,
+    "percent_basis": 100,
+    "iso_date_length": 10,
+    "id_digest_length": 12,
+    "alias_max_chars": 72,
+    "query_subject_chars": 70,
+    "route_mode": "two_places_strict",
+    "emit_todo_variations": true
+  },
+  "policy": {
+    "blocked_public_hosts": [
+      "facebook.com",
+      "fb.com",
+      "fb.me",
+      "messenger.com",
+      "instagram.com",
+      "threads.net",
+      "tiktok.com",
+      "linkedin.com",
+      "x.com",
+      "twitter.com",
+      "t.me",
+      "telegram.me",
+      "wa.me",
+      "whatsapp.com",
+      "discord.gg",
+      "discord.com",
+      "drive.google.com",
+      "docs.google.com",
+      "mail.google.com",
+      "dropbox.com",
+      "onedrive.live.com",
+      "1drv.ms",
+      "claude.ai",
+      "chatgpt.com"
+    ],
+    "social_page_hosts_for_post_kind": [
+      "facebook.com"
+    ],
+    "forbidden_social_path_fragments": [
+      "/groups/",
+      "/comment",
+      "/photo",
+      "/share/",
+      "profile.php?id="
+    ],
+    "user_agent": "TeleionIntelSourceHarvester/1.0 (+https://intel.teleionlabs.com/work.txt)"
+  },
+  "endpoints": [
+    {
+      "endpoint_id": "gh-rel-langchain",
+      "adapter": "atom_feed",
+      "url": "https://github.com/langchain-ai/langchain/releases.atom",
+      "topic": "agent frameworks releases",
+      "kind": "release",
+      "categories": ["development", "machine_learning"],
+      "labels": ["near-realtime", "release", "agent-framework"],
+      "max_items": 4
+    },
+    {
+      "endpoint_id": "gh-rel-vllm",
+      "adapter": "atom_feed",
+      "url": "https://github.com/vllm-project/vllm/releases.atom",
+      "topic": "llm inference releases",
+      "kind": "release",
+      "categories": ["machine_learning", "cloud_and_operations"],
+      "labels": ["near-realtime", "release", "llm-inference"],
+      "max_items": 4
+    },
+    {
+      "endpoint_id": "gh-rel-mcp-python",
+      "adapter": "atom_feed",
+      "url": "https://github.com/modelcontextprotocol/python-sdk/releases.atom",
+      "topic": "model context protocol releases",
+      "kind": "release",
+      "categories": ["development", "mcp_servers"],
+      "labels": ["near-realtime", "release", "mcp"],
+      "max_items": 4
+    },
+    {
+      "endpoint_id": "gh-rel-llama-cpp",
+      "adapter": "atom_feed",
+      "url": "https://github.com/ggml-org/llama.cpp/releases.atom",
+      "topic": "llm inference releases",
+      "kind": "release",
+      "categories": ["machine_learning", "tools"],
+      "labels": ["near-realtime", "release", "gguf"],
+      "max_items": 4
+    },
+    {
+      "endpoint_id": "gh-rel-duckdb",
+      "adapter": "atom_feed",
+      "url": "https://github.com/duckdb/duckdb/releases.atom",
+      "topic": "analytical database releases",
+      "kind": "release",
+      "categories": ["data_and_analysis", "tools"],
+      "labels": ["near-realtime", "release", "duckdb"],
+      "max_items": 4
+    },
+    {
+      "endpoint_id": "gh-rel-ruff",
+      "adapter": "atom_feed",
+      "url": "https://github.com/astral-sh/ruff/releases.atom",
+      "topic": "python developer tool releases",
+      "kind": "release",
+      "categories": ["development", "code"],
+      "labels": ["near-realtime", "release", "python-tooling"],
+      "max_items": 4
+    },
+    {
+      "endpoint_id": "gh-rel-uv",
+      "adapter": "atom_feed",
+      "url": "https://github.com/astral-sh/uv/releases.atom",
+      "topic": "python developer tool releases",
+      "kind": "release",
+      "categories": ["development", "tools"],
+      "labels": ["near-realtime", "release", "packaging"],
+      "max_items": 4
+    },
+    {
+      "endpoint_id": "gh-rel-cloudflare-wrangler",
+      "adapter": "atom_feed",
+      "url": "https://github.com/cloudflare/workers-sdk/releases.atom",
+      "topic": "edge runtime releases",
+      "kind": "release",
+      "categories": ["cloud_and_operations", "development"],
+      "labels": ["near-realtime", "release", "cloudflare-workers"],
+      "max_items": 4
+    },
+    {
+      "endpoint_id": "gh-rel-playwright",
+      "adapter": "atom_feed",
+      "url": "https://github.com/microsoft/playwright/releases.atom",
+      "topic": "browser automation releases",
+      "kind": "release",
+      "categories": ["development", "tools"],
+      "labels": ["near-realtime", "release", "browser-automation"],
+      "max_items": 4
+    },
+    {
+      "endpoint_id": "gh-rel-godot",
+      "adapter": "atom_feed",
+      "url": "https://github.com/godotengine/godot/releases.atom",
+      "topic": "indie game engine releases",
+      "kind": "release",
+      "categories": ["game_development", "tools"],
+      "labels": ["near-realtime", "release", "game-engine"],
+      "max_items": 4
+    },
+    {
+      "endpoint_id": "hn-show-ai-tools",
+      "adapter": "json_api_feed",
+      "url": "https://hn.algolia.com/api/v1/search_by_date?tags=show_hn&hitsPerPage=15",
+      "items_path": "hits",
+      "title_field": "title",
+      "link_field": "url",
+      "date_field": "created_at",
+      "summary_prefix": "Show HN indie software launch",
+      "topic": "indie developer launches",
+      "kind": "tool",
+      "categories": ["development", "tools"],
+      "labels": ["near-realtime", "indie-launch", "show-hn"],
+      "max_items": 10
+    },
+    {
+      "endpoint_id": "arxiv-cs-ai-recent",
+      "adapter": "atom_feed",
+      "url": "https://export.arxiv.org/api/query?search_query=cat:cs.AI+OR+cat:cs.SE&sortBy=submittedDate&sortOrder=descending&max_results=10",
+      "topic": "recent ai systems papers",
+      "kind": "paper",
+      "categories": ["research_and_science", "machine_learning"],
+      "labels": ["near-realtime", "arxiv", "research-paper"],
+      "max_items": 8
+    },
+    {
+      "endpoint_id": "official-x-v2-template",
+      "adapter": "official_x_api_v2",
+      "enabled": false,
+      "env_token_var": "X_BEARER_TOKEN",
+      "query": "(open source OR benchmark OR release) has:links -is:retweet lang:en",
+      "topic": "near realtime software announcements",
+      "kind": "tool",
+      "categories": ["development", "tools"],
+      "labels": ["near-realtime", "x-api-v2", "canonical-link"],
+      "notes": "Requires official X API v2 Bearer token in X_BEARER_TOKEN. Resolves canonical non-social https target URL, strips @handles and person names, never bypasses login or anti-bot gates."
+    },
+    {
+      "endpoint_id": "official-meta-page-template",
+      "adapter": "official_meta_page_feed",
+      "enabled": false,
+      "env_token_var": "META_PAGE_ACCESS_TOKEN",
+      "page_id": "",
+      "page_name": "",
+      "topic": "public page announcements",
+      "kind": "post",
+      "categories": ["tools", "development"],
+      "labels": ["near-realtime", "public-page", "points-to"],
+      "notes": "Requires official Meta Graph API public page token in META_PAGE_ACCESS_TOKEN or owner-supplied export file. Enforces work.txt kind=post/page rules (points_to, posted_on, page, level <= 65, no person names, no groups/comments)."
+    }
+  ]
+}

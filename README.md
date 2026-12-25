@@ -1,52 +1,68 @@
 # Teleion Flagship Public Intel Feed
 
-Structured public knowledge graph feed (`graph/items.jsonl` and `graph/connections.jsonl`) indexing **3232 public bits** and **4180 typed connections** across flagship public research, reusable code nodes, and open-source directories:
+Structured public knowledge graph feed indexing **4563 verified public bits** and **5367 typed connections** across sharded JSONL files (each strictly `<= 2,000` bits per [intel.teleionlabs.com/hosting](https://intel.teleionlabs.com/hosting)), bundled with our **Agent Bit Playbook** (`AGENT_BIT_PLAYBOOK.md`) and **Near-Real-Time Source Harvester** (`tools/harvester/`).
 
-- **TAEDRI Code Graph, Universal Node Graph & Reusable Code Nodes**: 23 atomic TAEDRI Python primitives, 70 core TaedriCodeGraph modules, compiler-admitted UNG nodepacks (`nodepack-registry` and `nodepacker`), 32 pure JSON-in/JSON-out UNG code-node functions (`ftprep`, `neardupe`, `repoprompt`, `shiftweight`, `stablerank`, `toolschema`, `verdictkit`), 211 AST-parsed stdlib toolkit modules (`agenttape`, `buildgate`, `effectgen`, `deterministic-loop-fence`, `toolgate`, `metamorph`, `mock-tool-registry`, `org-brain-generator`, `medallion-org-brain-kit`, `this-already-exists-dont-rebuild-it`, `aidevobserver-capability-fabric`, `claim-consistency-auditor`, `multihop-contradiction-verifier`, `skill-meta-linter`, `worldexplorer`), BrowserGraph, Interrogation Compiler, Polymodal 5W1H Ideation Graph Engine, and 30 novel standalone zero-dependency / numpy-only algorithm and agent tools (`bbstep`, `polyakstep`, `gapservo`, `backcheck`, `bootweight`, `indextune`, `bm25lite`, `codemap`, `cot-contracts`, `toolloop`, etc.).
-- **Open Harness Hub Composable Agent Components**: 855 public YAML specifications covering model adapters, harness tools, pipeline processors, design patterns and anti-patterns, domain classifier rule packs, evaluation benchmarks, rubrics, composable review harnesses, synthetic datasets, and domain knowledge packs.
-- **Authoritative Public Information Locations & Capability Patterns**: 240 curated official primary documentation hubs (NLM, CDC, FDA, NIST, OSHA, IRS, AWS, Google Cloud, Microsoft, Kubernetes, Model Context Protocol, OpenTelemetry, W3C, Schema.org, Stripe, GitHub), 9 ranked starting places, and 152 structured domain capability-action JSON pattern catalogs from `common-capability-actions`.
-- **AI Developer, Image API, Inference Engine & Creative AI Directories**: 92 AI agent tools, 41 AI image generation APIs across 7 pricing tiers, 33 LLM inference engines, 19 commit-pinned upstream agent skills, startup cloud credit programs, posted federal grants, and 340+ creative AI / 3D / shader / audio repositories.
-- **PACER, PIU-Bench, Migrant Worker Protection (DueCare) & OSS Red-Teaming**: PACER reference architecture and grids, PIU-Bench and Bad Investigator public archive counts and replay tables, 123 statutory migrant-worker protection rules (English, Spanish, Tagalog), JEV/JED counter-trafficking benchmarks, 64 Harmony Harness agent bundles, and 18 open Parquet/JSON engineering and safety datasets.
+## Quick Start for People and Agents
 
-## Contents
+- Read [AGENT_BIT_PLAYBOOK.md](AGENT_BIT_PLAYBOOK.md) for step-by-step instructions to search, acquire, harvest, vary, and upload bits via MCP (`https://intel.teleionlabs.com/mcp`), plain HTTPS JSON (`items.json`, `wanted.json`, `schema.json`), private-only `intel_local.py`, `POST /bits`, or self-hosted `POST /feeds`.
+- Run the zero-dependency, configuration-grid-governed harvester (`tools/harvester/near_realtime_bit_harvester.py` + `harvester_grid.json`) to pull near-real-time updates from GitHub Releases Atom feeds, Hacker News, arXiv, public directories, official X API v2 (`X_BEARER_TOKEN`), and public Facebook Pages (`kind: "post"` per `work.txt`).
 
-- `graph/items.jsonl`: 3232 JSONL bits in Teleion Intel Format 2 (`title`, `text`, `link`, `kind`, `topic`, `level`, `at`, `short`, `categories`, `labels`, `other_names`, `asked_as`, `in_languages`, `attributes`, `connections`).
-- `graph/connections.jsonl`: 4180 typed graph edges (`belongs_to`, `related_to`).
-- `MANIFEST.json`: SHA-256 digests and per-kind / per-topic counts.
-- `verify.py`: zero-dependency offline integrity check.
+## Domains Covered
+
+- **Agent Playbook, Near-Real-Time Harvester & Open Agent Missions**: MCP/JSON/local-MCP guides, prompt templates, live GitHub/Show-HN/arXiv releases, and 25+ public `to_do` missions.
+- **TAEDRI Code Graph, Universal Node Graph & Reusable Code Nodes**: 23 atomic TAEDRI primitives, 70 core TaedriCodeGraph modules, compiler-admitted UNG nodepacks, 32 pure JSON-in/JSON-out UNG code-node functions (`ung_nodes.py`), 211 AST-parsed stdlib toolkit modules, and 30 standalone zero-dep tools.
+- **Hackathon Submissions & Core Indie Projects**: Gemma India/Indonesia hackathon entries (`hisabsaathi-gemma-bharat`, `aksilokal-nusa-putra`), Kaggle pipelines, offline Kotlin apps, procedural video-reel engines (`algoreel`, `datareel`, `mathreel`, `physicsreel`, `quizreel`, `statreel`, `cutlist`, `worldsmith`), browser 3D fox games, and 16 public hackathon/indie launch directories (Devpost, MLH, Kaggle, itch.io Jams, Ludum Dare, OpenAlternative, Show HN).
+- **Open Harness Hub & Authoritative Docs**: 855 composable YAML harness components, 249 curated official documentation hubs (NLM, CDC, FDA, NIST, OSHA, IRS, AWS, GCP, K8s, MCP, OpenTelemetry, W3C), and 152 domain capability-action pattern packs.
+- **40+ Curated AI, Data, 3D, Audio & Engineering Directories + Live Wanted Topic Answers**: MCP servers, open-source 3D/CAD/game engines, engineering programs, RAG, vector DBs, OCR/Document AI, STT/TTS, image & video API pricing, LLM inference engines, SMB monitoring/booking/bookkeeping pricing, and all 700+ creative AI repositories.
+- **PACER, PIU-Bench, Migrant Worker Protection (DueCare) & OSS Red-Teaming**: PACER grids, PIU/Bad Investigator archive tables, 123 trilingual statutory migrant-worker protection rules (`en`/`es`/`tl`), JEV/JED benchmarks, 64 Harmony Harness agent bundles, and 18 open Parquet/JSON datasets.
+
+## Sharded Feed Files (`<= 2,000` Bits per File)
+
+| Shard File | Bit Count | SHA-256 Prefix |
+|---|---:|---|
+| `graph/items.jsonl` | 1990 | `e05dc8f8eac9c07a...` |
+| `graph/part-02.jsonl` | 1990 | `ae13c8fd1d524403...` |
+| `graph/part-03.jsonl` | 583 | `22df38870b899dff...` |
 
 ## Counts by Kind
 
 | Kind | Count |
 |---|---:|
-| `tool` | 1259 |
-| `code` | 486 |
+| `tool` | 2101 |
+| `code` | 610 |
 | `reference` | 310 |
-| `configuration` | 234 |
-| `list` | 169 |
+| `configuration` | 235 |
+| `list` | 192 |
+| `api` | 150 |
 | `rule` | 123 |
 | `skill` | 99 |
+| `mcp_server` | 96 |
 | `module` | 67 |
+| `guide` | 66 |
 | `benchmark` | 65 |
 | `specification` | 61 |
-| `guide` | 60 |
-| `dataset` | 57 |
+| `dataset` | 60 |
 | `program` | 54 |
-| `api` | 41 |
-| `paper` | 34 |
-| `repository` | 30 |
+| `paper` | 42 |
+| `release` | 40 |
+| `to_do` | 36 |
+| `repository` | 36 |
+| `standard` | 32 |
 | `fact` | 27 |
-| `to_do` | 20 |
+| `search_system` | 22 |
 | `measurement` | 19 |
-| `search_system` | 9 |
+| `competition` | 6 |
 | `architecture` | 5 |
-| `competition` | 2 |
+| `market` | 5 |
+| `game` | 2 |
 | `test_set` | 1 |
+| `official_page` | 1 |
 
 ## Verify Offline
 
 ```bash
 python3 verify.py
+python3 tools/harvester/test_harvester_conformance.py
 ```
 
 ## Public Scope

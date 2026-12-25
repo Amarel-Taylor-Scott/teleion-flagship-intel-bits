@@ -1,36 +1,64 @@
 {
-  "generated_utc": "2026-12-25T20:08:38Z",
-  "items_count": 3232,
-  "connections_count": 4180,
-  "filtered_out": 1,
-  "items_sha256": "711f2d5fdc92b9a71d7e6a2a69a04b9b6c7475c0bc7548c0db00a8431de7defe",
-  "connections_sha256": "ab26fc7159403b2f11126ae8fd810c430056d54cee23bd0b5e54d40def140575",
+  "generated_utc": "2026-12-25T20:25:12Z",
+  "items_count": 4563,
+  "shard_max_items": 1990,
+  "shards": [
+    {
+      "file": "graph/items.jsonl",
+      "count": 1990,
+      "sha256": "e05dc8f8eac9c07ad38e63ffa0391720f4df7e97f11496fb2c4383c24a3aa2a6",
+      "raw_url": "https://raw.githubusercontent.com/Amarel-Taylor-Scott/teleion-flagship-intel-bits/main/graph/items.jsonl"
+    },
+    {
+      "file": "graph/part-02.jsonl",
+      "count": 1990,
+      "sha256": "ae13c8fd1d52440318723fda11c2a1663e7cde5eda56f2d27e89cda01f5e1009",
+      "raw_url": "https://raw.githubusercontent.com/Amarel-Taylor-Scott/teleion-flagship-intel-bits/main/graph/part-02.jsonl"
+    },
+    {
+      "file": "graph/part-03.jsonl",
+      "count": 583,
+      "sha256": "22df38870b899dfff167644a422315f20952773c7f06062013f9023dd09c2653",
+      "raw_url": "https://raw.githubusercontent.com/Amarel-Taylor-Scott/teleion-flagship-intel-bits/main/graph/part-03.jsonl"
+    }
+  ],
+  "connections_count": 5367,
+  "filtered_out": 12,
+  "items_sha256": "e05dc8f8eac9c07ad38e63ffa0391720f4df7e97f11496fb2c4383c24a3aa2a6",
+  "connections_sha256": "e964cf5598be83209fa0b1f71d42cdae6107e84b34b9bfa27a5a6cfc66d3e9d9",
   "kinds": {
-    "tool": 1259,
-    "code": 486,
+    "tool": 2101,
+    "code": 610,
     "reference": 310,
-    "configuration": 234,
-    "list": 169,
+    "configuration": 235,
+    "list": 192,
+    "api": 150,
     "rule": 123,
     "skill": 99,
+    "mcp_server": 96,
     "module": 67,
+    "guide": 66,
     "benchmark": 65,
     "specification": 61,
-    "guide": 60,
-    "dataset": 57,
+    "dataset": 60,
     "program": 54,
-    "api": 41,
-    "paper": 34,
-    "repository": 30,
+    "paper": 42,
+    "release": 40,
+    "to_do": 36,
+    "repository": 36,
+    "standard": 32,
     "fact": 27,
-    "to_do": 20,
+    "search_system": 22,
     "measurement": 19,
-    "search_system": 9,
+    "competition": 6,
     "architecture": 5,
-    "competition": 2,
-    "test_set": 1
+    "market": 5,
+    "game": 2,
+    "test_set": 1,
+    "official_page": 1
   },
   "top_topics": {
+    "creative AI and indie game tools": 353,
     "authoritative documentation hubs": 251,
     "creative AI and graphics tools": 193,
     "open harness hub processors": 176,
@@ -40,20 +68,24 @@
     "creative AI, 3D and game dev": 150,
     "Universal Node Graph reusable nodes": 139,
     "open harness hub rule packs": 119,
+    "Model Context Protocol servers": 97,
     "AI agent tools and frameworks": 92,
+    "open-source 3D CAD and game engines": 76,
     "open harness hub knowledge packs": 71,
+    "open-source engineering software": 68,
     "open harness hub benchmarks": 66,
     "TAEDRI code graph engine": 63,
+    "LLM text generation APIs": 59,
     "open harness hub patterns": 57,
     "open harness hub rubrics": 56,
     "open harness hub harnesses": 56,
     "preconfigured AI agent bundles": 50,
     "AI image generation APIs": 43,
-    "open harness hub datasets": 40,
-    "AI GPU cloud providers": 37
+    "TTS and voice AI APIs": 43,
+    "open harness hub datasets": 40
   },
   "in_languages_counts": {
-    "es": 144,
-    "tl": 144
+    "es": 145,
+    "tl": 145
   }
 }
