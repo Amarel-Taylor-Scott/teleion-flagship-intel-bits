@@ -21,6 +21,1158 @@
 {"from": "todo:agent:expand-harvester-grid-with-pypi-npm-socrata", "to": "config:near-realtime-harvester-grid", "kind": "about", "strength": 90, "why": "Action item linked to playbook guide or tool."}
 {"from": "todo:agent:enrich-top-100-code-nodes-with-examples", "to": "playbook:intel:agent-prompt-templates", "kind": "about", "strength": 90, "why": "Action item linked to playbook guide or tool."}
 {"from": "todo:agent:publish-local-private-intel-starter-guide", "to": "playbook:intel:private-local-mcp-intel-local", "kind": "about", "strength": 90, "why": "Action item linked to playbook guide or tool."}
+{"from": "math:lean4", "to": "math:mathlib4", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in formal proof assistants and lean 4."}
+{"from": "math:mathlib4", "to": "math:lean-fro", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in formal proof assistants and lean 4."}
+{"from": "math:lean-fro", "to": "math:carleson-lean", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in formal proof assistants and lean 4."}
+{"from": "math:carleson-lean", "to": "math:pfr-lean", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in formal proof assistants and lean 4."}
+{"from": "math:pfr-lean", "to": "math:sphere-eversion", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in formal proof assistants and lean 4."}
+{"from": "math:sphere-eversion", "to": "math:formal-conjectures", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in formal proof assistants and lean 4."}
+{"from": "math:formal-conjectures", "to": "math:minif2f", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in formal proof assistants and lean 4."}
+{"from": "math:minif2f", "to": "math:leandojo", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in formal proof assistants and lean 4."}
+{"from": "math:leandojo", "to": "math:proofnet", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in formal proof assistants and lean 4."}
+{"from": "math:proofnet", "to": "math:aesop-lean", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in formal proof assistants and lean 4."}
+{"from": "math:aesop-lean", "to": "math:rocq-coq", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in formal proof assistants and lean 4."}
+{"from": "math:rocq-coq", "to": "math:isabelle-hol", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in formal proof assistants and lean 4."}
+{"from": "math:isabelle-hol", "to": "math:metamath", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in formal proof assistants and lean 4."}
+{"from": "math:metamath", "to": "math:z3-prover", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in formal proof assistants and lean 4."}
+{"from": "math:z3-prover", "to": "math:cvc5", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in formal proof assistants and lean 4."}
+{"from": "math:cvc5", "to": "math:vampire-atp", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in formal proof assistants and lean 4."}
+{"from": "math:vampire-atp", "to": "math:kissat-cadical", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in formal proof assistants and lean 4."}
+{"from": "math:kissat-cadical", "to": "math:verus-rust", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in formal proof assistants and lean 4."}
+{"from": "math:verus-rust", "to": "math:dafny", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in formal proof assistants and lean 4."}
+{"from": "math:dafny", "to": "math:conj:hott-book", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in formal proof assistants and lean 4."}
+{"from": "math:freek-100-index", "to": "math:stacks-project", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in famous math problems and conjectures."}
+{"from": "math:stacks-project", "to": "math:lmfdb", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in famous math problems and conjectures."}
+{"from": "math:lmfdb", "to": "math:nlab", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in famous math problems and conjectures."}
+{"from": "math:nlab", "to": "math:oeis-hub", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in famous math problems and conjectures."}
+{"from": "math:oeis-hub", "to": "math:millennium:riemann", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in famous math problems and conjectures."}
+{"from": "math:millennium:riemann", "to": "math:millennium:p-vs-np", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in famous math problems and conjectures."}
+{"from": "math:millennium:p-vs-np", "to": "math:millennium:navier-stokes", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in famous math problems and conjectures."}
+{"from": "math:millennium:navier-stokes", "to": "math:millennium:yang-mills", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in famous math problems and conjectures."}
+{"from": "math:millennium:yang-mills", "to": "math:millennium:hodge", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in famous math problems and conjectures."}
+{"from": "math:millennium:hodge", "to": "math:millennium:bsd", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in famous math problems and conjectures."}
+{"from": "math:millennium:bsd", "to": "math:millennium:poincare-solved", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in famous math problems and conjectures."}
+{"from": "math:millennium:poincare-solved", "to": "math:conj:collatz", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in famous math problems and conjectures."}
+{"from": "math:conj:collatz", "to": "math:conj:twin-primes", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in famous math problems and conjectures."}
+{"from": "math:conj:twin-primes", "to": "math:conj:abc", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in famous math problems and conjectures."}
+{"from": "math:conj:abc", "to": "math:conj:busy-beaver-bb6", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in famous math problems and conjectures."}
+{"from": "math:conj:busy-beaver-bb6", "to": "math:conj:hadwiger-nelson", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in famous math problems and conjectures."}
+{"from": "math:conj:hadwiger-nelson", "to": "math:conj:lonely-runner", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in famous math problems and conjectures."}
+{"from": "math:conj:lonely-runner", "to": "math:conj:inscribed-square", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in famous math problems and conjectures."}
+{"from": "math:conj:inscribed-square", "to": "math:conj:erdos-straus", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in famous math problems and conjectures."}
+{"from": "math:conj:erdos-straus", "to": "math:conj:schanuel", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in famous math problems and conjectures."}
+{"from": "math:conj:schanuel", "to": "math:conj:ramsey-r55", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in famous math problems and conjectures."}
+{"from": "math:conj:ramsey-r55", "to": "math:conj:legendre", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in famous math problems and conjectures."}
+{"from": "math:conj:legendre", "to": "math:freek-100-index", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in famous math problems and conjectures."}
+{"from": "math:conj:hott-book", "to": "gh-math:bendlang-bend", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in formal proof assistants and lean 4."}
+{"from": "oeis:a000040", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a000040", "to": "oeis:a000045", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a000045", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a000045", "to": "oeis:a000203", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a000203", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a000203", "to": "oeis:a000005", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a000005", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a000005", "to": "oeis:a000217", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a000217", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a000217", "to": "oeis:a000010", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a000010", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a000010", "to": "oeis:a000108", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a000108", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a000108", "to": "oeis:a000041", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a000041", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a000041", "to": "oeis:a000290", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a000290", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a000290", "to": "oeis:a001222", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a001222", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a001222", "to": "oeis:a000079", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a000079", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a000079", "to": "oeis:a000142", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a000142", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a000142", "to": "oeis:a000012", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a000012", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a000012", "to": "oeis:a001221", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a001221", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a001221", "to": "oeis:a000720", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a000720", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a000720", "to": "oeis:a000027", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a000027", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a000027", "to": "oeis:a007318", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a007318", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a007318", "to": "oeis:a005117", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a005117", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a005117", "to": "oeis:a000120", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a000120", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a000120", "to": "oeis:a002110", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a002110", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a002110", "to": "oeis:a001622", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a001622", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a001622", "to": "oeis:a056239", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a056239", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a056239", "to": "oeis:a001358", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a001358", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a001358", "to": "oeis:a000009", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a000009", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a000009", "to": "oeis:a112798", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a112798", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a112798", "to": "oeis:a008683", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a008683", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a008683", "to": "oeis:a000032", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a000032", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a000032", "to": "oeis:a000110", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a000110", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a000110", "to": "oeis:a000225", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a000225", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a000225", "to": "oeis:a005408", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a005408", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a005408", "to": "oeis:a006530", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a006530", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a006530", "to": "oeis:a000007", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a000007", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a000007", "to": "oeis:a000796", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a000796", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a000796", "to": "oeis:a000961", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a000961", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a000961", "to": "oeis:a003415", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a003415", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a003415", "to": "oeis:a000984", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a000984", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a000984", "to": "oeis:a002275", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a002275", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a002275", "to": "oeis:a020639", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a020639", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a020639", "to": "oeis:a000578", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a000578", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a000578", "to": "oeis:a002808", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a002808", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a002808", "to": "oeis:a000244", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a000244", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a000244", "to": "oeis:a070939", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a070939", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a070939", "to": "oeis:a000292", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a000292", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a000292", "to": "oeis:a002378", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a002378", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a002378", "to": "oeis:a001477", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a001477", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a001477", "to": "oeis:a001055", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a001055", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a001055", "to": "oeis:a002113", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a002113", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a002113", "to": "oeis:a000129", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a000129", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a000129", "to": "oeis:a001113", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a001113", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a001113", "to": "oeis:a005843", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a005843", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a005843", "to": "oeis:a000396", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a000396", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a000396", "to": "oeis:a000035", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a000035", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a000035", "to": "oeis:a001045", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a001045", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a001045", "to": "oeis:a025487", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a025487", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a025487", "to": "oeis:a000043", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a000043", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a000043", "to": "oeis:a000081", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a000081", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a000081", "to": "oeis:a001764", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a001764", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a001764", "to": "oeis:a001147", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a001147", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a001147", "to": "oeis:a008277", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a008277", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a008277", "to": "oeis:a000312", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a000312", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a000312", "to": "oeis:a000302", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a000302", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a000302", "to": "oeis:a000670", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a000670", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a000670", "to": "oeis:a001006", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a001006", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a001006", "to": "oeis:a010060", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a010060", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a010060", "to": "oeis:a001065", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a001065", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a001065", "to": "oeis:a000326", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a000326", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a000326", "to": "oeis:a000330", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a000330", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a000330", "to": "oeis:a000166", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a000166", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a000166", "to": "oeis:a002620", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a002620", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a002620", "to": "oeis:a001511", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a001511", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a001511", "to": "oeis:a004526", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a004526", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a004526", "to": "oeis:a001615", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a001615", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a001615", "to": "oeis:a000085", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a000085", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a000085", "to": "oeis:a049310", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a049310", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a049310", "to": "oeis:a001227", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a001227", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a001227", "to": "oeis:a001906", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a001906", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a001906", "to": "oeis:a000124", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a000124", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a000124", "to": "oeis:a001405", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a001405", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a001405", "to": "oeis:a000583", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a000583", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a000583", "to": "oeis:a001157", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a001157", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a001157", "to": "oeis:a001700", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a001700", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a001700", "to": "oeis:a005101", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a005101", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a005101", "to": "oeis:a018252", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a018252", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a018252", "to": "oeis:a000169", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a000169", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a000169", "to": "oeis:a008292", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a008292", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a008292", "to": "oeis:a246655", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a246655", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a246655", "to": "oeis:a002487", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a002487", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a002487", "to": "oeis:a003418", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a003418", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a003418", "to": "oeis:a027642", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a027642", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a027642", "to": "oeis:a000272", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a000272", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a000272", "to": "oeis:a001333", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a001333", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a001333", "to": "oeis:a001519", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a001519", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a001519", "to": "oeis:a000004", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a000004", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a000004", "to": "oeis:a000111", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a000111", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a000111", "to": "oeis:a002322", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a002322", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a002322", "to": "oeis:a000088", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a000088", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a000088", "to": "oeis:a000204", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a000204", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a000204", "to": "oeis:a000521", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a000521", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a000521", "to": "oeis:a002426", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a002426", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a002426", "to": "oeis:a001969", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a001969", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a001969", "to": "oeis:a000069", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a000069", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a000069", "to": "oeis:a000219", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a000219", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a000219", "to": "oeis:a006318", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a006318", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a006318", "to": "oeis:a000959", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a000959", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a000959", "to": "oeis:a000002", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a000002", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a000002", "to": "oeis:a000593", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a000593", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a000593", "to": "oeis:a001097", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a001097", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a001097", "to": "oeis:a000364", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a000364", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a000364", "to": "oeis:a000105", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a000105", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a000105", "to": "oeis:a005811", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a005811", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a005811", "to": "oeis:a250120", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a250120", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a250120", "to": "oeis:a000700", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a000700", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a000700", "to": "oeis:a010815", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a010815", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a010815", "to": "oeis:a000122", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a000122", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a000122", "to": "oeis:a001620", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a001620", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a001620", "to": "oeis:a007947", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a007947", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a007947", "to": "oeis:a007953", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a007953", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a007953", "to": "oeis:a007814", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a007814", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a007814", "to": "oeis:a011782", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a011782", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a011782", "to": "oeis:a001223", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a001223", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a001223", "to": "oeis:a001359", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a001359", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a001359", "to": "oeis:a003961", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a003961", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a003961", "to": "oeis:a002117", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a002117", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a002117", "to": "oeis:a007088", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a007088", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a007088", "to": "oeis:a001597", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a001597", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a001597", "to": "oeis:a000265", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a000265", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a000265", "to": "oeis:a001414", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a001414", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a001414", "to": "oeis:a013661", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a013661", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a013661", "to": "oeis:a001694", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a001694", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a001694", "to": "oeis:a000668", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a000668", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a000668", "to": "oeis:a004086", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a004086", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a004086", "to": "oeis:a008578", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a008578", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a008578", "to": "oeis:a001008", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a001008", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a001008", "to": "oeis:a000695", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a000695", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a000695", "to": "oeis:a008284", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a008284", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a008284", "to": "oeis:a005897", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a005897", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a005897", "to": "oeis:a061395", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a061395", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a061395", "to": "oeis:a002144", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a002144", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a002144", "to": "oeis:a002805", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a002805", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a002805", "to": "oeis:a055642", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a055642", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a055642", "to": "oeis:a066099", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a066099", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a066099", "to": "oeis:a003242", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a003242", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a003242", "to": "oeis:a046523", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a046523", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a046523", "to": "oeis:a007504", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a007504", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a007504", "to": "oeis:a074962", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a074962", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a074962", "to": "oeis:a005940", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a005940", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a005940", "to": "oeis:a006881", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a006881", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a006881", "to": "oeis:a006512", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a006512", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a006512", "to": "oeis:a000384", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a000384", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a000384", "to": "oeis:a139250", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a139250", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a139250", "to": "oeis:a000070", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "oeis:a000070", "to": "math:oeis-hub", "kind": "belongs_to", "strength": 92, "why": "Core/nice integer sequence in OEIS."}
+{"from": "oeis:a000070", "to": "oeis:a000040", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in oeis integer sequences."}
+{"from": "arxiv:2612-41398", "to": "arxiv:2612-41186", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in mathematical logic and type theory."}
+{"from": "arxiv:2612-41186", "to": "arxiv:2612-41135", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in mathematical logic and type theory."}
+{"from": "arxiv:2612-41135", "to": "arxiv:2612-41107", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in mathematical logic and type theory."}
+{"from": "arxiv:2612-41107", "to": "arxiv:2612-40960", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in mathematical logic and type theory."}
+{"from": "arxiv:2612-40960", "to": "arxiv:2612-40920", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in mathematical logic and type theory."}
+{"from": "arxiv:2612-40920", "to": "arxiv:2612-40888", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in mathematical logic and type theory."}
+{"from": "arxiv:2612-40888", "to": "arxiv:2612-40705", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in mathematical logic and type theory."}
+{"from": "arxiv:2612-40705", "to": "arxiv:2612-40058", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in mathematical logic and type theory."}
+{"from": "arxiv:2612-40058", "to": "arxiv:2612-39936", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in mathematical logic and type theory."}
+{"from": "arxiv:2612-39936", "to": "arxiv:2612-39484", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in mathematical logic and type theory."}
+{"from": "arxiv:2612-39484", "to": "arxiv:2612-39472", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in mathematical logic and type theory."}
+{"from": "arxiv:2612-39472", "to": "arxiv:2612-39370", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in mathematical logic and type theory."}
+{"from": "arxiv:2612-39370", "to": "arxiv:2612-39222", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in mathematical logic and type theory."}
+{"from": "arxiv:2612-39222", "to": "arxiv:2612-38868", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in mathematical logic and type theory."}
+{"from": "arxiv:2612-38868", "to": "arxiv:2612-38613", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in mathematical logic and type theory."}
+{"from": "arxiv:2612-38613", "to": "arxiv:2612-38576", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in mathematical logic and type theory."}
+{"from": "arxiv:2612-38576", "to": "arxiv:2612-38560", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in mathematical logic and type theory."}
+{"from": "arxiv:2612-38560", "to": "arxiv:2612-38244", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in mathematical logic and type theory."}
+{"from": "arxiv:2612-38244", "to": "arxiv:2612-38233", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in mathematical logic and type theory."}
+{"from": "arxiv:2612-38233", "to": "arxiv:2612-38015", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in mathematical logic and type theory."}
+{"from": "arxiv:2612-38015", "to": "arxiv:2612-37955", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in mathematical logic and type theory."}
+{"from": "arxiv:2612-37955", "to": "arxiv:2612-37457", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in mathematical logic and type theory."}
+{"from": "arxiv:2612-37457", "to": "arxiv:2612-37394", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in mathematical logic and type theory."}
+{"from": "arxiv:2612-37394", "to": "arxiv:2612-37305", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in mathematical logic and type theory."}
+{"from": "arxiv:2612-37305", "to": "arxiv:2612-37133", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in mathematical logic and type theory."}
+{"from": "arxiv:2612-37133", "to": "arxiv:2612-37031", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in mathematical logic and type theory."}
+{"from": "arxiv:2612-37031", "to": "arxiv:2612-36986", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in mathematical logic and type theory."}
+{"from": "arxiv:2612-36986", "to": "arxiv:2612-36758", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in mathematical logic and type theory."}
+{"from": "arxiv:2612-36758", "to": "arxiv:2612-36507", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in mathematical logic and type theory."}
+{"from": "arxiv:2612-36507", "to": "arxiv:2612-36466", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in mathematical logic and type theory."}
+{"from": "arxiv:2612-36466", "to": "arxiv:2612-36036", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in mathematical logic and type theory."}
+{"from": "arxiv:2612-36036", "to": "arxiv:2612-36035", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in mathematical logic and type theory."}
+{"from": "arxiv:2612-36035", "to": "arxiv:2612-36019", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in mathematical logic and type theory."}
+{"from": "arxiv:2612-36019", "to": "arxiv:2612-35917", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in mathematical logic and type theory."}
+{"from": "arxiv:2612-35917", "to": "arxiv:2612-41398", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in mathematical logic and type theory."}
+{"from": "arxiv:2612-41445", "to": "arxiv:2612-41393", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in number theory papers."}
+{"from": "arxiv:2612-41393", "to": "arxiv:2612-41383", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in number theory papers."}
+{"from": "arxiv:2612-41383", "to": "arxiv:2612-41354", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in number theory papers."}
+{"from": "arxiv:2612-41354", "to": "arxiv:2612-41322", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in number theory papers."}
+{"from": "arxiv:2612-41322", "to": "arxiv:2612-41269", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in number theory papers."}
+{"from": "arxiv:2612-41269", "to": "arxiv:2612-41199", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in number theory papers."}
+{"from": "arxiv:2612-41199", "to": "arxiv:2612-41168", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in number theory papers."}
+{"from": "arxiv:2612-41168", "to": "arxiv:2612-41151", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in number theory papers."}
+{"from": "arxiv:2612-41151", "to": "arxiv:2612-41108", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in number theory papers."}
+{"from": "arxiv:2612-41108", "to": "arxiv:2612-41098", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in number theory papers."}
+{"from": "arxiv:2612-41098", "to": "arxiv:2612-41033", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in number theory papers."}
+{"from": "arxiv:2612-41033", "to": "arxiv:2612-41015", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in number theory papers."}
+{"from": "arxiv:2612-41015", "to": "arxiv:2612-41011", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in number theory papers."}
+{"from": "arxiv:2612-41011", "to": "arxiv:2612-40966", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in number theory papers."}
+{"from": "arxiv:2612-40966", "to": "arxiv:2612-40904", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in number theory papers."}
+{"from": "arxiv:2612-40904", "to": "arxiv:2612-40794", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in number theory papers."}
+{"from": "arxiv:2612-40794", "to": "arxiv:2612-40765", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in number theory papers."}
+{"from": "arxiv:2612-40765", "to": "arxiv:2612-40701", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in number theory papers."}
+{"from": "arxiv:2612-40701", "to": "arxiv:2612-40692", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in number theory papers."}
+{"from": "arxiv:2612-40692", "to": "arxiv:2612-40686", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in number theory papers."}
+{"from": "arxiv:2612-40686", "to": "arxiv:2612-40668", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in number theory papers."}
+{"from": "arxiv:2612-40668", "to": "arxiv:2612-40249", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in number theory papers."}
+{"from": "arxiv:2612-40249", "to": "arxiv:2612-40241", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in number theory papers."}
+{"from": "arxiv:2612-40241", "to": "arxiv:2612-40229", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in number theory papers."}
+{"from": "arxiv:2612-40229", "to": "arxiv:2612-40125", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in number theory papers."}
+{"from": "arxiv:2612-40125", "to": "arxiv:2612-40117", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in number theory papers."}
+{"from": "arxiv:2612-40117", "to": "arxiv:2612-40070", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in number theory papers."}
+{"from": "arxiv:2612-40070", "to": "arxiv:2612-40041", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in number theory papers."}
+{"from": "arxiv:2612-40041", "to": "arxiv:2612-40027", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in number theory papers."}
+{"from": "arxiv:2612-40027", "to": "arxiv:2612-39903", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in number theory papers."}
+{"from": "arxiv:2612-39903", "to": "arxiv:2612-39753", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in number theory papers."}
+{"from": "arxiv:2612-39753", "to": "arxiv:2612-39733", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in number theory papers."}
+{"from": "arxiv:2612-39733", "to": "arxiv:2612-39726", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in number theory papers."}
+{"from": "arxiv:2612-39726", "to": "arxiv:2612-41445", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in number theory papers."}
+{"from": "arxiv:2612-41430", "to": "arxiv:2612-41396", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in combinatorics papers."}
+{"from": "arxiv:2612-41396", "to": "arxiv:2612-41381", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in combinatorics papers."}
+{"from": "arxiv:2612-41381", "to": "arxiv:2612-41364", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in combinatorics papers."}
+{"from": "arxiv:2612-41364", "to": "arxiv:2612-41326", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in combinatorics papers."}
+{"from": "arxiv:2612-41326", "to": "arxiv:2612-41321", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in combinatorics papers."}
+{"from": "arxiv:2612-41321", "to": "arxiv:2612-41305", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in combinatorics papers."}
+{"from": "arxiv:2612-41305", "to": "arxiv:2612-41287", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in combinatorics papers."}
+{"from": "arxiv:2612-41287", "to": "arxiv:2612-41282", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in combinatorics papers."}
+{"from": "arxiv:2612-41282", "to": "arxiv:2612-41257", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in combinatorics papers."}
+{"from": "arxiv:2612-41257", "to": "arxiv:2612-41240", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in combinatorics papers."}
+{"from": "arxiv:2612-41240", "to": "arxiv:2612-41226", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in combinatorics papers."}
+{"from": "arxiv:2612-41226", "to": "arxiv:2612-41223", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in combinatorics papers."}
+{"from": "arxiv:2612-41223", "to": "arxiv:2612-41195", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in combinatorics papers."}
+{"from": "arxiv:2612-41195", "to": "arxiv:2612-41165", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in combinatorics papers."}
+{"from": "arxiv:2612-41165", "to": "arxiv:2612-41155", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in combinatorics papers."}
+{"from": "arxiv:2612-41155", "to": "arxiv:2612-41063", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in combinatorics papers."}
+{"from": "arxiv:2612-41063", "to": "arxiv:2612-41061", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in combinatorics papers."}
+{"from": "arxiv:2612-41061", "to": "arxiv:2612-41053", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in combinatorics papers."}
+{"from": "arxiv:2612-41053", "to": "arxiv:2612-41028", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in combinatorics papers."}
+{"from": "arxiv:2612-41028", "to": "arxiv:2612-41025", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in combinatorics papers."}
+{"from": "arxiv:2612-41025", "to": "arxiv:2612-40990", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in combinatorics papers."}
+{"from": "arxiv:2612-40990", "to": "arxiv:2612-40963", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in combinatorics papers."}
+{"from": "arxiv:2612-40963", "to": "arxiv:2612-40926", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in combinatorics papers."}
+{"from": "arxiv:2612-40926", "to": "arxiv:2612-40891", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in combinatorics papers."}
+{"from": "arxiv:2612-40891", "to": "arxiv:2612-40887", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in combinatorics papers."}
+{"from": "arxiv:2612-40887", "to": "arxiv:2612-40843", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in combinatorics papers."}
+{"from": "arxiv:2612-40843", "to": "arxiv:2612-40815", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in combinatorics papers."}
+{"from": "arxiv:2612-40815", "to": "arxiv:2612-40751", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in combinatorics papers."}
+{"from": "arxiv:2612-40751", "to": "arxiv:2612-40746", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in combinatorics papers."}
+{"from": "arxiv:2612-40746", "to": "arxiv:2612-40745", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in combinatorics papers."}
+{"from": "arxiv:2612-40745", "to": "arxiv:2612-40722", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in combinatorics papers."}
+{"from": "arxiv:2612-40722", "to": "arxiv:2612-41430", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in combinatorics papers."}
+{"from": "arxiv:2612-41233", "to": "arxiv:2612-40421", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in category theory papers."}
+{"from": "arxiv:2612-40421", "to": "arxiv:2612-40062", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in category theory papers."}
+{"from": "arxiv:2612-40062", "to": "arxiv:2612-39976", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in category theory papers."}
+{"from": "arxiv:2612-39976", "to": "arxiv:2612-39764", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in category theory papers."}
+{"from": "arxiv:2612-39764", "to": "arxiv:2612-38271", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in category theory papers."}
+{"from": "arxiv:2612-38271", "to": "arxiv:2612-37071", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in category theory papers."}
+{"from": "arxiv:2612-37071", "to": "arxiv:2612-36726", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in category theory papers."}
+{"from": "arxiv:2612-36726", "to": "arxiv:2612-36482", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in category theory papers."}
+{"from": "arxiv:2612-36482", "to": "arxiv:2612-36187", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in category theory papers."}
+{"from": "arxiv:2612-36187", "to": "arxiv:2612-36027", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in category theory papers."}
+{"from": "arxiv:2612-36027", "to": "arxiv:2612-35998", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in category theory papers."}
+{"from": "arxiv:2612-35998", "to": "arxiv:2612-35693", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in category theory papers."}
+{"from": "arxiv:2612-35693", "to": "arxiv:2612-35616", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in category theory papers."}
+{"from": "arxiv:2612-35616", "to": "arxiv:2612-35201", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in category theory papers."}
+{"from": "arxiv:2612-35201", "to": "arxiv:2612-34023", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in category theory papers."}
+{"from": "arxiv:2612-34023", "to": "arxiv:2612-35540", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in category theory papers."}
+{"from": "arxiv:2612-35540", "to": "arxiv:2612-32618", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in category theory papers."}
+{"from": "arxiv:2612-32618", "to": "arxiv:2612-32249", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in category theory papers."}
+{"from": "arxiv:2612-32249", "to": "arxiv:2612-31917", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in category theory papers."}
+{"from": "arxiv:2612-31917", "to": "arxiv:2612-31507", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in category theory papers."}
+{"from": "arxiv:2612-31507", "to": "arxiv:2612-31076", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in category theory papers."}
+{"from": "arxiv:2612-31076", "to": "arxiv:2612-30836", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in category theory papers."}
+{"from": "arxiv:2612-30836", "to": "arxiv:2612-30294", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in category theory papers."}
+{"from": "arxiv:2612-30294", "to": "arxiv:2612-29340", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in category theory papers."}
+{"from": "arxiv:2612-29340", "to": "arxiv:2612-29165", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in category theory papers."}
+{"from": "arxiv:2612-29165", "to": "arxiv:2612-28289", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in category theory papers."}
+{"from": "arxiv:2612-28289", "to": "arxiv:2612-28159", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in category theory papers."}
+{"from": "arxiv:2612-28159", "to": "arxiv:2612-28058", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in category theory papers."}
+{"from": "arxiv:2612-28058", "to": "arxiv:2612-28036", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in category theory papers."}
+{"from": "arxiv:2612-28036", "to": "arxiv:2612-27997", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in category theory papers."}
+{"from": "arxiv:2612-27997", "to": "arxiv:2612-27887", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in category theory papers."}
+{"from": "arxiv:2612-27887", "to": "arxiv:2612-27654", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in category theory papers."}
+{"from": "arxiv:2612-27654", "to": "arxiv:2612-27565", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in category theory papers."}
+{"from": "arxiv:2612-27565", "to": "arxiv:2612-27426", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in category theory papers."}
+{"from": "arxiv:2612-27426", "to": "arxiv:2612-41233", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in category theory papers."}
+{"from": "arxiv:2612-41407", "to": "arxiv:2612-41353", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in algebraic geometry papers."}
+{"from": "arxiv:2612-41353", "to": "arxiv:2612-41236", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in algebraic geometry papers."}
+{"from": "arxiv:2612-41236", "to": "arxiv:2612-41177", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in algebraic geometry papers."}
+{"from": "arxiv:2612-41177", "to": "arxiv:2612-41117", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in algebraic geometry papers."}
+{"from": "arxiv:2612-41117", "to": "arxiv:2612-41094", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in algebraic geometry papers."}
+{"from": "arxiv:2612-41094", "to": "arxiv:2612-41021", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in algebraic geometry papers."}
+{"from": "arxiv:2612-41021", "to": "arxiv:2612-40986", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in algebraic geometry papers."}
+{"from": "arxiv:2612-40986", "to": "arxiv:2612-40983", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in algebraic geometry papers."}
+{"from": "arxiv:2612-40983", "to": "arxiv:2612-40945", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in algebraic geometry papers."}
+{"from": "arxiv:2612-40945", "to": "arxiv:2612-40929", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in algebraic geometry papers."}
+{"from": "arxiv:2612-40929", "to": "arxiv:2612-40928", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in algebraic geometry papers."}
+{"from": "arxiv:2612-40928", "to": "arxiv:2612-40889", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in algebraic geometry papers."}
+{"from": "arxiv:2612-40889", "to": "arxiv:2612-40882", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in algebraic geometry papers."}
+{"from": "arxiv:2612-40882", "to": "arxiv:2612-40795", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in algebraic geometry papers."}
+{"from": "arxiv:2612-40795", "to": "arxiv:2612-40768", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in algebraic geometry papers."}
+{"from": "arxiv:2612-40768", "to": "arxiv:2612-40718", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in algebraic geometry papers."}
+{"from": "arxiv:2612-40718", "to": "arxiv:2612-40717", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in algebraic geometry papers."}
+{"from": "arxiv:2612-40717", "to": "arxiv:2612-40710", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in algebraic geometry papers."}
+{"from": "arxiv:2612-40710", "to": "arxiv:2612-40665", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in algebraic geometry papers."}
+{"from": "arxiv:2612-40665", "to": "arxiv:2612-40500", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in algebraic geometry papers."}
+{"from": "arxiv:2612-40500", "to": "arxiv:2612-40499", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in algebraic geometry papers."}
+{"from": "arxiv:2612-40499", "to": "arxiv:2612-40463", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in algebraic geometry papers."}
+{"from": "arxiv:2612-40463", "to": "arxiv:2612-40220", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in algebraic geometry papers."}
+{"from": "arxiv:2612-40220", "to": "arxiv:2612-40060", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in algebraic geometry papers."}
+{"from": "arxiv:2612-40060", "to": "arxiv:2612-40016", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in algebraic geometry papers."}
+{"from": "arxiv:2612-40016", "to": "arxiv:2612-39983", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in algebraic geometry papers."}
+{"from": "arxiv:2612-39983", "to": "arxiv:2612-39964", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in algebraic geometry papers."}
+{"from": "arxiv:2612-39964", "to": "arxiv:2612-39869", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in algebraic geometry papers."}
+{"from": "arxiv:2612-39869", "to": "arxiv:2612-41407", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in algebraic geometry papers."}
+{"from": "arxiv:2612-41412", "to": "arxiv:2612-41346", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in dynamical systems papers."}
+{"from": "arxiv:2612-41346", "to": "arxiv:2612-41216", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in dynamical systems papers."}
+{"from": "arxiv:2612-41216", "to": "arxiv:2612-41141", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in dynamical systems papers."}
+{"from": "arxiv:2612-41141", "to": "arxiv:2612-41103", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in dynamical systems papers."}
+{"from": "arxiv:2612-41103", "to": "arxiv:2612-41089", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in dynamical systems papers."}
+{"from": "arxiv:2612-41089", "to": "arxiv:2612-40993", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in dynamical systems papers."}
+{"from": "arxiv:2612-40993", "to": "arxiv:2612-40967", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in dynamical systems papers."}
+{"from": "arxiv:2612-40967", "to": "arxiv:2612-40923", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in dynamical systems papers."}
+{"from": "arxiv:2612-40923", "to": "arxiv:2612-40898", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in dynamical systems papers."}
+{"from": "arxiv:2612-40898", "to": "arxiv:2612-40892", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in dynamical systems papers."}
+{"from": "arxiv:2612-40892", "to": "arxiv:2612-40802", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in dynamical systems papers."}
+{"from": "arxiv:2612-40802", "to": "arxiv:2612-40505", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in dynamical systems papers."}
+{"from": "arxiv:2612-40505", "to": "arxiv:2612-40472", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in dynamical systems papers."}
+{"from": "arxiv:2612-40472", "to": "arxiv:2612-40415", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in dynamical systems papers."}
+{"from": "arxiv:2612-40415", "to": "arxiv:2612-40362", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in dynamical systems papers."}
+{"from": "arxiv:2612-40362", "to": "arxiv:2612-40180", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in dynamical systems papers."}
+{"from": "arxiv:2612-40180", "to": "arxiv:2612-40110", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in dynamical systems papers."}
+{"from": "arxiv:2612-40110", "to": "arxiv:2612-40107", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in dynamical systems papers."}
+{"from": "arxiv:2612-40107", "to": "arxiv:2612-40106", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in dynamical systems papers."}
+{"from": "arxiv:2612-40106", "to": "arxiv:2612-40056", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in dynamical systems papers."}
+{"from": "arxiv:2612-40056", "to": "arxiv:2612-39933", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in dynamical systems papers."}
+{"from": "arxiv:2612-39933", "to": "arxiv:2612-39926", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in dynamical systems papers."}
+{"from": "arxiv:2612-39926", "to": "arxiv:2612-39881", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in dynamical systems papers."}
+{"from": "arxiv:2612-39881", "to": "arxiv:2612-39820", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in dynamical systems papers."}
+{"from": "arxiv:2612-39820", "to": "arxiv:2612-39742", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in dynamical systems papers."}
+{"from": "arxiv:2612-39742", "to": "arxiv:2612-39706", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in dynamical systems papers."}
+{"from": "arxiv:2612-39706", "to": "arxiv:2612-39685", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in dynamical systems papers."}
+{"from": "arxiv:2612-39685", "to": "arxiv:2612-39679", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in dynamical systems papers."}
+{"from": "arxiv:2612-39679", "to": "arxiv:2612-39671", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in dynamical systems papers."}
+{"from": "arxiv:2612-39671", "to": "arxiv:2612-39613", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in dynamical systems papers."}
+{"from": "arxiv:2612-39613", "to": "arxiv:2612-41412", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in dynamical systems papers."}
+{"from": "arxiv:2612-41422", "to": "arxiv:2612-41420", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in probability theory papers."}
+{"from": "arxiv:2612-41420", "to": "arxiv:2612-41402", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in probability theory papers."}
+{"from": "arxiv:2612-41402", "to": "arxiv:2612-41399", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in probability theory papers."}
+{"from": "arxiv:2612-41399", "to": "arxiv:2612-41390", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in probability theory papers."}
+{"from": "arxiv:2612-41390", "to": "arxiv:2612-41302", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in probability theory papers."}
+{"from": "arxiv:2612-41302", "to": "arxiv:2612-41254", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in probability theory papers."}
+{"from": "arxiv:2612-41254", "to": "arxiv:2612-41188", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in probability theory papers."}
+{"from": "arxiv:2612-41188", "to": "arxiv:2612-41178", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in probability theory papers."}
+{"from": "arxiv:2612-41178", "to": "arxiv:2612-41147", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in probability theory papers."}
+{"from": "arxiv:2612-41147", "to": "arxiv:2612-41142", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in probability theory papers."}
+{"from": "arxiv:2612-41142", "to": "arxiv:2612-41078", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in probability theory papers."}
+{"from": "arxiv:2612-41078", "to": "arxiv:2612-40996", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in probability theory papers."}
+{"from": "arxiv:2612-40996", "to": "arxiv:2612-40992", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in probability theory papers."}
+{"from": "arxiv:2612-40992", "to": "arxiv:2612-40840", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in probability theory papers."}
+{"from": "arxiv:2612-40840", "to": "arxiv:2612-40824", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in probability theory papers."}
+{"from": "arxiv:2612-40824", "to": "arxiv:2612-40803", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in probability theory papers."}
+{"from": "arxiv:2612-40803", "to": "arxiv:2612-40762", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in probability theory papers."}
+{"from": "arxiv:2612-40762", "to": "arxiv:2612-40727", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in probability theory papers."}
+{"from": "arxiv:2612-40727", "to": "arxiv:2612-40602", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in probability theory papers."}
+{"from": "arxiv:2612-40602", "to": "arxiv:2612-40596", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in probability theory papers."}
+{"from": "arxiv:2612-40596", "to": "arxiv:2612-40526", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in probability theory papers."}
+{"from": "arxiv:2612-40526", "to": "arxiv:2612-40485", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in probability theory papers."}
+{"from": "arxiv:2612-40485", "to": "arxiv:2612-40351", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in probability theory papers."}
+{"from": "arxiv:2612-40351", "to": "arxiv:2612-40313", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in probability theory papers."}
+{"from": "arxiv:2612-40313", "to": "arxiv:2612-40189", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in probability theory papers."}
+{"from": "arxiv:2612-40189", "to": "arxiv:2612-40048", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in probability theory papers."}
+{"from": "arxiv:2612-40048", "to": "arxiv:2612-39963", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in probability theory papers."}
+{"from": "arxiv:2612-39963", "to": "arxiv:2612-39910", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in probability theory papers."}
+{"from": "arxiv:2612-39910", "to": "arxiv:2612-39852", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in probability theory papers."}
+{"from": "arxiv:2612-39852", "to": "arxiv:2612-39816", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in probability theory papers."}
+{"from": "arxiv:2612-39816", "to": "arxiv:2612-41422", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in probability theory papers."}
+{"from": "arxiv:2612-41400", "to": "arxiv:2612-41356", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in mathematical optimization papers."}
+{"from": "arxiv:2612-41356", "to": "arxiv:2612-41342", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in mathematical optimization papers."}
+{"from": "arxiv:2612-41342", "to": "arxiv:2612-41315", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in mathematical optimization papers."}
+{"from": "arxiv:2612-41315", "to": "arxiv:2612-41255", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in mathematical optimization papers."}
+{"from": "arxiv:2612-41255", "to": "arxiv:2612-41146", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in mathematical optimization papers."}
+{"from": "arxiv:2612-41146", "to": "arxiv:2612-41060", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in mathematical optimization papers."}
+{"from": "arxiv:2612-41060", "to": "arxiv:2612-41024", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in mathematical optimization papers."}
+{"from": "arxiv:2612-41024", "to": "arxiv:2612-40860", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in mathematical optimization papers."}
+{"from": "arxiv:2612-40860", "to": "arxiv:2612-40849", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in mathematical optimization papers."}
+{"from": "arxiv:2612-40849", "to": "arxiv:2612-40657", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in mathematical optimization papers."}
+{"from": "arxiv:2612-40657", "to": "arxiv:2612-40623", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in mathematical optimization papers."}
+{"from": "arxiv:2612-40623", "to": "arxiv:2612-40555", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in mathematical optimization papers."}
+{"from": "arxiv:2612-40555", "to": "arxiv:2612-40525", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in mathematical optimization papers."}
+{"from": "arxiv:2612-40525", "to": "arxiv:2612-40419", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in mathematical optimization papers."}
+{"from": "arxiv:2612-40419", "to": "arxiv:2612-40397", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in mathematical optimization papers."}
+{"from": "arxiv:2612-40397", "to": "arxiv:2612-40367", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in mathematical optimization papers."}
+{"from": "arxiv:2612-40367", "to": "arxiv:2612-40346", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in mathematical optimization papers."}
+{"from": "arxiv:2612-40346", "to": "arxiv:2612-40340", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in mathematical optimization papers."}
+{"from": "arxiv:2612-40340", "to": "arxiv:2612-40325", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in mathematical optimization papers."}
+{"from": "arxiv:2612-40325", "to": "arxiv:2612-40317", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in mathematical optimization papers."}
+{"from": "arxiv:2612-40317", "to": "arxiv:2612-40310", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in mathematical optimization papers."}
+{"from": "arxiv:2612-40310", "to": "arxiv:2612-40265", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in mathematical optimization papers."}
+{"from": "arxiv:2612-40265", "to": "arxiv:2612-40236", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in mathematical optimization papers."}
+{"from": "arxiv:2612-40236", "to": "arxiv:2612-40206", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in mathematical optimization papers."}
+{"from": "arxiv:2612-40206", "to": "arxiv:2612-40203", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in mathematical optimization papers."}
+{"from": "arxiv:2612-40203", "to": "arxiv:2612-40115", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in mathematical optimization papers."}
+{"from": "arxiv:2612-40115", "to": "arxiv:2612-40112", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in mathematical optimization papers."}
+{"from": "arxiv:2612-40112", "to": "arxiv:2612-40096", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in mathematical optimization papers."}
+{"from": "arxiv:2612-40096", "to": "arxiv:2612-40087", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in mathematical optimization papers."}
+{"from": "arxiv:2612-40087", "to": "arxiv:2612-40079", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in mathematical optimization papers."}
+{"from": "arxiv:2612-40079", "to": "arxiv:2612-40072", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in mathematical optimization papers."}
+{"from": "arxiv:2612-40072", "to": "arxiv:2612-40026", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in mathematical optimization papers."}
+{"from": "arxiv:2612-40026", "to": "arxiv:2612-41400", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in mathematical optimization papers."}
+{"from": "gh-math:leanprover-lean4", "to": "gh-math:google-anneal", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in lean 4 formal proof repos."}
+{"from": "gh-math:google-anneal", "to": "gh-math:fabio-rovai-open-ontologies", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in lean 4 formal proof repos."}
+{"from": "gh-math:fabio-rovai-open-ontologies", "to": "gh-math:sahibzada-allahyar-formal-verification-rsi", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in lean 4 formal proof repos."}
+{"from": "gh-math:sahibzada-allahyar-formal-verification-rsi", "to": "gh-math:lean-dojo-leancopilot", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in lean 4 formal proof repos."}
+{"from": "gh-math:lean-dojo-leancopilot", "to": "gh-math:lean-dojo-leandojo", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in lean 4 formal proof repos."}
+{"from": "gh-math:lean-dojo-leandojo", "to": "gh-math:wendystar0628-ai-all-round-bench", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in lean 4 formal proof repos."}
+{"from": "gh-math:wendystar0628-ai-all-round-bench", "to": "gh-math:julian-lean-nvim", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in lean 4 formal proof repos."}
+{"from": "gh-math:julian-lean-nvim", "to": "gh-math:leanprover-community-lean4game", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in lean 4 formal proof repos."}
+{"from": "gh-math:leanprover-community-lean4game", "to": "gh-math:ooo0ooo-lean-lsp-mcp", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in lean 4 formal proof repos."}
+{"from": "gh-math:ooo0ooo-lean-lsp-mcp", "to": "gh-math:lecopivo-scilean", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in lean 4 formal proof repos."}
+{"from": "gh-math:lecopivo-scilean", "to": "gh-math:paper-proof-paperproof", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in lean 4 formal proof repos."}
+{"from": "gh-math:paper-proof-paperproof", "to": "gh-math:leanprover-community-batteries", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in lean 4 formal proof repos."}
+{"from": "gh-math:leanprover-community-batteries", "to": "gh-math:jimjamzola-rh-alpoge-reconstruction", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in lean 4 formal proof repos."}
+{"from": "gh-math:jimjamzola-rh-alpoge-reconstruction", "to": "gh-math:tamnd-math3-handbook", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in lean 4 formal proof repos."}
+{"from": "gh-math:tamnd-math3-handbook", "to": "gh-math:crispher-mathlibexplorer", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in lean 4 formal proof repos."}
+{"from": "gh-math:crispher-mathlibexplorer", "to": "gh-math:gyrovorbis-sh4zam", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in lean 4 formal proof repos."}
+{"from": "gh-math:gyrovorbis-sh4zam", "to": "gh-math:1337isnot1337-solved-conjectures", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in lean 4 formal proof repos."}
+{"from": "gh-math:1337isnot1337-solved-conjectures", "to": "gh-math:nasqret-riemann-rev", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in lean 4 formal proof repos."}
+{"from": "gh-math:nasqret-riemann-rev", "to": "gh-math:boltonbailey-formal-snarks-project", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in lean 4 formal proof repos."}
+{"from": "gh-math:boltonbailey-formal-snarks-project", "to": "gh-math:halley-lab-hee", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in lean 4 formal proof repos."}
+{"from": "gh-math:halley-lab-hee", "to": "gh-math:nrdxp-grounding-necessity", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in lean 4 formal proof repos."}
+{"from": "gh-math:nrdxp-grounding-necessity", "to": "gh-math:anandgokhale-controllib", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in lean 4 formal proof repos."}
+{"from": "gh-math:anandgokhale-controllib", "to": "gh-math:google-deepmind-formal-papers-2026", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in lean 4 formal proof repos."}
+{"from": "gh-math:google-deepmind-formal-papers-2026", "to": "gh-math:google-deepmind-formal-papers-2023", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in lean 4 formal proof repos."}
+{"from": "gh-math:google-deepmind-formal-papers-2023", "to": "gh-math:lionsr-tnlean", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in lean 4 formal proof repos."}
+{"from": "gh-math:lionsr-tnlean", "to": "gh-math:huggingmath-theoremos", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in lean 4 formal proof repos."}
+{"from": "gh-math:huggingmath-theoremos", "to": "gh-math:bhgomes-lean-riemann-hypothesis", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in lean 4 formal proof repos."}
+{"from": "gh-math:bhgomes-lean-riemann-hypothesis", "to": "gh-math:tamnd-riemann-lean", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in lean 4 formal proof repos."}
+{"from": "gh-math:tamnd-riemann-lean", "to": "gh-math:linglib-community-linglib", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in lean 4 formal proof repos."}
+{"from": "gh-math:linglib-community-linglib", "to": "gh-math:nousresearch-proof-finder", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in lean 4 formal proof repos."}
+{"from": "gh-math:nousresearch-proof-finder", "to": "gh-math:qedium-lean-init-ide", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in lean 4 formal proof repos."}
+{"from": "gh-math:qedium-lean-init-ide", "to": "gh-math:frenzymath-archon-horizon", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in lean 4 formal proof repos."}
+{"from": "gh-math:frenzymath-archon-horizon", "to": "gh-math:henryrobbins-open-atp", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in lean 4 formal proof repos."}
+{"from": "gh-math:henryrobbins-open-atp", "to": "gh-math:lean-dojo-symlean", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in lean 4 formal proof repos."}
+{"from": "gh-math:lean-dojo-symlean", "to": "gh-math:leanprover-lean4", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in lean 4 formal proof repos."}
+{"from": "gh-math:bendlang-bend", "to": "gh-math:rocq-prover-rocq", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in formal proof assistants and lean 4."}
+{"from": "gh-math:rocq-prover-rocq", "to": "gh-math:fstarlang-fstar", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in formal proof assistants and lean 4."}
+{"from": "gh-math:fstarlang-fstar", "to": "gh-math:leanprover-community-physlib", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in formal proof assistants and lean 4."}
+{"from": "gh-math:leanprover-community-physlib", "to": "gh-math:hol-theorem-prover-hol", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in formal proof assistants and lean 4."}
+{"from": "gh-math:hol-theorem-prover-hol", "to": "gh-math:acl2-acl2", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in formal proof assistants and lean 4."}
+{"from": "gh-math:acl2-acl2", "to": "gh-math:idris-hackers-software-foundations", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in formal proof assistants and lean 4."}
+{"from": "gh-math:idris-hackers-software-foundations", "to": "gh-math:princeton-vl-coqgym", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in formal proof assistants and lean 4."}
+{"from": "gh-math:princeton-vl-coqgym", "to": "gh-math:newca12-awesome-rust-formalized-reasoning", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in formal proof assistants and lean 4."}
+{"from": "gh-math:newca12-awesome-rust-formalized-reasoning", "to": "gh-math:dselsam-certigrad", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in formal proof assistants and lean 4."}
+{"from": "gh-math:dselsam-certigrad", "to": "gh-math:johnyf-tool-lists", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in formal proof assistants and lean 4."}
+{"from": "gh-math:johnyf-tool-lists", "to": "gh-math:morluto-jacobian", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in formal proof assistants and lean 4."}
+{"from": "gh-math:morluto-jacobian", "to": "gh-math:lean-dojo-reprover", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in formal proof assistants and lean 4."}
+{"from": "gh-math:lean-dojo-reprover", "to": "gh-math:lean-dojo-torchlean", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in formal proof assistants and lean 4."}
+{"from": "gh-math:lean-dojo-torchlean", "to": "gh-math:kuberwastaken-leanvidhan", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in formal proof assistants and lean 4."}
+{"from": "gh-math:kuberwastaken-leanvidhan", "to": "gh-math:nocompiler-dev-nocompiler", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in formal proof assistants and lean 4."}
+{"from": "gh-math:nocompiler-dev-nocompiler", "to": "gh-math:absint-compcert", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in formal proof assistants and lean 4."}
+{"from": "gh-math:absint-compcert", "to": "gh-math:unimath-unimath", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in formal proof assistants and lean 4."}
+{"from": "gh-math:unimath-unimath", "to": "gh-math:jwiegley-category-theory", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in formal proof assistants and lean 4."}
+{"from": "gh-math:jwiegley-category-theory", "to": "gh-math:math-comp-math-comp", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in formal proof assistants and lean 4."}
+{"from": "gh-math:math-comp-math-comp", "to": "gh-math:uwplse-verdi", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in formal proof assistants and lean 4."}
+{"from": "gh-math:uwplse-verdi", "to": "gh-math:metarocq-metarocq", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in formal proof assistants and lean 4."}
+{"from": "gh-math:metarocq-metarocq", "to": "gh-math:proofgeneral-pg", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in formal proof assistants and lean 4."}
+{"from": "gh-math:proofgeneral-pg", "to": "gh-math:jscoq-jscoq", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in formal proof assistants and lean 4."}
+{"from": "gh-math:jscoq-jscoq", "to": "gh-math:rocq-prover-vsrocq", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in formal proof assistants and lean 4."}
+{"from": "gh-math:rocq-prover-vsrocq", "to": "gh-math:jasmin-lang-jasmin", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in formal proof assistants and lean 4."}
+{"from": "gh-math:jasmin-lang-jasmin", "to": "gh-math:cpitclaudel-company-coq", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in formal proof assistants and lean 4."}
+{"from": "gh-math:cpitclaudel-company-coq", "to": "gh-math:whonore-coqtail", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in formal proof assistants and lean 4."}
+{"from": "gh-math:whonore-coqtail", "to": "gh-math:stepchowfun-proofs", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in formal proof assistants and lean 4."}
+{"from": "gh-math:stepchowfun-proofs", "to": "gh-math:quickchick-quickchick", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in formal proof assistants and lean 4."}
+{"from": "gh-math:quickchick-quickchick", "to": "gh-math:namin-llm-verified-with-monte-carlo-tree-search", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in formal proof assistants and lean 4."}
+{"from": "gh-math:namin-llm-verified-with-monte-carlo-tree-search", "to": "gh-math:lukaszcz-coqhammer", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in formal proof assistants and lean 4."}
+{"from": "gh-math:lukaszcz-coqhammer", "to": "gh-math:sel4-l4v", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in formal proof assistants and lean 4."}
+{"from": "gh-math:sel4-l4v", "to": "gh-math:awesomo4000-awesome-provable", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in formal proof assistants and lean 4."}
+{"from": "gh-math:awesomo4000-awesome-provable", "to": "gh-math:typetheoryforall-fvjobs", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in formal proof assistants and lean 4."}
+{"from": "gh-math:typetheoryforall-fvjobs", "to": "gh-math:diekmann-iptables-semantics", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in formal proof assistants and lean 4."}
+{"from": "gh-math:diekmann-iptables-semantics", "to": "gh-math:sneeker-remy", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in formal proof assistants and lean 4."}
+{"from": "gh-math:sneeker-remy", "to": "gh-math:nunchaku-inria-nunchaku", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in formal proof assistants and lean 4."}
+{"from": "gh-math:nunchaku-inria-nunchaku", "to": "gh-math:dominique-unruh-scala-isabelle", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in formal proof assistants and lean 4."}
+{"from": "gh-math:dominique-unruh-scala-isabelle", "to": "gh-math:isabelle-utp-utp-main", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in formal proof assistants and lean 4."}
+{"from": "gh-math:isabelle-utp-utp-main", "to": "gh-math:inpefess-isabelle-client", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in formal proof assistants and lean 4."}
+{"from": "gh-math:inpefess-isabelle-client", "to": "gh-math:uqcyber-veriopt-releases", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in formal proof assistants and lean 4."}
+{"from": "gh-math:uqcyber-veriopt-releases", "to": "gh-math:jgalego-awesome-vericoding", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in formal proof assistants and lean 4."}
+{"from": "gh-math:jgalego-awesome-vericoding", "to": "gh-math:agda-agda", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in formal proof assistants and lean 4."}
+{"from": "gh-math:agda-agda", "to": "gh-math:agda-agda-stdlib", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in formal proof assistants and lean 4."}
+{"from": "gh-math:agda-agda-stdlib", "to": "gh-math:agda-cubical", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in formal proof assistants and lean 4."}
+{"from": "gh-math:agda-cubical", "to": "gh-math:the1lab-1lab", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in formal proof assistants and lean 4."}
+{"from": "gh-math:the1lab-1lab", "to": "gh-math:martinescardo-typetopology", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in formal proof assistants and lean 4."}
+{"from": "gh-math:martinescardo-typetopology", "to": "gh-math:martinescardo-hott-uf-agda-lecture-notes", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in formal proof assistants and lean 4."}
+{"from": "gh-math:martinescardo-hott-uf-agda-lecture-notes", "to": "gh-math:banacorn-agda-mode-vscode", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in formal proof assistants and lean 4."}
+{"from": "gh-math:banacorn-agda-mode-vscode", "to": "gh-math:vehicle-lang-vehicle", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in formal proof assistants and lean 4."}
+{"from": "gh-math:vehicle-lang-vehicle", "to": "gh-math:gallais-agdarsec", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in formal proof assistants and lean 4."}
+{"from": "gh-math:gallais-agdarsec", "to": "gh-math:agda-agda-language-server", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in formal proof assistants and lean 4."}
+{"from": "gh-math:agda-agda-language-server", "to": "gh-math:wenkokke-schmitty", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in formal proof assistants and lean 4."}
+{"from": "gh-math:wenkokke-schmitty", "to": "gh-math:calfproject-agda-calf", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in formal proof assistants and lean 4."}
+{"from": "gh-math:calfproject-agda-calf", "to": "gh-math:jespercockx-agda-core", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in formal proof assistants and lean 4."}
+{"from": "gh-math:jespercockx-agda-core", "to": "gh-math:effectfully-inference-in-agda", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in formal proof assistants and lean 4."}
+{"from": "gh-math:effectfully-inference-in-agda", "to": "gh-math:mr-ohman-logrel-mltt", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in formal proof assistants and lean 4."}
+{"from": "gh-math:mr-ohman-logrel-mltt", "to": "gh-math:jespercockx-ataca", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in formal proof assistants and lean 4."}
+{"from": "gh-math:jespercockx-ataca", "to": "gh-math:intersectmbo-formal-ledger-specifications", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in formal proof assistants and lean 4."}
+{"from": "gh-math:intersectmbo-formal-ledger-specifications", "to": "gh-math:ualib-agda-algebras", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in formal proof assistants and lean 4."}
+{"from": "gh-math:ualib-agda-algebras", "to": "gh-math:tree-sitter-tree-sitter-agda", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in formal proof assistants and lean 4."}
+{"from": "gh-math:tree-sitter-tree-sitter-agda", "to": "gh-math:jpvillaisaza-cain", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in formal proof assistants and lean 4."}
+{"from": "gh-math:jpvillaisaza-cain", "to": "gh-math:ice1000-agda-mode", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in formal proof assistants and lean 4."}
+{"from": "gh-math:ice1000-agda-mode", "to": "gh-math:agda-web-agda-wasm-dist", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in formal proof assistants and lean 4."}
+{"from": "gh-math:agda-web-agda-wasm-dist", "to": "gh-math:graded-type-theory-graded-type-theory", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in formal proof assistants and lean 4."}
+{"from": "gh-math:graded-type-theory-graded-type-theory", "to": "gh-math:esbmc-esbmc", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in formal proof assistants and lean 4."}
+{"from": "gh-math:esbmc-esbmc", "to": "gh-math:prove-rs-z3-rs", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in formal proof assistants and lean 4."}
+{"from": "gh-math:prove-rs-z3-rs", "to": "gh-math:sri-csl-yices2", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in formal proof assistants and lean 4."}
+{"from": "gh-math:sri-csl-yices2", "to": "gh-math:reverseclabs-z3-and-angr-binary-analysis-workshop", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in formal proof assistants and lean 4."}
+{"from": "gh-math:reverseclabs-z3-and-angr-binary-analysis-workshop", "to": "gh-math:testsmt-yinyang", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in formal proof assistants and lean 4."}
+{"from": "gh-math:testsmt-yinyang", "to": "gh-math:dreal-dreal4", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in formal proof assistants and lean 4."}
+{"from": "gh-math:dreal-dreal4", "to": "gh-math:philzook58-z3-tutorial", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in formal proof assistants and lean 4."}
+{"from": "gh-math:philzook58-z3-tutorial", "to": "gh-math:msakai-toysolver", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in formal proof assistants and lean 4."}
+{"from": "gh-math:msakai-toysolver", "to": "gh-math:uuverifiers-eldarica", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in formal proof assistants and lean 4."}
+{"from": "gh-math:uuverifiers-eldarica", "to": "gh-math:gbury-msat", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in formal proof assistants and lean 4."}
+{"from": "gh-math:gbury-msat", "to": "gh-math:keyproject-key", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in formal proof assistants and lean 4."}
+{"from": "gh-math:keyproject-key", "to": "gh-math:qwed-ai-qwed-verification", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in formal proof assistants and lean 4."}
+{"from": "gh-math:qwed-ai-qwed-verification", "to": "gh-math:marcelwa-cegis", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in formal proof assistants and lean 4."}
+{"from": "gh-math:marcelwa-cegis", "to": "gh-math:satyendrabanjare-plt-formal-methods-resources", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in formal proof assistants and lean 4."}
+{"from": "gh-math:satyendrabanjare-plt-formal-methods-resources", "to": "gh-math:uuverifiers-ostrich", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in formal proof assistants and lean 4."}
+{"from": "gh-math:uuverifiers-ostrich", "to": "gh-math:alcides-aeon", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in formal proof assistants and lean 4."}
+{"from": "gh-math:alcides-aeon", "to": "gh-math:antonping-prune-lang", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in formal proof assistants and lean 4."}
+{"from": "gh-math:antonping-prune-lang", "to": "gh-math:unittestbot-ksmt", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in formal proof assistants and lean 4."}
+{"from": "gh-math:unittestbot-ksmt", "to": "gh-math:uuverifiers-princess", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in formal proof assistants and lean 4."}
+{"from": "gh-math:uuverifiers-princess", "to": "gh-math:machsmt-machsmt", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in formal proof assistants and lean 4."}
+{"from": "gh-math:machsmt-machsmt", "to": "gh-math:abenkhadra-gosat", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in formal proof assistants and lean 4."}
+{"from": "gh-math:abenkhadra-gosat", "to": "gh-math:c-cube-sidekick", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in formal proof assistants and lean 4."}
+{"from": "gh-math:c-cube-sidekick", "to": "gh-math:season-lab-fuzzy-sat", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in formal proof assistants and lean 4."}
+{"from": "gh-math:season-lab-fuzzy-sat", "to": "math:lean4", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in formal proof assistants and lean 4."}
+{"from": "gh-math:sympy-sympy", "to": "gh-math:sciml-modelingtoolkit-jl", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in symbolic and computational math."}
+{"from": "gh-math:sciml-modelingtoolkit-jl", "to": "gh-math:symengine-symengine", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in symbolic and computational math."}
+{"from": "gh-math:symengine-symengine", "to": "gh-math:gap-system-gap", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in symbolic and computational math."}
+{"from": "gh-math:gap-system-gap", "to": "gh-math:symbolica-dev-symbolica", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in symbolic and computational math."}
+{"from": "gh-math:symbolica-dev-symbolica", "to": "gh-math:davidedc-algebrite", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in symbolic and computational math."}
+{"from": "gh-math:davidedc-algebrite", "to": "gh-math:asc-community-angourimath", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in symbolic and computational math."}
+{"from": "gh-math:asc-community-angourimath", "to": "gh-math:flintlib-flint", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in symbolic and computational math."}
+{"from": "gh-math:flintlib-flint", "to": "gh-math:oscar-system-oscar-jl", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in symbolic and computational math."}
+{"from": "gh-math:oscar-system-oscar-jl", "to": "gh-math:chakravala-grassmann-jl", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in symbolic and computational math."}
+{"from": "gh-math:chakravala-grassmann-jl", "to": "gh-math:mentat-collective-emmy", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in symbolic and computational math."}
+{"from": "gh-math:mentat-collective-emmy", "to": "gh-math:axkr-symja-android-library", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in symbolic and computational math."}
+{"from": "gh-math:axkr-symja-android-library", "to": "gh-math:fricas-fricas", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in symbolic and computational math."}
+{"from": "gh-math:fricas-fricas", "to": "gh-math:bluescarni-mppp", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in symbolic and computational math."}
+{"from": "gh-math:bluescarni-mppp", "to": "gh-math:thofma-hecke-jl", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in symbolic and computational math."}
+{"from": "gh-math:thofma-hecke-jl", "to": "gh-math:kpeeters-cadabra2", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in symbolic and computational math."}
+{"from": "gh-math:kpeeters-cadabra2", "to": "gh-math:chakravala-reduce-jl", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in symbolic and computational math."}
+{"from": "gh-math:chakravala-reduce-jl", "to": "gh-math:nemocas-nemo-jl", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in symbolic and computational math."}
+{"from": "gh-math:nemocas-nemo-jl", "to": "gh-math:numbas-numbas", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in symbolic and computational math."}
+{"from": "gh-math:numbas-numbas", "to": "gh-math:algebraic-solving-msolve", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in symbolic and computational math."}
+{"from": "gh-math:algebraic-solving-msolve", "to": "gh-math:nemocas-abstractalgebra-jl", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in symbolic and computational math."}
+{"from": "gh-math:nemocas-abstractalgebra-jl", "to": "gh-math:symengine-symengine-jl", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in symbolic and computational math."}
+{"from": "gh-math:symengine-symengine-jl", "to": "gh-math:symengine-symengine-py", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in symbolic and computational math."}
+{"from": "gh-math:symengine-symengine-py", "to": "gh-math:gnu-octave-symbolic", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in symbolic and computational math."}
+{"from": "gh-math:gnu-octave-symbolic", "to": "gh-math:sympy-sympy", "kind": "related_to", "strength": 78, "why": "Peer mathematical item in symbolic and computational math."}
+{"from": "esoteric:fast-inv-sqrt", "to": "esoteric:swar", "kind": "related_to", "strength": 80, "why": "Peer technique/project in bit-level and cpu hacks."}
+{"from": "esoteric:swar", "to": "esoteric:xor-linked-list", "kind": "related_to", "strength": 80, "why": "Peer technique/project in bit-level and cpu hacks."}
+{"from": "esoteric:nan-boxing", "to": "esoteric:pointer-tagging", "kind": "related_to", "strength": 80, "why": "Peer technique/project in compiler and vm internals."}
+{"from": "esoteric:pointer-tagging", "to": "esoteric:patience-myers-diff", "kind": "related_to", "strength": 80, "why": "Peer technique/project in compiler and vm internals."}
+{"from": "esoteric:xor-linked-list", "to": "esoteric:fast-inv-sqrt", "kind": "related_to", "strength": 80, "why": "Peer technique/project in bit-level and cpu hacks."}
+{"from": "esoteric:cache-oblivious", "to": "esoteric:false-sharing", "kind": "related_to", "strength": 80, "why": "Peer technique/project in memory and concurrency internals."}
+{"from": "esoteric:false-sharing", "to": "esoteric:rcu-linux", "kind": "related_to", "strength": 80, "why": "Peer technique/project in memory and concurrency internals."}
+{"from": "esoteric:rcu-linux", "to": "esoteric:hazard-pointers", "kind": "related_to", "strength": 80, "why": "Peer technique/project in memory and concurrency internals."}
+{"from": "esoteric:hazard-pointers", "to": "esoteric:ebr-crossbeam", "kind": "related_to", "strength": 80, "why": "Peer technique/project in memory and concurrency internals."}
+{"from": "esoteric:ebr-crossbeam", "to": "esoteric:futex", "kind": "related_to", "strength": 80, "why": "Peer technique/project in memory and concurrency internals."}
+{"from": "esoteric:futex", "to": "esoteric:io-uring", "kind": "related_to", "strength": 80, "why": "Peer technique/project in memory and concurrency internals."}
+{"from": "esoteric:io-uring", "to": "esoteric:cache-oblivious", "kind": "related_to", "strength": 80, "why": "Peer technique/project in memory and concurrency internals."}
+{"from": "esoteric:cow-btree-lmdb", "to": "esoteric:wisckey", "kind": "related_to", "strength": 80, "why": "Peer technique/project in storage and database internals."}
+{"from": "esoteric:wisckey", "to": "esoteric:bepsilon-tree", "kind": "related_to", "strength": 80, "why": "Peer technique/project in storage and database internals."}
+{"from": "esoteric:bepsilon-tree", "to": "esoteric:dbsp-diff-dataflow", "kind": "related_to", "strength": 80, "why": "Peer technique/project in storage and database internals."}
+{"from": "esoteric:fractional-cascading", "to": "esoteric:wavelet-tree", "kind": "related_to", "strength": 80, "why": "Peer technique/project in succinct and esoteric data structures."}
+{"from": "esoteric:wavelet-tree", "to": "esoteric:elias-fano", "kind": "related_to", "strength": 80, "why": "Peer technique/project in succinct and esoteric data structures."}
+{"from": "esoteric:elias-fano", "to": "esoteric:morton-hilbert", "kind": "related_to", "strength": 80, "why": "Peer technique/project in succinct and esoteric data structures."}
+{"from": "esoteric:morton-hilbert", "to": "esoteric:swisstable", "kind": "related_to", "strength": 80, "why": "Peer technique/project in succinct and esoteric data structures."}
+{"from": "esoteric:swisstable", "to": "esoteric:robin-hood-hashing", "kind": "related_to", "strength": 80, "why": "Peer technique/project in succinct and esoteric data structures."}
+{"from": "esoteric:robin-hood-hashing", "to": "esoteric:xor-ribbon-filters", "kind": "related_to", "strength": 80, "why": "Peer technique/project in succinct and esoteric data structures."}
+{"from": "esoteric:xor-ribbon-filters", "to": "esoteric:cuckoo-filter", "kind": "related_to", "strength": 80, "why": "Peer technique/project in succinct and esoteric data structures."}
+{"from": "esoteric:cuckoo-filter", "to": "esoteric:pthash-mphf", "kind": "related_to", "strength": 80, "why": "Peer technique/project in succinct and esoteric data structures."}
+{"from": "esoteric:ultraloglog", "to": "esoteric:tdigest-ddsketch", "kind": "related_to", "strength": 80, "why": "Peer technique/project in streaming and sketch algorithms."}
+{"from": "esoteric:tdigest-ddsketch", "to": "esoteric:reservoir-alg-l", "kind": "related_to", "strength": 80, "why": "Peer technique/project in streaming and sketch algorithms."}
+{"from": "esoteric:reservoir-alg-l", "to": "esoteric:count-min-sketch", "kind": "related_to", "strength": 80, "why": "Peer technique/project in streaming and sketch algorithms."}
+{"from": "esoteric:count-min-sketch", "to": "esoteric:ultraloglog", "kind": "related_to", "strength": 80, "why": "Peer technique/project in streaming and sketch algorithms."}
+{"from": "esoteric:pthash-mphf", "to": "esoteric:fm-index-bwt", "kind": "related_to", "strength": 80, "why": "Peer technique/project in succinct and esoteric data structures."}
+{"from": "esoteric:fm-index-bwt", "to": "esoteric:piece-table-rope", "kind": "related_to", "strength": 80, "why": "Peer technique/project in succinct and esoteric data structures."}
+{"from": "esoteric:piece-table-rope", "to": "esoteric:aho-corasick", "kind": "related_to", "strength": 80, "why": "Peer technique/project in succinct and esoteric data structures."}
+{"from": "esoteric:patience-myers-diff", "to": "esoteric:egraphs-egg", "kind": "related_to", "strength": 80, "why": "Peer technique/project in compiler and vm internals."}
+{"from": "esoteric:egraphs-egg", "to": "esoteric:pratt-parsing", "kind": "related_to", "strength": 80, "why": "Peer technique/project in compiler and vm internals."}
+{"from": "esoteric:pratt-parsing", "to": "esoteric:futamura-projections", "kind": "related_to", "strength": 80, "why": "Peer technique/project in compiler and vm internals."}
+{"from": "esoteric:futamura-projections", "to": "esoteric:algebraic-effects", "kind": "related_to", "strength": 80, "why": "Peer technique/project in compiler and vm internals."}
+{"from": "esoteric:algebraic-effects", "to": "esoteric:datalog-souffle", "kind": "related_to", "strength": 80, "why": "Peer technique/project in compiler and vm internals."}
+{"from": "esoteric:datalog-souffle", "to": "esoteric:cdcl-watched-literals", "kind": "related_to", "strength": 80, "why": "Peer technique/project in compiler and vm internals."}
+{"from": "esoteric:dbsp-diff-dataflow", "to": "esoteric:cow-btree-lmdb", "kind": "related_to", "strength": 80, "why": "Peer technique/project in storage and database internals."}
+{"from": "esoteric:hlc-clocks", "to": "esoteric:tigerbeetle-vsr", "kind": "related_to", "strength": 80, "why": "Peer technique/project in distributed systems lore."}
+{"from": "esoteric:tigerbeetle-vsr", "to": "esoteric:hlc-clocks", "kind": "related_to", "strength": 80, "why": "Peer technique/project in distributed systems lore."}
+{"from": "esoteric:shewchuk-predicates", "to": "esoteric:kahan-neumaier", "kind": "related_to", "strength": 80, "why": "Peer technique/project in numerical and scientific tricks."}
+{"from": "esoteric:kahan-neumaier", "to": "esoteric:dual-numbers-autodiff", "kind": "related_to", "strength": 80, "why": "Peer technique/project in numerical and scientific tricks."}
+{"from": "esoteric:dual-numbers-autodiff", "to": "esoteric:random-fourier-features", "kind": "related_to", "strength": 80, "why": "Peer technique/project in numerical and scientific tricks."}
+{"from": "esoteric:random-fourier-features", "to": "esoteric:johnson-lindenstrauss", "kind": "related_to", "strength": 80, "why": "Peer technique/project in numerical and scientific tricks."}
+{"from": "esoteric:johnson-lindenstrauss", "to": "esoteric:push-relabel", "kind": "related_to", "strength": 80, "why": "Peer technique/project in numerical and scientific tricks."}
+{"from": "esoteric:cdcl-watched-literals", "to": "esoteric:souper-superopt", "kind": "related_to", "strength": 80, "why": "Peer technique/project in compiler and vm internals."}
+{"from": "esoteric:aho-corasick", "to": "esoteric:fractional-cascading", "kind": "related_to", "strength": 80, "why": "Peer technique/project in succinct and esoteric data structures."}
+{"from": "esoteric:push-relabel", "to": "esoteric:spectral-sparsification", "kind": "related_to", "strength": 80, "why": "Peer technique/project in numerical and scientific tricks."}
+{"from": "esoteric:spectral-sparsification", "to": "esoteric:parallel-tempering", "kind": "related_to", "strength": 80, "why": "Peer technique/project in numerical and scientific tricks."}
+{"from": "esoteric:parallel-tempering", "to": "esoteric:herbie-fp", "kind": "related_to", "strength": 80, "why": "Peer technique/project in numerical and scientific tricks."}
+{"from": "esoteric:herbie-fp", "to": "esoteric:shewchuk-predicates", "kind": "related_to", "strength": 80, "why": "Peer technique/project in numerical and scientific tricks."}
+{"from": "esoteric:souper-superopt", "to": "esoteric:cranelift-isle", "kind": "related_to", "strength": 80, "why": "Peer technique/project in compiler and vm internals."}
+{"from": "esoteric:cranelift-isle", "to": "esoteric:copy-and-patch-jit", "kind": "related_to", "strength": 80, "why": "Peer technique/project in compiler and vm internals."}
+{"from": "esoteric:copy-and-patch-jit", "to": "esoteric:forth-threaded-code", "kind": "related_to", "strength": 80, "why": "Peer technique/project in compiler and vm internals."}
+{"from": "esoteric:forth-threaded-code", "to": "esoteric:nan-boxing", "kind": "related_to", "strength": 80, "why": "Peer technique/project in compiler and vm internals."}
+{"from": "diamond:alethic-eggnog", "to": "diamond:epfl-lara-vik", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough compilers and e-graphs."}
+{"from": "diamond:epfl-lara-vik", "to": "diamond:ofaemd-creator-synax-egraph-prover", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough compilers and e-graphs."}
+{"from": "diamond:ofaemd-creator-synax-egraph-prover", "to": "diamond:elianalfonsolopezpreciado-logic-loom", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough compilers and e-graphs."}
+{"from": "diamond:elianalfonsolopezpreciado-logic-loom", "to": "diamond:miestrode-ekege", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough compilers and e-graphs."}
+{"from": "diamond:miestrode-ekege", "to": "diamond:chunmargin-ac5recomp-android", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough compilers and e-graphs."}
+{"from": "diamond:infinilabs-zipora", "to": "diamond:ilgrad-lexindex", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough succinct data structures."}
+{"from": "diamond:ilgrad-lexindex", "to": "diamond:mohammadjrs-suremap", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough succinct data structures."}
+{"from": "diamond:mohammadjrs-suremap", "to": "diamond:yadewira-omega-srep", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough succinct data structures."}
+{"from": "diamond:spyren-mecrisp-cube", "to": "diamond:hcchengithub-peforth", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough esoteric languages."}
+{"from": "diamond:hcchengithub-peforth", "to": "diamond:honeybadgeruniversellc-time-warp-studio", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough esoteric languages."}
+{"from": "diamond:honeybadgeruniversellc-time-warp-studio", "to": "diamond:akjmicro-dclang", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough esoteric languages."}
+{"from": "diamond:akjmicro-dclang", "to": "diamond:rufig-spf4-utf8", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough esoteric languages."}
+{"from": "diamond:rufig-spf4-utf8", "to": "diamond:luginf-lugforth", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough esoteric languages."}
+{"from": "diamond:luginf-lugforth", "to": "diamond:openbios-fcode-utils", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough esoteric languages."}
+{"from": "diamond:openbios-fcode-utils", "to": "diamond:rogermeier-camelforth-8080", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough esoteric languages."}
+{"from": "diamond:rogermeier-camelforth-8080", "to": "diamond:bfox9900-camel99-itc", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough esoteric languages."}
+{"from": "diamond:bfox9900-camel99-itc", "to": "diamond:sohang3112-iforth", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough esoteric languages."}
+{"from": "diamond:sohang3112-iforth", "to": "diamond:littleforth-littleforth", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough esoteric languages."}
+{"from": "diamond:littleforth-littleforth", "to": "diamond:openbios-smartfirmware", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough esoteric languages."}
+{"from": "diamond:openbios-smartfirmware", "to": "diamond:adumont-hb6502", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough esoteric languages."}
+{"from": "diamond:adumont-hb6502", "to": "diamond:ekipan-nictoforth", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough esoteric languages."}
+{"from": "diamond:ekipan-nictoforth", "to": "diamond:getnamingo-epp-client", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough esoteric languages."}
+{"from": "diamond:getnamingo-epp-client", "to": "diamond:fuwn-utaforth", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough esoteric languages."}
+{"from": "diamond:fuwn-utaforth", "to": "diamond:ludocia-exmachinis", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough esoteric languages."}
+{"from": "diamond:ludocia-exmachinis", "to": "diamond:shimanauskas-sandrasforth", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough esoteric languages."}
+{"from": "diamond:shimanauskas-sandrasforth", "to": "diamond:octetta-k-synth", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough esoteric languages."}
+{"from": "diamond:octetta-k-synth", "to": "diamond:mynenik-kforth-32", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough esoteric languages."}
+{"from": "diamond:mynenik-kforth-32", "to": "diamond:samueltardieu-rforth1", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough esoteric languages."}
+{"from": "diamond:samueltardieu-rforth1", "to": "diamond:mynenik-kforth-64", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough esoteric languages."}
+{"from": "diamond:mynenik-kforth-64", "to": "diamond:samueltardieu-aforth", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough esoteric languages."}
+{"from": "diamond:samueltardieu-aforth", "to": "diamond:mimiccodes-mimic", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough esoteric languages."}
+{"from": "diamond:mimiccodes-mimic", "to": "diamond:atomijd-jdbasic", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough esoteric languages."}
+{"from": "diamond:atomijd-jdbasic", "to": "diamond:justin2004-apl-in-the-shell", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough esoteric languages."}
+{"from": "diamond:justin2004-apl-in-the-shell", "to": "diamond:mlliarm-apl-in-bcn", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough esoteric languages."}
+{"from": "diamond:mlliarm-apl-in-bcn", "to": "diamond:alexa-smart-properties-skill-sample-for-nodejs-hospitality", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough esoteric languages."}
+{"from": "diamond:alexa-smart-properties-skill-sample-for-nodejs-hospitality", "to": "diamond:dyalog-apl-quest", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough esoteric languages."}
+{"from": "diamond:dyalog-apl-quest", "to": "diamond:slotthe-advent", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough esoteric languages."}
+{"from": "diamond:slotthe-advent", "to": "diamond:the-carlisle-group-abacus", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough esoteric languages."}
+{"from": "diamond:the-carlisle-group-abacus", "to": "diamond:kiwi-array-lang-kiwi", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough esoteric languages."}
+{"from": "diamond:kiwi-array-lang-kiwi", "to": "diamond:dyalog-tryapl", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough esoteric languages."}
+{"from": "diamond:dyalog-tryapl", "to": "diamond:dyalog-dyalogdocker", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough esoteric languages."}
+{"from": "diamond:dyalog-dyalogdocker", "to": "diamond:dyalog-jarvis", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough esoteric languages."}
+{"from": "diamond:dyalog-jarvis", "to": "diamond:dyalog-link", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough esoteric languages."}
+{"from": "diamond:dyalog-link", "to": "diamond:mlajtos-fluent", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough esoteric languages."}
+{"from": "diamond:mlajtos-fluent", "to": "diamond:aplteam-meddy", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough esoteric languages."}
+{"from": "diamond:aplteam-meddy", "to": "diamond:aplteam-execute", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough esoteric languages."}
+{"from": "diamond:aplteam-execute", "to": "diamond:aplteam-adoc", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough esoteric languages."}
+{"from": "diamond:aplteam-adoc", "to": "diamond:bonucciandrea-amber", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough esoteric languages."}
+{"from": "diamond:bonucciandrea-amber", "to": "diamond:ganercodes-moon", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough esoteric languages."}
+{"from": "diamond:ganercodes-moon", "to": "diamond:abrudz-lb", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough esoteric languages."}
+{"from": "diamond:abrudz-lb", "to": "diamond:lloda-ra-ra", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough esoteric languages."}
+{"from": "diamond:lloda-ra-ra", "to": "diamond:knave-lang-knave", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough esoteric languages."}
+{"from": "diamond:s243a-unifyweaver", "to": "diamond:eyereasoner-eyemind", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough logic and datalog."}
+{"from": "diamond:eyereasoner-eyemind", "to": "diamond:tizoc-shen-jit", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough logic and datalog."}
+{"from": "diamond:tizoc-shen-jit", "to": "diamond:lecrapouille-robotik", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough logic and datalog."}
+{"from": "diamond:lecrapouille-robotik", "to": "diamond:pvdabeel-portage-ng", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough logic and datalog."}
+{"from": "diamond:pvdabeel-portage-ng", "to": "diamond:s243a-scirepl", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough logic and datalog."}
+{"from": "diamond:s243a-scirepl", "to": "diamond:mohaneddz-tarjih", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough logic and datalog."}
+{"from": "diamond:mohaneddz-tarjih", "to": "diamond:saman-pasha-cocolog", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough logic and datalog."}
+{"from": "diamond:saman-pasha-cocolog", "to": "diamond:kidoz-dotprolog", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough logic and datalog."}
+{"from": "diamond:kidoz-dotprolog", "to": "diamond:ciao-lang-devenv", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough logic and datalog."}
+{"from": "diamond:ciao-lang-devenv", "to": "diamond:ciao-lang-lpdoc", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough logic and datalog."}
+{"from": "diamond:ciao-lang-lpdoc", "to": "diamond:ciao-lang-ciaowasm", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough logic and datalog."}
+{"from": "diamond:ciao-lang-ciaowasm", "to": "diamond:sergiudeveloper-openaristotle", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough logic and datalog."}
+{"from": "diamond:sergiudeveloper-openaristotle", "to": "diamond:dont-rely-on-nulls-karuta", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough logic and datalog."}
+{"from": "diamond:dont-rely-on-nulls-karuta", "to": "diamond:ikokkari-ai", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough logic and datalog."}
+{"from": "diamond:ikokkari-ai", "to": "diamond:awf-project-zpm", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough logic and datalog."}
+{"from": "diamond:awf-project-zpm", "to": "diamond:smucclaw-l4-lp", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough logic and datalog."}
+{"from": "diamond:smucclaw-l4-lp", "to": "diamond:silentmalachite-mosa-prolog", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough logic and datalog."}
+{"from": "diamond:silentmalachite-mosa-prolog", "to": "diamond:ryankung-writingwell", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough logic and datalog."}
+{"from": "diamond:ryankung-writingwell", "to": "diamond:jakubgrobelny-aurox-lang", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough logic and datalog."}
+{"from": "diamond:jakubgrobelny-aurox-lang", "to": "diamond:pterror-ascent-interpreter", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough logic and datalog."}
+{"from": "diamond:pterror-ascent-interpreter", "to": "diamond:useverdict-verdict-go", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough logic and datalog."}
+{"from": "diamond:useverdict-verdict-go", "to": "diamond:aleh-op-codeintel", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough logic and datalog."}
+{"from": "diamond:aleh-op-codeintel", "to": "diamond:panyam-agni", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough logic and datalog."}
+{"from": "diamond:panyam-agni", "to": "diamond:paget96-paget96-garage", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough logic and datalog."}
+{"from": "diamond:paget96-paget96-garage", "to": "diamond:project-minigraf-temporal-reasoning", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough logic and datalog."}
+{"from": "diamond:project-minigraf-temporal-reasoning", "to": "diamond:synalinks-synalog", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough logic and datalog."}
+{"from": "diamond:synalinks-synalog", "to": "diamond:fiv0-triplox", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough logic and datalog."}
+{"from": "diamond:fiv0-triplox", "to": "diamond:brainyblaze-xlog", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough logic and datalog."}
+{"from": "diamond:brainyblaze-xlog", "to": "diamond:useverdict-verdict", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough logic and datalog."}
+{"from": "diamond:useverdict-verdict", "to": "diamond:johnstonskj-rust-asdi", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough logic and datalog."}
+{"from": "diamond:johnstonskj-rust-asdi", "to": "diamond:eyereasoner-eyeron", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough logic and datalog."}
+{"from": "diamond:eyereasoner-eyeron", "to": "diamond:volland-tiramemsu", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough logic and datalog."}
+{"from": "diamond:volland-tiramemsu", "to": "diamond:leostera-datafox", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough logic and datalog."}
+{"from": "diamond:leostera-datafox", "to": "diamond:replikativ-skuld", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough logic and datalog."}
+{"from": "diamond:replikativ-skuld", "to": "diamond:stmicroelectronics-stdatalog-pysdk", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough logic and datalog."}
+{"from": "diamond:stmicroelectronics-stdatalog-pysdk", "to": "diamond:fixpoint-linux-datalog-dafsa", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough logic and datalog."}
+{"from": "diamond:fixpoint-linux-datalog-dafsa", "to": "diamond:lambda-alpha-labs-graphenium", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough logic and datalog."}
+{"from": "diamond:lambda-alpha-labs-graphenium", "to": "diamond:stmicroelectronics-fp-sns-datalog2", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough logic and datalog."}
+{"from": "diamond:stmicroelectronics-fp-sns-datalog2", "to": "diamond:stass-relic", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough logic and datalog."}
+{"from": "diamond:stass-relic", "to": "diamond:cogitatortech-zodd", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough logic and datalog."}
+{"from": "diamond:cogitatortech-zodd", "to": "diamond:vehralabs-agent-tune", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough logic and datalog."}
+{"from": "diamond:vehralabs-agent-tune", "to": "diamond:s243a-unifyweaver", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough logic and datalog."}
+{"from": "diamond:chunmargin-ac5recomp-android", "to": "diamond:celox-sim-celox", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough compilers and e-graphs."}
+{"from": "diamond:celox-sim-celox", "to": "diamond:voland-emu-voland", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough compilers and e-graphs."}
+{"from": "diamond:voland-emu-voland", "to": "diamond:rustomium-rustomium", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough compilers and e-graphs."}
+{"from": "diamond:rustomium-rustomium", "to": "diamond:anshumali19-glowlang-core", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough compilers and e-graphs."}
+{"from": "diamond:anshumali19-glowlang-core", "to": "diamond:gosuda-bamtiscript", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough compilers and e-graphs."}
+{"from": "diamond:gosuda-bamtiscript", "to": "diamond:zyntax-project-zyntax", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough compilers and e-graphs."}
+{"from": "diamond:zyntax-project-zyntax", "to": "diamond:bsodsystem32-tokamak", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough compilers and e-graphs."}
+{"from": "diamond:bsodsystem32-tokamak", "to": "diamond:microlift-microlift", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough compilers and e-graphs."}
+{"from": "diamond:microlift-microlift", "to": "diamond:aneesh495-obelisk", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough compilers and e-graphs."}
+{"from": "diamond:aneesh495-obelisk", "to": "diamond:nebulastream-nautilus", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough compilers and e-graphs."}
+{"from": "diamond:nebulastream-nautilus", "to": "diamond:mstits-tooot", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough compilers and e-graphs."}
+{"from": "diamond:mstits-tooot", "to": "diamond:frostney-wasmlight", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough compilers and e-graphs."}
+{"from": "diamond:frostney-wasmlight", "to": "diamond:modernops888-vitalis", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough compilers and e-graphs."}
+{"from": "diamond:modernops888-vitalis", "to": "diamond:pjhkorea-egregore", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough compilers and e-graphs."}
+{"from": "diamond:pjhkorea-egregore", "to": "diamond:veloc-rs-veloc", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough compilers and e-graphs."}
+{"from": "diamond:veloc-rs-veloc", "to": "diamond:marfrit-jitlua-5-4", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough compilers and e-graphs."}
+{"from": "diamond:marfrit-jitlua-5-4", "to": "diamond:paulfloyd-freebsd-valgrind", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough compilers and e-graphs."}
+{"from": "diamond:paulfloyd-freebsd-valgrind", "to": "diamond:quepas-lcpc19-execution-model", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough compilers and e-graphs."}
+{"from": "diamond:quepas-lcpc19-execution-model", "to": "diamond:sanko-infix", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough compilers and e-graphs."}
+{"from": "diamond:sanko-infix", "to": "diamond:imakris-mexce", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough compilers and e-graphs."}
+{"from": "diamond:imakris-mexce", "to": "diamond:ahkohd-bb-box", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough compilers and e-graphs."}
+{"from": "diamond:milescoviello-os-dev", "to": "diamond:pavanchow-aurora", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough osdev and bare metal."}
+{"from": "diamond:pavanchow-aurora", "to": "diamond:irodriguez13-ir0", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough osdev and bare metal."}
+{"from": "diamond:irodriguez13-ir0", "to": "diamond:brianmayclone-anyos", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough osdev and bare metal."}
+{"from": "diamond:brianmayclone-anyos", "to": "diamond:adeptum-labs-hombre", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough osdev and bare metal."}
+{"from": "diamond:adeptum-labs-hombre", "to": "diamond:greepolis-vibeos", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough osdev and bare metal."}
+{"from": "diamond:greepolis-vibeos", "to": "diamond:kottlerg-seraph", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough osdev and bare metal."}
+{"from": "diamond:kottlerg-seraph", "to": "diamond:nifeos-nife", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough osdev and bare metal."}
+{"from": "diamond:nifeos-nife", "to": "diamond:ipenas-cl-lapageriaos", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough osdev and bare metal."}
+{"from": "diamond:ipenas-cl-lapageriaos", "to": "diamond:bassemmohamed44-venomos", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough osdev and bare metal."}
+{"from": "diamond:bassemmohamed44-venomos", "to": "diamond:cycl0ne-poweros-esp32", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough osdev and bare metal."}
+{"from": "diamond:cycl0ne-poweros-esp32", "to": "diamond:zeyadhost-kui", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough osdev and bare metal."}
+{"from": "diamond:zeyadhost-kui", "to": "diamond:merecete-violyx", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough osdev and bare metal."}
+{"from": "diamond:merecete-violyx", "to": "diamond:aterminus-skylinesystem", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough osdev and bare metal."}
+{"from": "diamond:aterminus-skylinesystem", "to": "diamond:rsratpoison-poisonos", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough osdev and bare metal."}
+{"from": "diamond:rsratpoison-poisonos", "to": "diamond:igr2014-igros-kernel", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough osdev and bare metal."}
+{"from": "diamond:igr2014-igros-kernel", "to": "diamond:q7xk-qnu", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough osdev and bare metal."}
+{"from": "diamond:q7xk-qnu", "to": "diamond:nissanboss-falos", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough osdev and bare metal."}
+{"from": "diamond:nissanboss-falos", "to": "diamond:0xmortuex-qemu-mcp", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough osdev and bare metal."}
+{"from": "diamond:0xmortuex-qemu-mcp", "to": "diamond:andriidiakun-mind-os", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough osdev and bare metal."}
+{"from": "diamond:andriidiakun-mind-os", "to": "diamond:z-proj-zenos", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough osdev and bare metal."}
+{"from": "diamond:z-proj-zenos", "to": "diamond:nekomimi0128-34os", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough osdev and bare metal."}
+{"from": "diamond:nekomimi0128-34os", "to": "diamond:milescoviello-os-dev", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough osdev and bare metal."}
+{"from": "diamond:b-asic-eda-b-asic", "to": "diamond:tum-dse-microshell", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough fpga and hardware hacks."}
+{"from": "diamond:tum-dse-microshell", "to": "diamond:girivs82-skalp", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough fpga and hardware hacks."}
+{"from": "diamond:girivs82-skalp", "to": "diamond:mcfbytes-buildroot-mister", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough fpga and hardware hacks."}
+{"from": "diamond:mcfbytes-buildroot-mister", "to": "diamond:agentichunter-blip-magic-trick", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough fpga and hardware hacks."}
+{"from": "diamond:agentichunter-blip-magic-trick", "to": "diamond:matijaerceg-misterzine", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough fpga and hardware hacks."}
+{"from": "diamond:matijaerceg-misterzine", "to": "diamond:papr1ka-brus16", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough fpga and hardware hacks."}
+{"from": "diamond:papr1ka-brus16", "to": "diamond:tommythorn-smolrv64", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough fpga and hardware hacks."}
+{"from": "diamond:tommythorn-smolrv64", "to": "diamond:simtenhq-simten", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough fpga and hardware hacks."}
+{"from": "diamond:simtenhq-simten", "to": "diamond:probex-embedded-probex-host-tools", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough fpga and hardware hacks."}
+{"from": "diamond:probex-embedded-probex-host-tools", "to": "diamond:boldaxolotl-booley", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough fpga and hardware hacks."}
+{"from": "diamond:boldaxolotl-booley", "to": "diamond:rejunity-z80-from-schematics", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough fpga and hardware hacks."}
+{"from": "diamond:rejunity-z80-from-schematics", "to": "diamond:taneroksuz-rv-diios", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough fpga and hardware hacks."}
+{"from": "diamond:taneroksuz-rv-diios", "to": "diamond:taneroksuz-rv-siios", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough fpga and hardware hacks."}
+{"from": "diamond:taneroksuz-rv-siios", "to": "diamond:wizliang-llama2-on-openla500", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough fpga and hardware hacks."}
+{"from": "diamond:wizliang-llama2-on-openla500", "to": "diamond:3met-fpga-chess", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough fpga and hardware hacks."}
+{"from": "diamond:3met-fpga-chess", "to": "diamond:liquid-wq-raw-nes", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough fpga and hardware hacks."}
+{"from": "diamond:liquid-wq-raw-nes", "to": "diamond:sarparslan77-fpga-jet-engine-simulator", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough fpga and hardware hacks."}
+{"from": "diamond:sarparslan77-fpga-jet-engine-simulator", "to": "diamond:chili-chips-opencologne-pcie", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough fpga and hardware hacks."}
+{"from": "diamond:chili-chips-opencologne-pcie", "to": "diamond:standardsemiconductor-veldt-blinker-clash", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough fpga and hardware hacks."}
+{"from": "diamond:standardsemiconductor-veldt-blinker-clash", "to": "diamond:chili-chips-wireguard-fpga", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough fpga and hardware hacks."}
+{"from": "diamond:chili-chips-wireguard-fpga", "to": "diamond:chili-chips-openpcie", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough fpga and hardware hacks."}
+{"from": "diamond:chili-chips-openpcie", "to": "diamond:leecdiang-fpga-multi-agent-workflow", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough fpga and hardware hacks."}
+{"from": "diamond:leecdiang-fpga-multi-agent-workflow", "to": "diamond:entropify-entropic-npu", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough fpga and hardware hacks."}
+{"from": "diamond:entropify-entropic-npu", "to": "diamond:hongselectronics-ew-toolbox", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough fpga and hardware hacks."}
+{"from": "diamond:goceleris-celeris", "to": "diamond:quantstratum-karyos", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough low-level systems."}
+{"from": "diamond:quantstratum-karyos", "to": "diamond:giong-run-giong", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough low-level systems."}
+{"from": "diamond:giong-run-giong", "to": "diamond:baskingspot-uring", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough low-level systems."}
+{"from": "diamond:baskingspot-uring", "to": "diamond:banderzhm-cnetmod", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough low-level systems."}
+{"from": "diamond:banderzhm-cnetmod", "to": "diamond:dbrrt-bolt", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough low-level systems."}
+{"from": "diamond:dbrrt-bolt", "to": "diamond:kaitk-goose-http", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough low-level systems."}
+{"from": "diamond:kaitk-goose-http", "to": "diamond:gyuyeongkim-kuroann-public", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough low-level systems."}
+{"from": "diamond:gyuyeongkim-kuroann-public", "to": "diamond:sigee-min-gamja", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough low-level systems."}
+{"from": "diamond:sigee-min-gamja", "to": "diamond:gburd-libxtc", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough low-level systems."}
+{"from": "diamond:gburd-libxtc", "to": "diamond:carverauto-longshore", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough low-level systems."}
+{"from": "diamond:carverauto-longshore", "to": "diamond:rawstor-librawstor", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough low-level systems."}
+{"from": "diamond:rawstor-librawstor", "to": "diamond:harsharajkumar-273-lsm-tree", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough low-level systems."}
+{"from": "diamond:harsharajkumar-273-lsm-tree", "to": "diamond:wasif-exe-apex-wire", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough low-level systems."}
+{"from": "diamond:wasif-exe-apex-wire", "to": "diamond:selimsengil-ssdamn", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough low-level systems."}
+{"from": "diamond:selimsengil-ssdamn", "to": "diamond:outerreaches-moonshine", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough low-level systems."}
+{"from": "diamond:outerreaches-moonshine", "to": "diamond:kaban24-freellftl", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough low-level systems."}
+{"from": "diamond:kaban24-freellftl", "to": "diamond:maryyywq-pg-io-hooks", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough low-level systems."}
+{"from": "diamond:maryyywq-pg-io-hooks", "to": "diamond:electricapp-aethergraph", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough low-level systems."}
+{"from": "diamond:electricapp-aethergraph", "to": "diamond:cleverlang-clevernet", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough low-level systems."}
+{"from": "diamond:cleverlang-clevernet", "to": "diamond:peinser-quic-sni-router", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough low-level systems."}
+{"from": "diamond:peinser-quic-sni-router", "to": "diamond:isndev-qev", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough low-level systems."}
+{"from": "diamond:isndev-qev", "to": "diamond:hayabusa-cloud-uring", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough low-level systems."}
+{"from": "diamond:hayabusa-cloud-uring", "to": "diamond:kaushalboii-mydiary", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough low-level systems."}
+{"from": "diamond:kaushalboii-mydiary", "to": "diamond:orieg-expanse", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough low-level systems."}
+{"from": "diamond:orieg-expanse", "to": "diamond:northriv-kame", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough low-level systems."}
+{"from": "diamond:northriv-kame", "to": "diamond:ryanncode-monist", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough low-level systems."}
+{"from": "diamond:ryanncode-monist", "to": "diamond:c4punks-libttak", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough low-level systems."}
+{"from": "diamond:c4punks-libttak", "to": "diamond:saksham10arora-dotcom-simple-hft-engine", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough low-level systems."}
+{"from": "diamond:saksham10arora-dotcom-simple-hft-engine", "to": "diamond:al8n-rarena", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough low-level systems."}
+{"from": "diamond:al8n-rarena", "to": "diamond:malciller-dio-domains", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough low-level systems."}
+{"from": "diamond:malciller-dio-domains", "to": "diamond:hesphoros-uniconv", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough low-level systems."}
+{"from": "diamond:hesphoros-uniconv", "to": "diamond:metehan120-rsmalloc", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough low-level systems."}
+{"from": "diamond:metehan120-rsmalloc", "to": "diamond:otakunathan-flux-foundry", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough low-level systems."}
+{"from": "diamond:otakunathan-flux-foundry", "to": "diamond:leducp-kickmsg", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough low-level systems."}
+{"from": "diamond:leducp-kickmsg", "to": "diamond:sebastienrousseau-rlg", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough low-level systems."}
+{"from": "diamond:sebastienrousseau-rlg", "to": "diamond:0x00-community-paragc", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough low-level systems."}
+{"from": "diamond:0x00-community-paragc", "to": "diamond:shreejitverma-the-distinguished-engineer", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough low-level systems."}
+{"from": "diamond:shreejitverma-the-distinguished-engineer", "to": "diamond:julymetodiev-post-cortex", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough low-level systems."}
+{"from": "diamond:julymetodiev-post-cortex", "to": "diamond:caixuf-flowcoro", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough low-level systems."}
+{"from": "diamond:caixuf-flowcoro", "to": "diamond:jonathan-rowles-actod", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough low-level systems."}
+{"from": "diamond:jonathan-rowles-actod", "to": "diamond:alex09x-rapidfire", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough low-level systems."}
+{"from": "diamond:alex09x-rapidfire", "to": "diamond:alex09x-ringfire", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough low-level systems."}
+{"from": "diamond:alex09x-ringfire", "to": "diamond:eignex-kumulant", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough low-level systems."}
+{"from": "diamond:eignex-kumulant", "to": "diamond:sir-irk-si-normalmap", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough low-level systems."}
+{"from": "diamond:sir-irk-si-normalmap", "to": "diamond:kenn-io-quixote", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough low-level systems."}
+{"from": "diamond:kenn-io-quixote", "to": "diamond:stave-lang-stave", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough low-level systems."}
+{"from": "diamond:stave-lang-stave", "to": "diamond:abecoull-prism-q", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough low-level systems."}
+{"from": "diamond:abecoull-prism-q", "to": "diamond:chasedredmon-corexml", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough low-level systems."}
+{"from": "diamond:chasedredmon-corexml", "to": "diamond:oktin-labs-oktin", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough low-level systems."}
+{"from": "diamond:oktin-labs-oktin", "to": "diamond:devexzh-litchi", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough low-level systems."}
+{"from": "diamond:devexzh-litchi", "to": "diamond:reneweller-coding-ephemeris", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough low-level systems."}
+{"from": "diamond:reneweller-coding-ephemeris", "to": "diamond:vidiko-vmafx", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough low-level systems."}
+{"from": "diamond:vidiko-vmafx", "to": "diamond:friflo-friflo-vectorization", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough low-level systems."}
+{"from": "diamond:friflo-friflo-vectorization", "to": "diamond:yuuch-pg-yaap", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough low-level systems."}
+{"from": "diamond:yuuch-pg-yaap", "to": "diamond:c4milo-stdx", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough low-level systems."}
+{"from": "diamond:c4milo-stdx", "to": "diamond:byte-od-mixture-of-scars", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough low-level systems."}
+{"from": "diamond:byte-od-mixture-of-scars", "to": "diamond:akazwz-webp", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough low-level systems."}
+{"from": "diamond:akazwz-webp", "to": "diamond:jfalcou-kyosu", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough low-level systems."}
+{"from": "diamond:jfalcou-kyosu", "to": "diamond:terranvigil-yah264", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough low-level systems."}
+{"from": "diamond:terranvigil-yah264", "to": "diamond:tphakala-go-audio-resampler", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough low-level systems."}
+{"from": "diamond:tphakala-go-audio-resampler", "to": "diamond:tugbars-bocpd", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough low-level systems."}
+{"from": "diamond:tugbars-bocpd", "to": "diamond:ay-developerweb-rmath", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough low-level systems."}
+{"from": "diamond:ay-developerweb-rmath", "to": "diamond:goceleris-celeris", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough low-level systems."}
+{"from": "diamond:petersm3-roae", "to": "diamond:overkazaf-ponce4ghidra", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough solvers and proofs."}
+{"from": "diamond:overkazaf-ponce4ghidra", "to": "diamond:vaibhavkarve-normal-form", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough solvers and proofs."}
+{"from": "diamond:vaibhavkarve-normal-form", "to": "diamond:keithadler-sat-shortcut-challenge", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough solvers and proofs."}
+{"from": "diamond:keithadler-sat-shortcut-challenge", "to": "diamond:stevenbtw-solvor", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough solvers and proofs."}
+{"from": "diamond:stevenbtw-solvor", "to": "diamond:mizopl-we-star", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough solvers and proofs."}
+{"from": "diamond:mizopl-we-star", "to": "diamond:noelhuibers-hashiwokakero", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough solvers and proofs."}
+{"from": "diamond:noelhuibers-hashiwokakero", "to": "diamond:hyperpolymath-alloyiser", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough solvers and proofs."}
+{"from": "diamond:hyperpolymath-alloyiser", "to": "diamond:ash-project-crux", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough solvers and proofs."}
+{"from": "diamond:ash-project-crux", "to": "diamond:minizinc-minizinc-playground", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough solvers and proofs."}
+{"from": "diamond:minizinc-minizinc-playground", "to": "diamond:fm4se-fm-playground", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough solvers and proofs."}
+{"from": "diamond:fm4se-fm-playground", "to": "diamond:nano-byte-sat-solver", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough solvers and proofs."}
+{"from": "diamond:nano-byte-sat-solver", "to": "diamond:ulyantsev-efsm-tools", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough solvers and proofs."}
+{"from": "diamond:ulyantsev-efsm-tools", "to": "diamond:inria-ocaml-ortools", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough solvers and proofs."}
+{"from": "diamond:inria-ocaml-ortools", "to": "diamond:francoisschwarzentruber-tools-for-teaching-logic", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough solvers and proofs."}
+{"from": "diamond:francoisschwarzentruber-tools-for-teaching-logic", "to": "diamond:glenn-sun-xorcle", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough solvers and proofs."}
+{"from": "diamond:glenn-sun-xorcle", "to": "diamond:joaquimmj-erdos901", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough solvers and proofs."}
+{"from": "diamond:joaquimmj-erdos901", "to": "diamond:spupyrev-bob", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough solvers and proofs."}
+{"from": "diamond:spupyrev-bob", "to": "diamond:pisanuw-ltms", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough solvers and proofs."}
+{"from": "diamond:pisanuw-ltms", "to": "diamond:matiasbrizzio-estimate", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough solvers and proofs."}
+{"from": "diamond:matiasbrizzio-estimate", "to": "diamond:petersm3-roae", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough solvers and proofs."}
+{"from": "diamond:ahkohd-bb-box", "to": "diamond:morrow-lang-morrow", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough compilers and e-graphs."}
+{"from": "diamond:morrow-lang-morrow", "to": "diamond:bastianmillan-rattlesnake", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough compilers and e-graphs."}
+{"from": "diamond:bastianmillan-rattlesnake", "to": "diamond:undergroundrap-hatchling", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough compilers and e-graphs."}
+{"from": "diamond:undergroundrap-hatchling", "to": "diamond:takeiteasy-cccc", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough compilers and e-graphs."}
+{"from": "diamond:takeiteasy-cccc", "to": "diamond:djgoku-vzbeam", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough compilers and e-graphs."}
+{"from": "diamond:djgoku-vzbeam", "to": "diamond:wayfarerlabs-agentworks", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough compilers and e-graphs."}
+{"from": "diamond:wayfarerlabs-agentworks", "to": "diamond:zyvorai-zyvor-kryton", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough compilers and e-graphs."}
+{"from": "diamond:zyvorai-zyvor-kryton", "to": "diamond:fellmonkey-reims-studio", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough compilers and e-graphs."}
+{"from": "diamond:fellmonkey-reims-studio", "to": "diamond:zyvorai-sentra", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough compilers and e-graphs."}
+{"from": "diamond:zyvorai-sentra", "to": "diamond:virtrigaud-virtrigaud", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough compilers and e-graphs."}
+{"from": "diamond:virtrigaud-virtrigaud", "to": "diamond:zyvorai-zyvor-machina", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough compilers and e-graphs."}
+{"from": "diamond:zyvorai-zyvor-machina", "to": "diamond:markel1974-symphony", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough compilers and e-graphs."}
+{"from": "diamond:markel1974-symphony", "to": "diamond:zyvorai-zyvor-zorvia", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough compilers and e-graphs."}
+{"from": "diamond:zyvorai-zyvor-zorvia", "to": "diamond:zyvorai-zyvor-guestkit", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough compilers and e-graphs."}
+{"from": "diamond:zyvorai-zyvor-guestkit", "to": "diamond:orphoros-shark", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough compilers and e-graphs."}
+{"from": "diamond:orphoros-shark", "to": "diamond:cioufong-vitrine", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough compilers and e-graphs."}
+{"from": "diamond:cioufong-vitrine", "to": "diamond:localixai-localix-twin", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough compilers and e-graphs."}
+{"from": "diamond:localixai-localix-twin", "to": "diamond:laroche-arm-devel-infrastructure", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough compilers and e-graphs."}
+{"from": "diamond:laroche-arm-devel-infrastructure", "to": "diamond:thirawat27-qbnex", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough compilers and e-graphs."}
+{"from": "diamond:thirawat27-qbnex", "to": "diamond:openpeeps-vancode", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough compilers and e-graphs."}
+{"from": "diamond:openpeeps-vancode", "to": "diamond:alethic-eggnog", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough compilers and e-graphs."}
+{"from": "diamond:knave-lang-knave", "to": "diamond:ogamita-clautolisp", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough esoteric languages."}
+{"from": "diamond:ogamita-clautolisp", "to": "diamond:smyrgeorge-doom", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough esoteric languages."}
+{"from": "diamond:smyrgeorge-doom", "to": "diamond:damien-mattei-scheme-plus-for-guile", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough esoteric languages."}
+{"from": "diamond:damien-mattei-scheme-plus-for-guile", "to": "diamond:damien-mattei-scheme-plus-for-racket", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough esoteric languages."}
+{"from": "diamond:damien-mattei-scheme-plus-for-racket", "to": "diamond:sodero-installerlg", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough esoteric languages."}
+{"from": "diamond:sodero-installerlg", "to": "diamond:cuttlefisch-mae", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough esoteric languages."}
+{"from": "diamond:cuttlefisch-mae", "to": "diamond:kotoba-lang-kotoba-lang", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough esoteric languages."}
+{"from": "diamond:kotoba-lang-kotoba-lang", "to": "diamond:elle-lisp-elle", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough esoteric languages."}
+{"from": "diamond:elle-lisp-elle", "to": "diamond:upvalue-otium", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough esoteric languages."}
+{"from": "diamond:upvalue-otium", "to": "diamond:gwf-x2c", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough esoteric languages."}
+{"from": "diamond:gwf-x2c", "to": "diamond:pelagos-containers-pelagos", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough esoteric languages."}
+{"from": "diamond:pelagos-containers-pelagos", "to": "diamond:phel-lang-phel-vs-code-extension", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough esoteric languages."}
+{"from": "diamond:phel-lang-phel-vs-code-extension", "to": "diamond:phel-lang-phel-lang-org", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough esoteric languages."}
+{"from": "diamond:phel-lang-phel-lang-org", "to": "diamond:phel-lang-phel-log", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough esoteric languages."}
+{"from": "diamond:phel-lang-phel-log", "to": "diamond:openbookstore-openbookstore", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough esoteric languages."}
+{"from": "diamond:openbookstore-openbookstore", "to": "diamond:exercism-scheme", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough esoteric languages."}
+{"from": "diamond:exercism-scheme", "to": "diamond:exercism-lfe", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough esoteric languages."}
+{"from": "diamond:exercism-lfe", "to": "diamond:ak-coram-miricl", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough esoteric languages."}
+{"from": "diamond:ak-coram-miricl", "to": "diamond:dynamic-book-dyboapp", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough esoteric languages."}
+{"from": "diamond:hongselectronics-ew-toolbox", "to": "diamond:sereinme-gnsscope", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough fpga and hardware hacks."}
+{"from": "diamond:sereinme-gnsscope", "to": "diamond:almita-radio-almita", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough fpga and hardware hacks."}
+{"from": "diamond:almita-radio-almita", "to": "diamond:corki1337-wifi-fpv", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough fpga and hardware hacks."}
+{"from": "diamond:corki1337-wifi-fpv", "to": "diamond:vkvbit-awesome-sdr", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough fpga and hardware hacks."}
+{"from": "diamond:vkvbit-awesome-sdr", "to": "diamond:isaacgerg-openspyserver", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough fpga and hardware hacks."}
+{"from": "diamond:isaacgerg-openspyserver", "to": "diamond:ufo8mycow14-omniradar", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough fpga and hardware hacks."}
+{"from": "diamond:ufo8mycow14-omniradar", "to": "diamond:rcummings14-trunkdeck", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough fpga and hardware hacks."}
+{"from": "diamond:rcummings14-trunkdeck", "to": "diamond:n8sdr1-lyra-sdr-cpp", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough fpga and hardware hacks."}
+{"from": "diamond:n8sdr1-lyra-sdr-cpp", "to": "diamond:coriou-wavekit", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough fpga and hardware hacks."}
+{"from": "diamond:coriou-wavekit", "to": "diamond:eyevisionsnl-sdrcc", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough fpga and hardware hacks."}
+{"from": "diamond:eyevisionsnl-sdrcc", "to": "diamond:azxasd69-rsp1-msi2500-msi001-sdr-driver", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough fpga and hardware hacks."}
+{"from": "diamond:azxasd69-rsp1-msi2500-msi001-sdr-driver", "to": "diamond:daniele-cangi-satellite-rf-observatory", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough fpga and hardware hacks."}
+{"from": "diamond:daniele-cangi-satellite-rf-observatory", "to": "diamond:arttechwood-sdr-mini-kit", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough fpga and hardware hacks."}
+{"from": "diamond:arttechwood-sdr-mini-kit", "to": "diamond:sandraschi-sdr-mcp", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough fpga and hardware hacks."}
+{"from": "diamond:sandraschi-sdr-mcp", "to": "diamond:rubendavidroy-sdrnative", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough fpga and hardware hacks."}
+{"from": "diamond:rubendavidroy-sdrnative", "to": "diamond:viruskrew-cellscope", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough fpga and hardware hacks."}
+{"from": "diamond:viruskrew-cellscope", "to": "diamond:stephenbuildsstuff-spectral", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough fpga and hardware hacks."}
+{"from": "diamond:stephenbuildsstuff-spectral", "to": "diamond:wonderingstars-foxsdr", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough fpga and hardware hacks."}
+{"from": "diamond:wonderingstars-foxsdr", "to": "diamond:compuvin-flex1500d", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough fpga and hardware hacks."}
+{"from": "diamond:compuvin-flex1500d", "to": "diamond:telcochisel-telcochiselos", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough fpga and hardware hacks."}
+{"from": "diamond:telcochisel-telcochiselos", "to": "diamond:opensourcesdrlab-tinyb210", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough fpga and hardware hacks."}
+{"from": "diamond:opensourcesdrlab-tinyb210", "to": "diamond:tomdionysus-corvus-radioberry", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough fpga and hardware hacks."}
+{"from": "diamond:tomdionysus-corvus-radioberry", "to": "diamond:b-asic-eda-b-asic", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough fpga and hardware hacks."}
+{"from": "diamond:yadewira-omega-srep", "to": "diamond:dcherrera-foundry", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough succinct data structures."}
+{"from": "diamond:dcherrera-foundry", "to": "diamond:blacktop-lzfse-cgo", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough succinct data structures."}
+{"from": "diamond:blacktop-lzfse-cgo", "to": "diamond:sorairolake-rzopfli", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough succinct data structures."}
+{"from": "diamond:sorairolake-rzopfli", "to": "diamond:batchrouter-zipwiz", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough succinct data structures."}
+{"from": "diamond:batchrouter-zipwiz", "to": "diamond:sorairolake-lzip-go", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough succinct data structures."}
+{"from": "diamond:sorairolake-lzip-go", "to": "diamond:zertovitch-zip-ada", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough succinct data structures."}
+{"from": "diamond:zertovitch-zip-ada", "to": "diamond:assetripper-tpk", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough succinct data structures."}
+{"from": "diamond:assetripper-tpk", "to": "diamond:vahid-sohrabloo-fastcompress", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough succinct data structures."}
+{"from": "diamond:vahid-sohrabloo-fastcompress", "to": "diamond:therealitydrift-semantic-fidelity-project", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough succinct data structures."}
+{"from": "diamond:therealitydrift-semantic-fidelity-project", "to": "diamond:arcuru-cmprss", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough succinct data structures."}
+{"from": "diamond:arcuru-cmprss", "to": "diamond:cristiancmoises-zupt", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough succinct data structures."}
+{"from": "diamond:cristiancmoises-zupt", "to": "diamond:ankitpokhrel-pack", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough succinct data structures."}
+{"from": "diamond:ankitpokhrel-pack", "to": "diamond:zhitongblog-ziplark", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough succinct data structures."}
+{"from": "diamond:zhitongblog-ziplark", "to": "diamond:team-charls-charls-native-dotnet", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough succinct data structures."}
+{"from": "diamond:team-charls-charls-native-dotnet", "to": "diamond:xiaodaozhi-xdzip", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough succinct data structures."}
+{"from": "diamond:xiaodaozhi-xdzip", "to": "diamond:memtomem-memtomem-stm", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough succinct data structures."}
+{"from": "diamond:memtomem-memtomem-stm", "to": "diamond:mrunbelievable92-bit-collections", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough succinct data structures."}
+{"from": "diamond:mrunbelievable92-bit-collections", "to": "diamond:chantsune-portable-network-archive", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough succinct data structures."}
+{"from": "diamond:chantsune-portable-network-archive", "to": "diamond:initial-d-ngram-store", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough succinct data structures."}
+{"from": "diamond:initial-d-ngram-store", "to": "diamond:infinilabs-zipora", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough succinct data structures."}
+{"from": "diamond:dynamic-book-dyboapp", "to": "diamond:shravan606756-astra", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough esoteric languages."}
+{"from": "diamond:shravan606756-astra", "to": "diamond:jecisc-pharo-scripts", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough esoteric languages."}
+{"from": "diamond:jecisc-pharo-scripts", "to": "diamond:volkansah-volkansah", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough esoteric languages."}
+{"from": "diamond:volkansah-volkansah", "to": "diamond:tomooda-medi", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough esoteric languages."}
+{"from": "diamond:tomooda-medi", "to": "diamond:evref-bl-pharo-agent-plugin", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough esoteric languages."}
+{"from": "diamond:evref-bl-pharo-agent-plugin", "to": "diamond:avwohl-iospharo", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough esoteric languages."}
+{"from": "diamond:avwohl-iospharo", "to": "diamond:cuis-smalltalk-erudite", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough esoteric languages."}
+{"from": "diamond:cuis-smalltalk-erudite", "to": "diamond:mumez-smalltalk-dev-plugin", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough esoteric languages."}
+{"from": "diamond:mumez-smalltalk-dev-plugin", "to": "diamond:jecisc-pharobackwardcompatibility", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough esoteric languages."}
+{"from": "diamond:jecisc-pharobackwardcompatibility", "to": "diamond:dynamic-book-drgeo", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough esoteric languages."}
+{"from": "diamond:dynamic-book-drgeo", "to": "diamond:cuis-smalltalk-cuis-website", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough esoteric languages."}
+{"from": "diamond:cuis-smalltalk-cuis-website", "to": "diamond:juliendelplanque-iterators", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough esoteric languages."}
+{"from": "diamond:juliendelplanque-iterators", "to": "diamond:seandenigris-the-project-project", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough esoteric languages."}
+{"from": "diamond:seandenigris-the-project-project", "to": "diamond:seandenigris-computer-world", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough esoteric languages."}
+{"from": "diamond:seandenigris-computer-world", "to": "diamond:rko281-restoreforpharo", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough esoteric languages."}
+{"from": "diamond:rko281-restoreforpharo", "to": "diamond:areichow-pybrowser", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough esoteric languages."}
+{"from": "diamond:areichow-pybrowser", "to": "diamond:spyren-mecrisp-cube", "kind": "related_to", "strength": 80, "why": "Peer technique/project in diamond-in-rough esoteric languages."}
 {"from": "gh-tier:low_:k1low-detest", "to": "gh-tier:low_:nmitchem-charpente", "kind": "alternative_to", "strength": 80, "why": "Peer system discovered in deterministic simulation gems."}
 {"from": "gh-tier:low_:k1low-detest", "to": "gh-tier:low_:freema-wallhammer-web", "kind": "alternative_to", "strength": 80, "why": "Peer system discovered in deterministic simulation gems."}
 {"from": "gh-tier:low_:nmitchem-charpente", "to": "gh-tier:low_:freema-wallhammer-web", "kind": "alternative_to", "strength": 80, "why": "Peer system discovered in deterministic simulation gems."}

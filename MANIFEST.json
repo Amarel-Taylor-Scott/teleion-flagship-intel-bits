@@ -1,91 +1,104 @@
 {
-  "generated_utc": "2026-12-25T22:01:58Z",
-  "items_count": 22954,
+  "generated_utc": "2026-12-25T22:25:01Z",
+  "items_count": 26635,
   "shard_max_items": 1990,
   "shards": [
     {
       "file": "graph/items.jsonl",
       "count": 1990,
-      "sha256": "27c9e21fe282250f29d2e2ad09be263a515e168f78a62574ccdf4914cc4304a1",
+      "sha256": "39e1431ba3529e5c9563bc139930050621ef5bec60992b2ec71c836defcbb27e",
       "raw_url": "https://raw.githubusercontent.com/Amarel-Taylor-Scott/teleion-flagship-intel-bits/main/graph/items.jsonl"
     },
     {
       "file": "graph/part-02.jsonl",
       "count": 1990,
-      "sha256": "f1a19dbeab9dd5a49689db1fc4496ee8ff023c2f6f0f319d29062d013a7f7f81",
+      "sha256": "dc1ae80ba79c30df6ffe0d8aab9f1e824c1e301668c4b14e0877c0528dc88ed5",
       "raw_url": "https://raw.githubusercontent.com/Amarel-Taylor-Scott/teleion-flagship-intel-bits/main/graph/part-02.jsonl"
     },
     {
       "file": "graph/part-03.jsonl",
       "count": 1990,
-      "sha256": "8e1926d731bac47581923083808467fe5db9f7b1dee10924a64747e6ec80f697",
+      "sha256": "62c2a8fc8cc3b0684e7e5aca98a2900ebdec495b830ab9b348298f994c5c59e2",
       "raw_url": "https://raw.githubusercontent.com/Amarel-Taylor-Scott/teleion-flagship-intel-bits/main/graph/part-03.jsonl"
     },
     {
       "file": "graph/part-04.jsonl",
       "count": 1990,
-      "sha256": "967ea3eb4a232f50d39263f43bf9f433db742a408ac0de219bdbb9fd9c064b3f",
+      "sha256": "2f01ce0cf29147af95c0c8a996451e7f97401fa4b61872c642928f830bfef695",
       "raw_url": "https://raw.githubusercontent.com/Amarel-Taylor-Scott/teleion-flagship-intel-bits/main/graph/part-04.jsonl"
     },
     {
       "file": "graph/part-05.jsonl",
       "count": 1990,
-      "sha256": "e3f4d866cc0a6eaf8581d0941089f294b9b505d577de3b425f4c31dc7e6315bc",
+      "sha256": "af8832bcfec81e7d3e1530a9f3de8f27d3e04d7a2c917314365a652ebfc52dee",
       "raw_url": "https://raw.githubusercontent.com/Amarel-Taylor-Scott/teleion-flagship-intel-bits/main/graph/part-05.jsonl"
     },
     {
       "file": "graph/part-06.jsonl",
       "count": 1990,
-      "sha256": "d85a2c225a7e722988f95b997556d879e0fa6b4289f2d4d04d38b4c4db7ec272",
+      "sha256": "812e7122d65cfdbfed9e7076ba1c78ba9d597fd88098d9a6e6289c57509867ec",
       "raw_url": "https://raw.githubusercontent.com/Amarel-Taylor-Scott/teleion-flagship-intel-bits/main/graph/part-06.jsonl"
     },
     {
       "file": "graph/part-07.jsonl",
       "count": 1990,
-      "sha256": "8ac1af6f18dbb793f950ef55d913b4efed0b003cb1f9a17c7b029715225269da",
+      "sha256": "16a08bd6b08debc0e338ac1830f3b54e164afe3d16d05591c2dd27abe62f0a15",
       "raw_url": "https://raw.githubusercontent.com/Amarel-Taylor-Scott/teleion-flagship-intel-bits/main/graph/part-07.jsonl"
     },
     {
       "file": "graph/part-08.jsonl",
       "count": 1990,
-      "sha256": "6eeeb16ec76760914e73df033cf99676f2edd6c6aac4cfadc0ea7a11cef13223",
+      "sha256": "0b9468d0d25616c6baaac40a2d10833b61719942b84a6a55cb8d161a0fe93403",
       "raw_url": "https://raw.githubusercontent.com/Amarel-Taylor-Scott/teleion-flagship-intel-bits/main/graph/part-08.jsonl"
     },
     {
       "file": "graph/part-09.jsonl",
       "count": 1990,
-      "sha256": "2cd99f3dcd8b62bb05f796d663c63fdfdfaad4f4faab3d603144bae368b211e6",
+      "sha256": "e1b5e0b9e1016eb08c6bb6af942f6a958efa1fb06cc6b7dc5d5ebe2c1a4f0a80",
       "raw_url": "https://raw.githubusercontent.com/Amarel-Taylor-Scott/teleion-flagship-intel-bits/main/graph/part-09.jsonl"
     },
     {
       "file": "graph/part-10.jsonl",
       "count": 1990,
-      "sha256": "1ff53306b287082992af6ce7cca23362eb19a8897107fd0308c9c4ea530b0387",
+      "sha256": "0ce7f61f8f8112da2a87f62c2e1156db2f653afaeb6313bffe21fcac9af5f5fb",
       "raw_url": "https://raw.githubusercontent.com/Amarel-Taylor-Scott/teleion-flagship-intel-bits/main/graph/part-10.jsonl"
     },
     {
       "file": "graph/part-11.jsonl",
       "count": 1990,
-      "sha256": "af1cbcd8bcc577714ce63890d04da9cc464b81bd7a067cabd34b5cb0d76004bd",
+      "sha256": "c34dca839b4fbc866277fcdc4048506e8721127b1d84460eeb3340c1570ec574",
       "raw_url": "https://raw.githubusercontent.com/Amarel-Taylor-Scott/teleion-flagship-intel-bits/main/graph/part-11.jsonl"
     },
     {
       "file": "graph/part-12.jsonl",
-      "count": 1064,
-      "sha256": "30c6d6f5e955ee5433445ca0a4f37277fadfecfdf46b0c1f3eb5af192d8d582d",
+      "count": 1990,
+      "sha256": "a79e6112713e1b0454d95fddd4ebae2ca21ad7dc1d7b68b6ecf83cb022dd1713",
       "raw_url": "https://raw.githubusercontent.com/Amarel-Taylor-Scott/teleion-flagship-intel-bits/main/graph/part-12.jsonl"
+    },
+    {
+      "file": "graph/part-13.jsonl",
+      "count": 1990,
+      "sha256": "7fdb0be2d61d4b946c778d49fa6820db3c434327e1cc181acc2a150dcf575e16",
+      "raw_url": "https://raw.githubusercontent.com/Amarel-Taylor-Scott/teleion-flagship-intel-bits/main/graph/part-13.jsonl"
+    },
+    {
+      "file": "graph/part-14.jsonl",
+      "count": 765,
+      "sha256": "47914ee8c470e5df0591db23ec32709af45af13060f5acf9d74662bba4764c62",
+      "raw_url": "https://raw.githubusercontent.com/Amarel-Taylor-Scott/teleion-flagship-intel-bits/main/graph/part-14.jsonl"
     }
   ],
-  "connections_count": 23522,
+  "connections_count": 24674,
   "filtered_out": 12,
-  "items_sha256": "27c9e21fe282250f29d2e2ad09be263a515e168f78a62574ccdf4914cc4304a1",
-  "connections_sha256": "d1b712e1f54f67b9b271cf1faf6e067b3bd8e824ae473c7161ed72c99c2958a9",
+  "items_sha256": "39e1431ba3529e5c9563bc139930050621ef5bec60992b2ec71c836defcbb27e",
+  "connections_sha256": "e4c8c12828c9c0aa9843aedd7657cca34277ae5c90d9b167380cca53c63dd6a1",
   "kinds": {
-    "tool": 6779,
+    "tool": 6791,
     "rule": 3913,
-    "code": 2458,
-    "documentation": 1209,
-    "repository": 1191,
+    "code": 3407,
+    "documentation": 1949,
+    "repository": 1687,
+    "paper": 1255,
     "dataset": 1159,
     "reference": 1141,
     "asset": 1082,
@@ -94,25 +107,27 @@
     "official_page": 461,
     "architecture": 344,
     "guide": 275,
-    "paper": 272,
+    "article": 256,
     "list": 193,
+    "benchmark": 170,
+    "note": 168,
     "search_system": 156,
     "api": 152,
     "specification": 121,
     "skill": 99,
     "mcp_server": 96,
-    "article": 84,
     "measurement": 77,
     "to_do": 76,
     "program": 70,
     "module": 67,
-    "benchmark": 65,
     "release": 58,
+    "pattern": 54,
     "recall": 50,
     "competition": 32,
     "standard": 32,
     "market": 31,
     "fact": 27,
+    "database": 2,
     "game": 2,
     "test_set": 1
   },
@@ -122,8 +137,10 @@
     "authoritative documentation hubs": 1551,
     "ietf internet standards and rfcs": 1200,
     "top pypi python packages": 1000,
+    "cran r statistical and scientific packages": 949,
     "authoritative official documentation": 793,
     "open-source software licenses": 707,
+    "global research organizations (ror)": 689,
     "free CC0 PBR textures": 649,
     "free CC0 HDRI maps": 560,
     "free CC0 3D models": 522,
@@ -139,9 +156,7 @@
     "creative AI and graphics tools": 193,
     "multilingual scholarly discovery": 191,
     "open harness hub personas": 178,
-    "open harness hub processors": 176,
-    "open harness hub tools": 171,
-    "homebrew open source cli": 165
+    "open harness hub processors": 176
   },
   "in_languages_counts": {
     "es": 452,
