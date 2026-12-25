@@ -1,0 +1,52 @@
+{
+  "generated_utc": "2026-12-25T19:48:22Z",
+  "items_count": 1029,
+  "connections_count": 1150,
+  "filtered_out": 1,
+  "items_sha256": "7d5022073015a7c1ceb16e135e1fec0af9168ea8ff5ec31d4c7cc3ec4ee1dfd8",
+  "connections_sha256": "de9db0e476816644eb5f8d54b41b94bbfd807450b94473ac7f44f538902b4876",
+  "kinds": {
+    "tool": 628,
+    "rule": 123,
+    "skill": 67,
+    "program": 54,
+    "paper": 34,
+    "repository": 30,
+    "fact": 27,
+    "measurement": 19,
+    "dataset": 18,
+    "to_do": 11,
+    "configuration": 6,
+    "guide": 4,
+    "architecture": 4,
+    "competition": 2,
+    "test_set": 1,
+    "list": 1
+  },
+  "top_topics": {
+    "migrant worker protection": 159,
+    "creative AI, 3D and game dev": 150,
+    "preconfigured AI agent bundles": 50,
+    "AI GPU cloud providers": 37,
+    "AI coding assistants": 36,
+    "browser-use AI agents": 31,
+    "LLM guardrails and evaluation": 29,
+    "LLM observability and tracing": 28,
+    "AI web scraping and crawling": 28,
+    "US federal research grants": 28,
+    "LLM fine-tuning frameworks": 27,
+    "open-weight image and video models": 26,
+    "AI benchmarks and evaluation": 25,
+    "AI agent frameworks": 24,
+    "AI safety research": 23,
+    "OSS red-teaming and AI security": 23,
+    "AI app and workflow builders": 23,
+    "AI code sandboxes and security": 22,
+    "graph databases": 22,
+    "voice AI agent platforms": 22
+  },
+  "in_languages_counts": {
+    "es": 144,
+    "tl": 144
+  }
+}
