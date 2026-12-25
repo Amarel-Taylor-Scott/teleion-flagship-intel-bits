@@ -5365,3 +5365,597 @@
 {"from": "creative-dir:tbmonkey-ffbe-gl-server", "to": "https://github.com/Amarel-Taylor-Scott/creative-ai-code-and-styles-directory", "kind": "part_of", "strength": 85, "why": "Cataloged in creative-ai-code-and-styles-directory."}
 {"from": "creative-dir:trey-a-hope-my-cool-game", "to": "https://github.com/Amarel-Taylor-Scott/creative-ai-code-and-styles-directory", "kind": "part_of", "strength": 85, "why": "Cataloged in creative-ai-code-and-styles-directory."}
 {"from": "creative-dir:zsb1346-blender-eevee-pathtracing", "to": "https://github.com/Amarel-Taylor-Scott/creative-ai-code-and-styles-directory", "kind": "part_of", "strength": 85, "why": "Cataloged in creative-ai-code-and-styles-directory."}
+{"from": "ohh:pipelines-building-occupational-safety-ph-building-permit-amendment-regularization-route", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-building-occupational-safety-ph-osh-fall-protection-scaffold-compliance-check", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-building-occupational-safety-ph-ph-floor-count-permit-discrepancy-detect", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-building-occupational-safety-ph-ph-occupancy-permit-prerequisite-gate", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-anti-trafficking-labor-labor-broker-fee-structure-screen", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-anti-trafficking-labor-modern-slavery-statement-completeness", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-anti-trafficking-labor-supplier-forced-labor-prescreen", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-anti-trafficking-labor-worker-voice-ilo-indicator-extract", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-regulatory-compliance-cfr-amendment-tracking-drift", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-regulatory-compliance-cfr-part11-records-control-gate", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-regulatory-compliance-eu-ai-act-annex-iv-conformity-completeness", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-regulatory-compliance-eur-lex-citation-fidelity-audit", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-regulatory-compliance-ph-fda-device-classification", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-knowledge-grounded-qa-clinical-dictation-soap-cite-or-abstain", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-knowledge-grounded-qa-contract-renewal-risk-cite-or-abstain", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-knowledge-grounded-qa-dora-ict-obligation-cite-or-abstain", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-knowledge-grounded-qa-regulatory-counsel-cite-or-abstain", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-knowledge-grounded-qa-statute-cross-reference-cite-or-abstain", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-finetune-lora-qlora-pairwise-pref-finetune", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-building-occupational-safety-ph-nscp-structural-load-coefficient-verify", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-wikipedia-review-wikipedia-page-review", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-vllm-serving-vllm-batch-llm-inference", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-transformer-gbm-hybrid-deberta-lgbm-hybrid-scorer", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-tabular-ml-lgb-xgb-catboost-ensemble", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-sentence-transformer-retrieval-sentence-transformer-finetune-retrieval", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-sensor-fusion-sensor-fusion-imu-blending", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-sdg-alignment-sdg-alignment-assessment", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-retrieval-bundles-standard-hybrid-rag", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-radiology-grading-radiology-report-grading", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-qwen-rerank-qwen-vllm-rerank-eedi", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-public-data-grounding-census-grounded-demographic-verification", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-ph-aml-sanctions-screening-beneficial-owner-sanctions-chain-screening", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-ph-aml-sanctions-screening-ofac-un-cross-list-fuzzy-screening", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-ph-aml-sanctions-screening-ph-inward-remittance-corridor-screening", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-ph-aml-sanctions-screening-ph-str-disposition-screening", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-meta-build-external-knowledge-to-manifests", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-medicine-safety-medlabel-photo-to-warning", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-medical-segmentation-unet-segmentation-tta", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-medical-cv-efficientnet-medical-imaging", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-lstm-timeseries-bidirectional-lstm-sequence-prediction", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-long-doc-ner-longformer-bigbird-ner", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-image-to-prompt-blip-clip-image-to-prompt", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-esg-supplier-grading-supplier-policy-grading", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-document-media-intelligence-call-qa-grading-from-audio", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-document-media-intelligence-deposition-page-line-index", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-document-media-intelligence-id-document-mrz-checkdigit-tamper-verify", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-document-media-intelligence-invoice-line-item-reconciliation", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-document-media-intelligence-vat-id-checksum-reverse-charge-validation", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-deepseek-math-deepseek-r1-code-interpreter", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-deep-tier-audit-deep-tier-supplier-audit", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-cross-org-pattern-sharing-anonymized-illicit-recruitment-pattern-sharing", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-bureaucracy-translation-bill-info-extract-fraud-detect-recommend", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-awq-quantized-awq-llm-inference", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-audio-classification-audio-mel-spec-cnn-classifier", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-saas-launch-review-saas-launch-critique", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-meta-build-recommend-pipeline-from-prompt", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-law-review-statute-clarity-review", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-image-generation-guarded-image-generation", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-esg-pillar-deep-dive-esg-pillar-deep-dive", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-composable-criteria-mixed-criteria-demo", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-two-time-retrieval-two-time-retrieve-rerank", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-triage-email-email-triage-and-draft", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-devops-codegraph-assisted-code-review", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-comprehensive-research-everything-research-pipeline", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-sd-prompt-embeddings-sd-prompt-embedding-cosine", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-vendor-onboarding-full-vendor-due-diligence", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-dicom-preprocessing-dicom-medical-image-preprocessing", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-inference-quantized-llm-inference", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-rag-self-self-rag-grade-and-revise", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-tabular-hyperopt-optuna-tabular-tuning", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-research-web-deep-research-with-citations", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-contract-review-contract-clause-review", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-classify-deberta-finetune", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-llm-judge-essay-grading", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-classify-tfidf-lightgbm-text", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-qa-attachment-chat-with-pdf-citations", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-object-detection-mask-rcnn-coco-transfer", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-qa-documents-multi-doc-qa-subquestion", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-knowledge-graph-graphrag-from-corpus", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-writing-storm-persona-curation", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-local-research-wiki-citemind-pdf-to-research-wiki", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-multi-agent-twenty-questions-agent", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-code-review-swe-patch-sample-and-review", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-plan-and-execute-plan-execute-critic-loop", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-code-act-code-act-jupyter-loop", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-research-web-deep-research-supervisor-workers", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-synthetic-data-teacher-llm-data-gen", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-perplexity-perplexity-baseline-scoring", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-review-code-code-review-with-risk-score", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-healthcare-clinical-differential-diagnosis", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-generate-image-brand-safe-product-photo", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-multi-model-ensemble-multi-model-judging", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-graph-extraction-document-to-knowledge-graph", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-appsec-review-code-security-review", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-finance-aml-suspicious-transaction-review", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-faiss-rag-large-model-faiss-rag", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-multi-agent-multi-agent-debate", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-data-enrichment-customer-record-enrichment", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-platform-moderation-platform-content-triage", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-personal-harness-personal-code-review-with-preferences", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-research-web-resumable-object-comparison-job", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-research-web-use-case-seeds-to-label-dimension-rows", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-sustainability-compound-sustainability-report-full-review", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-research-web-containerized-object-factory-orchestration", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-research-web-canonical-factory-row-bulk-load", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-meta-build-cache-assisted-harness-composition", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-research-web-expert-email-grounded-knowledge-verification", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-research-web-use-case-seeds-to-entity-ref-rows", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-research-web-model-ops-daily-component-factory", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-research-web-verified-fact-update-propagation", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-research-web-embedding-execution-plan", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-research-web-esoteric-industry-source-surface-intake", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-meta-build-llm-pipeline-saas-blueprint", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-research-web-cross-domain-use-case-seed-intake", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-research-web-object-factory-worker-fleet", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-meta-build-local-sentence-to-pipeline-demo", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-research-web-use-case-seeds-to-embedding-buckets", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-gxp-validation-gxp-validation-review", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-climate-disclosure-climate-disclosure-review", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-research-web-agent-workflow-system-reference-intake", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-research-web-daily-partitions-to-postgres-load-audit", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-research-web-source-surface-seeds-to-factory-rows", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-meta-build-local-sentence-blueprint-output-records", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-research-web-public-source-scan-jobs-to-replay-partitions", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-finance-aml-aml-alert-questionnaire-review", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-threat-intel-threat-intel-ioc-review", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-research-web-occupation-to-procedure-primitive-index", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-research-web-daily-stage-ledger-resume-audit", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-research-web-standards-regulatory-source-to-index", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-meta-build-hybrid-postgres-bigquery-hosting-plan", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-research-web-public-source-blueprints-to-scan-jobs", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-meta-build-multimodal-public-service-harness-intake", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-research-web-public-fact-archive-versioning", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-research-web-hybrid-label-vector-index", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-research-web-model-runtime-training-component-seeds", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-research-web-local-smoke-command-gate", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-personal-assistant-email-triage-pipeline", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-research-web-partitioned-jsonl-to-index-delta", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-checklist-gates-pssr-startup-gate", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-research-web-database-backed-component-store", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-research-web-task-marketplace-archetype-intake", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-research-web-postgres-load-execution-and-audit", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-research-web-vector-readiness-audit", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-meta-build-costed-blueprint-route-matrix", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-research-web-source-governance-entity-dedupe-index", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-research-web-specialized-model-card-rows-to-load-plan", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-research-web-public-source-replay-to-row-families", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-research-web-specialized-model-card-jobs-to-row-families", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-research-web-specialized-model-signals-to-scan-jobs", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-workforce-training-certification-workforce-training-certification-review", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-supplier-audit-corrective-action-supplier-audit-corrective-action-review", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-research-web-promotion-decision-load-plan", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-public-health-vaccine-cold-chain-public-health-vaccine-cold-chain-review", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-satellite-spectrum-coordination-satellite-spectrum-coordination-review", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-research-web-capability-gap-discovery-browser-farm", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-research-web-partition-registry-replay-audit", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-research-web-theory-vector-readiness-to-pgvector", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-research-web-component-store-candidate-load-plan", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-incident-response-security-incident-grading", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-utility-vegetation-management-utility-vegetation-management-review", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-trucking-driver-qualification-trucking-driver-qualification-review", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-retail-search-relevance-audit-retail-search-relevance-audit-review", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-recycling-contamination-audit-recycling-contamination-audit-review", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-pharmacy-controlled-substance-pharmacy-controlled-substance-review", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-library-archives-digitization-library-archives-digitization-review", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-aquaculture-health-monitoring-aquaculture-health-monitoring-review", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-aircraft-maintenance-deferral-aircraft-maintenance-deferral-review", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-research-web-component-cdc-versioning", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-research-web-promotion-cdc-bridge-plan", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-predictive-maintenance-alert-predictive-maintenance-alert-review", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-personal-assistant-personal-search-pipeline", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-insurance-subrogation-review-insurance-subrogation-review-review", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-drinking-water-sampling-plan-drinking-water-sampling-plan-review", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-datacenter-capacity-planning-datacenter-capacity-planning-review", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-organic-certification-audit-organic-certification-audit-review", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-maritime-crew-certification-maritime-crew-certification-review", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-forestry-harvest-compliance-forestry-harvest-compliance-review", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-appsec-dependency-exception-appsec-dependency-exception-review", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-wastewater-overflow-report-wastewater-overflow-report-review", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-rail-crew-hours-compliance-rail-crew-hours-compliance-review", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-public-procurement-protest-public-procurement-protest-review", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-pharma-batch-record-review-pharma-batch-record-review-review", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-editorial-style-compliance-editorial-style-compliance-review", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-aviation-sms-risk-register-aviation-sms-risk-register-review", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-water-main-break-response-water-main-break-response-review", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-tunnel-ventilation-safety-tunnel-ventilation-safety-review", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-sanctions-ownership-chain-sanctions-ownership-chain-review", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-hospital-discharge-safety-hospital-discharge-safety-review", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-grid-outage-mutual-assist-grid-outage-mutual-assist-review", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-food-recall-effectiveness-food-recall-effectiveness-review", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-equity-trade-surveillance-equity-trade-surveillance-review", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-construction-change-order-construction-change-order-review", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-airport-slot-coordination-airport-slot-coordination-review", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-agriculture-pesticide-use-agriculture-pesticide-use-review", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-trucking-hazmat-shipping-trucking-hazmat-shipping-review", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-surface-mine-reclamation-surface-mine-reclamation-review", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:pipelines-solid-waste-route-safety-solid-waste-route-safety-review", "to": "ohh:index:pipelines", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub pipelines catalog."}
+{"from": "ohh:personas-emergency-survival-guide", "to": "ohh:index:personas", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub personas catalog."}
+{"from": "ohh:personas-disaster-alert-radio-script-writer", "to": "ohh:index:personas", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub personas catalog."}
+{"from": "ohh:personas-field-epidemiology-surveillance-analyst", "to": "ohh:index:personas", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub personas catalog."}
+{"from": "ohh:personas-medication-safety-explainer-low-literacy", "to": "ohh:index:personas", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub personas catalog."}
+{"from": "ohh:personas-study-coach-neurodiverse", "to": "ohh:index:personas", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub personas catalog."}
+{"from": "ohh:personas-offline-patient-tutor", "to": "ohh:index:personas", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub personas catalog."}
+{"from": "ohh:personas-on-device-accessibility-navigator", "to": "ohh:index:personas", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub personas catalog."}
+{"from": "ohh:personas-bureaucracy-translator-cite-first", "to": "ohh:index:personas", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub personas catalog."}
+{"from": "ohh:personas-esg-auditor", "to": "ohh:index:personas", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub personas catalog."}
+{"from": "ohh:personas-esg-pillar-analyst", "to": "ohh:index:personas", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub personas catalog."}
+{"from": "ohh:personas-legal-clarity-analyst", "to": "ohh:index:personas", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub personas catalog."}
+{"from": "ohh:personas-manifest-author", "to": "ohh:index:personas", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub personas catalog."}
+{"from": "ohh:personas-saas-launch-critic", "to": "ohh:index:personas", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub personas catalog."}
+{"from": "ohh:personas-sdg-alignment-analyst", "to": "ohh:index:personas", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub personas catalog."}
+{"from": "ohh:personas-wikipedia-quality-reviewer", "to": "ohh:index:personas", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub personas catalog."}
+{"from": "ohh:personas-ma-dd-counsel", "to": "ohh:index:personas", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub personas catalog."}
+{"from": "ohh:personas-nerc-cip-analyst", "to": "ohh:index:personas", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub personas catalog."}
+{"from": "ohh:personas-radiologist-cite-first", "to": "ohh:index:personas", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub personas catalog."}
+{"from": "ohh:personas-trust-and-safety-reviewer", "to": "ohh:index:personas", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub personas catalog."}
+{"from": "ohh:personas-aml-analyst", "to": "ohh:index:personas", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub personas catalog."}
+{"from": "ohh:personas-contract-reviewer-cite-first", "to": "ohh:index:personas", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub personas catalog."}
+{"from": "ohh:personas-insurance-claims-adjuster", "to": "ohh:index:personas", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub personas catalog."}
+{"from": "ohh:personas-eeoc-hiring-officer", "to": "ohh:index:personas", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub personas catalog."}
+{"from": "ohh:personas-benefits-adjudicator", "to": "ohh:index:personas", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub personas catalog."}
+{"from": "ohh:personas-agriculture-compliance-officer", "to": "ohh:index:personas", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub personas catalog."}
+{"from": "ohh:personas-real-estate-dd-analyst", "to": "ohh:index:personas", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub personas catalog."}
+{"from": "ohh:personas-trade-compliance-officer", "to": "ohh:index:personas", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub personas catalog."}
+{"from": "ohh:personas-gxp-auditor", "to": "ohh:index:personas", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub personas catalog."}
+{"from": "ohh:personas-telco-compliance-officer", "to": "ohh:index:personas", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub personas catalog."}
+{"from": "ohh:personas-water-utility-compliance-officer", "to": "ohh:index:personas", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub personas catalog."}
+{"from": "ohh:personas-customs-broker", "to": "ohh:index:personas", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub personas catalog."}
+{"from": "ohh:personas-security-engineer-cite-first", "to": "ohh:index:personas", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub personas catalog."}
+{"from": "ohh:personas-academic-integrity-officer", "to": "ohh:index:personas", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub personas catalog."}
+{"from": "ohh:personas-food-safety-officer", "to": "ohh:index:personas", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub personas catalog."}
+{"from": "ohh:personas-personal-coding-reviewer", "to": "ohh:index:personas", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub personas catalog."}
+{"from": "ohh:personas-climate-risk-analyst", "to": "ohh:index:personas", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub personas catalog."}
+{"from": "ohh:personas-transfer-pricing-counsel", "to": "ohh:index:personas", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub personas catalog."}
+{"from": "ohh:personas-clinical-reasoner", "to": "ohh:index:personas", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub personas catalog."}
+{"from": "ohh:personas-construction-safety-officer", "to": "ohh:index:personas", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub personas catalog."}
+{"from": "ohh:personas-support-agent", "to": "ohh:index:personas", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub personas catalog."}
+{"from": "ohh:personas-linux-terminal", "to": "ohh:index:personas", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub personas catalog."}
+{"from": "ohh:personas-code-consultant", "to": "ohh:index:personas", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub personas catalog."}
+{"from": "ohh:personas-aviation-safety-investigator", "to": "ohh:index:personas", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub personas catalog."}
+{"from": "ohh:personas-privacy-officer-gdpr", "to": "ohh:index:personas", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub personas catalog."}
+{"from": "ohh:personas-math-tutor", "to": "ohh:index:personas", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub personas catalog."}
+{"from": "ohh:personas-personal-writing-companion", "to": "ohh:index:personas", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub personas catalog."}
+{"from": "ohh:personas-maritime-safety-officer", "to": "ohh:index:personas", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub personas catalog."}
+{"from": "ohh:personas-local-first-research-tutor", "to": "ohh:index:personas", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub personas catalog."}
+{"from": "ohh:personas-translator-improver", "to": "ohh:index:personas", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub personas catalog."}
+{"from": "ohh:personas-defense-acquisition-officer", "to": "ohh:index:personas", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub personas catalog."}
+{"from": "ohh:personas-cinematic-product-photographer", "to": "ohh:index:personas", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub personas catalog."}
+{"from": "ohh:personas-nuclear-safety-inspector", "to": "ohh:index:personas", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub personas catalog."}
+{"from": "ohh:personas-fact-checker", "to": "ohh:index:personas", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub personas catalog."}
+{"from": "ohh:personas-personal-assistant", "to": "ohh:index:personas", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub personas catalog."}
+{"from": "ohh:personas-inbox-zero-coach", "to": "ohh:index:personas", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub personas catalog."}
+{"from": "ohh:personas-cannabis-compliance-officer", "to": "ohh:index:personas", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub personas catalog."}
+{"from": "ohh:personas-research-analyst", "to": "ohh:index:personas", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub personas catalog."}
+{"from": "ohh:personas-ai-governance-auditor", "to": "ohh:index:personas", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub personas catalog."}
+{"from": "ohh:personas-space-launch-safety-officer", "to": "ohh:index:personas", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub personas catalog."}
+{"from": "ohh:personas-supplier-capa-reviewer", "to": "ohh:index:personas", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub personas catalog."}
+{"from": "ohh:personas-vaccine-cold-chain-reviewer", "to": "ohh:index:personas", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub personas catalog."}
+{"from": "ohh:personas-workforce-training-reviewer", "to": "ohh:index:personas", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub personas catalog."}
+{"from": "ohh:personas-spectrum-coordination-reviewer", "to": "ohh:index:personas", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub personas catalog."}
+{"from": "ohh:personas-aquaculture-health-reviewer", "to": "ohh:index:personas", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub personas catalog."}
+{"from": "ohh:personas-archives-digitization-reviewer", "to": "ohh:index:personas", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub personas catalog."}
+{"from": "ohh:personas-controlled-substance-reviewer", "to": "ohh:index:personas", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub personas catalog."}
+{"from": "ohh:personas-driver-qualification-reviewer", "to": "ohh:index:personas", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub personas catalog."}
+{"from": "ohh:personas-maintenance-deferral-reviewer", "to": "ohh:index:personas", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub personas catalog."}
+{"from": "ohh:personas-recycling-contamination-reviewer", "to": "ohh:index:personas", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub personas catalog."}
+{"from": "ohh:personas-search-relevance-reviewer", "to": "ohh:index:personas", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub personas catalog."}
+{"from": "ohh:personas-vegetation-management-reviewer", "to": "ohh:index:personas", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub personas catalog."}
+{"from": "ohh:personas-datacenter-capacity-reviewer", "to": "ohh:index:personas", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub personas catalog."}
+{"from": "ohh:personas-predictive-maintenance-reviewer", "to": "ohh:index:personas", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub personas catalog."}
+{"from": "ohh:personas-subrogation-reviewer", "to": "ohh:index:personas", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub personas catalog."}
+{"from": "ohh:personas-water-sampling-reviewer", "to": "ohh:index:personas", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub personas catalog."}
+{"from": "ohh:personas-crew-certification-reviewer", "to": "ohh:index:personas", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub personas catalog."}
+{"from": "ohh:personas-dependency-exception-reviewer", "to": "ohh:index:personas", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub personas catalog."}
+{"from": "ohh:personas-forestry-harvest-reviewer", "to": "ohh:index:personas", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub personas catalog."}
+{"from": "ohh:personas-organic-certification-reviewer", "to": "ohh:index:personas", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub personas catalog."}
+{"from": "ohh:personas-batch-record-reviewer", "to": "ohh:index:personas", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub personas catalog."}
+{"from": "ohh:personas-editorial-style-reviewer", "to": "ohh:index:personas", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub personas catalog."}
+{"from": "ohh:personas-overflow-report-reviewer", "to": "ohh:index:personas", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub personas catalog."}
+{"from": "ohh:personas-procurement-protest-reviewer", "to": "ohh:index:personas", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub personas catalog."}
+{"from": "ohh:personas-rail-hours-reviewer", "to": "ohh:index:personas", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub personas catalog."}
+{"from": "ohh:personas-sms-risk-reviewer", "to": "ohh:index:personas", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub personas catalog."}
+{"from": "ohh:personas-change-order-reviewer", "to": "ohh:index:personas", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub personas catalog."}
+{"from": "ohh:personas-discharge-safety-reviewer", "to": "ohh:index:personas", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub personas catalog."}
+{"from": "ohh:personas-equity-surveillance-reviewer", "to": "ohh:index:personas", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub personas catalog."}
+{"from": "ohh:personas-grid-mutual-assist-reviewer", "to": "ohh:index:personas", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub personas catalog."}
+{"from": "ohh:personas-ownership-chain-reviewer", "to": "ohh:index:personas", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub personas catalog."}
+{"from": "ohh:personas-pesticide-use-reviewer", "to": "ohh:index:personas", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub personas catalog."}
+{"from": "ohh:personas-recall-effectiveness-reviewer", "to": "ohh:index:personas", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub personas catalog."}
+{"from": "ohh:personas-slot-coordination-reviewer", "to": "ohh:index:personas", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub personas catalog."}
+{"from": "ohh:personas-tunnel-ventilation-reviewer", "to": "ohh:index:personas", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub personas catalog."}
+{"from": "ohh:personas-water-main-response-reviewer", "to": "ohh:index:personas", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub personas catalog."}
+{"from": "ohh:personas-customs-valuation-reviewer", "to": "ohh:index:personas", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub personas catalog."}
+{"from": "ohh:personas-hazmat-shipping-reviewer", "to": "ohh:index:personas", "kind": "belongs_to", "strength": 92, "why": "Member of Open Harness Hub personas catalog."}
+{"from": "infhub:medlineplus-labtests", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:cdc-foodsafety", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:fda-animaldrugs", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:medicare-clinicallaboratorytests", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:markitdown-repo", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:aws-macie", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:n8n-workflow-leadenrichmentwebscraping", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:stripe-webhooks", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:gcp-functions-samples", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:kubernetes-job", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:medicaid-medicaid", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:irs-formw9", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:nist-airmf", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:salesforce-lead-object", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:mcp-registry-hosted", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:osha-establishmentsearch", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:github-actions-workflowruns", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:azure-functions-triggers", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:schema-product", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:ftc-junkfeesrule", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:w3c-webdriver", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:opentelemetry-traces", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:epa-ghgrp", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:aws-lambda-sqs", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:epa-echowebservices", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:hubspot-associations-v4", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:langgraph-workflowsagents", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:github-models-billing", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:niddk-kidneyfailure", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:fda-fsmapreventivecontrolshumanfood", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:googleadk-home", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:hl7-fhir-appointment", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:shopify-product", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:quickbooks-webhooks", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:samhsa-findhelp988", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:1edtech-caliper", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:cfpb-regchmda", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:google-merchantapi", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:llamaindex-agent", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:oracle-netsuiterest", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:square-inventory", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:playwright-visual", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:nidcd-hearingaids", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:zendesk-webhooks", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:cms-nursinghomes", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:fcc-phonenumberporting", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:healthcaregov-priorauthorization", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:huggingface-inference-pricing", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:nci-chemotherapy", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:nei-dilatedeyeexam", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:openai-agentsagents", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:dol-flsa", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:epa-ghgrpreporteddata", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:sba-taxid", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:dbt-docs", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:claudecode-skills", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:backstage-softwarecatalog", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:stagehand-introduction", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:canvas-restapi", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:keda-scaling-jobs", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:nhtsa-vpicapi", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:nhlbi-atrialfibrillation", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:owasp-llm-top10", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:posthog-featureflags", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:cpsc-publicplaygrounds", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:xero-webhooks", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:airbyte-docs", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:apache-tika", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:chargebee-events", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:debezium-architecture", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:sam-entityapi", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:hrsa-findhealthcenter", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:hud-fairhousingact", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:ietf-rfc9309", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:niams-rheumatoidarthritis", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:sarif-spec", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:odoo-accounting", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:openid-connectcore", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:pipedrive-leads", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:statsig-docs", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:temporal-workflows", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:doj-ada2010standards", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:aphis-animaldiseasetraceability", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:fsis-haccp", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:fns-cacfp", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:zapier-templates", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:ecfr-rule701", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:airflow-backfill", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:atlassian-statuspage", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:baml-why", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:cisa-electionsecurity", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:dagster-docs", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:dapr-workflow-overview", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:energystar-portfoliomanagerapi", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:elastic-ilm", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:fema-nri", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:fmcsa-eld", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:bop-healthcare", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:firebase-remoteconfig", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:foodsafety-safeminimumtemperatures", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:google-robots-intro", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:grants-gov-applicants2s", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:vault-secretsengines", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:intercom-conversations", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:mailchimp-members", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:mixpanel-javascriptsdk", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:naic-about", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:openmetadata-lineage", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:paddle-webhooks", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:prometheus-alertingrules", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:qdrant-collections", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:sec-forms", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:servicenow-fieldservicemanagement", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:ed-ferpa", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:avma-petvaccinations", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:acf-occ", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:braze-sendmessages", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:childcaregov-healthsafetyrequirements", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:cloudflare-workers-ai-overview", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:coupa-purchaseorders", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:crewai-agents", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:datahub-docs", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:easypost-trackers", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:frbservices-fedach", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:google-classroom-courses", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:google-consentmode", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:grafana-alerting", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:gx-checkpoint", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:hhs-hipaasecurityrule", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:helpscout-conversations", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:oauth-rfc6749", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:ifrs-taxonomy", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:klaviyo-campaigns", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:launchdarkly-flagvariations", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:mlflow-evaluation", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:metronome-apiquickstart", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:microsoft-educationclass", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:gtfs-realtime", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:moodle-webservices", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:nih-reporterapi", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:opensearch-ism", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:promptfoo-intro", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:pydanticai-tools", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:ietf-rfc9111httpcaching", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:ramp-apiindex", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:redis-persistence", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:slsa-provenance", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:spdx-specifications", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:scrapy-overview", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:shippo-tracking-webhooks", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:sigstore-cosignsigning", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:steam-webapioverview", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:dot-airconsumerrefunds", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:usagov-benefits", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:usda-amsorganicprogram", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:haystack-componenttool", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:phoenix-docs", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:blackbaud-skyconstituent", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:cdc-nioshhazardousdrugs2024", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:camunda-usertasks", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:meraki-apioverview", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:cyclonedx-specification", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:dbos-queues", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:docusign-connect", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:gdpr-euregulation", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:envoy-xds", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:ftc-endorsements", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:fcc-callauthentication", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:fireworks-pricing", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:freshdesk-tickets", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:ghg-corporatestandard", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:gs1-epcis", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:gemini-rate-limits", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:google-calendarevents", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:groq-rate-limits", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:hhs-mentalhealthsubstanceuseinsurancehelp", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:haystack-agent", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:ibm-maximoworkordertracking", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:scim-coreschema", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:iso-qualitymanagement", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:langfuse-prompt-trace", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:litellm-virtualkeys", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:meltano-singer-docs", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:milvus-insert-update-delete", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:ncbi-srasubmit", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:niddk-bph", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:nimh-mentalhealthmedications", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:nidcr-toothdecay", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:osha-respiratoryprotection", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:hhs-healthitprivacysecurity", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:okta-scimconcepts", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:opa-policytesting", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:openlineage-spec", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:pagerduty-eventmanagement", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:plaid-transactions", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:postgres-routinevacuuming", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:fema-readybusiness", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:rudderstack-docs", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:safetyculture-apiintro", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:selenium-waits", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:snowflake-informationschema", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:ssa-businessservicesonline", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:soda-docs", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:trigger-docs", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:accessboard-ict508", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:census-geocodingapi", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:copyright-dmca512", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:fema-usfafiresafehotels", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:usgs-waterservices", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:usda-ersdeveloper", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:uspto-trademarkbasics", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:unstructured-partitioning", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:acl-nationalfamilycaregiversupport", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:aftership-tracking", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:ahrq-carecoordination", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:aba-modelrule16", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:acr-appropriatenesscriteria", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:apollo-peoplesearch", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:apple-hls", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:argo-workflowconcepts", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:asana-tasks", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:auth0-rbac", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:spicedb-schema", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:bigcommerce-orders", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:c2pa-specification", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:cdc-nioshnoise", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:cdisc-sdtm", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:cloudevents-overview", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:cncf-platformswhitepaper", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:celery-tasks", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:chroma-add-data", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:clinicaltrials-dataapi", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:ceds-datamodel", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:creativecommons-licenses", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:customerio-trackapi", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:datagov-catalog", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:datacite-restapi", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:deepeval-faithfulness", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:docling-docs", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:dea-takebackday", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:edfi-apiguidelines", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:fdic-bankfindapi", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:first-cvssv4", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:fedramp-marketplace", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:fema-openfemaapi", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:ftc-eyeglassrule", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:finops-framework", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:ga4-measurementprotocol", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:puppeteer-screenshots", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:google-srealertingonslos", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:greenhouse-harvest", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:harvest-timeentries", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:vault-audit", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:hightouch-reverseetl", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:humanloop-datasets", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:ibm-aif360", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:iptc-photometadata", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:iso20022-messagedefinitions", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:iso-iec42001", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:easyocr-home", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:khronos-gltf20", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:knative-functions", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:kyverno-policyreports", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:labelstudio-task-format", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:login-gov-developerguide", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:mitre-atlas", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:mlcommons-benchmarks", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:make-scenarios", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:mastodon-reportsapi", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:mistral-rate-limit-tiers", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:mongodb-indexes", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:nats-jetstream", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:nichd-infertility", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:noaa-stormevents", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:nvidia-build", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:nara-recordsmanagement", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:nces-ipedsdata", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:nimh-psychotherapies", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:ninds-epilepsyandseizures", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:nia-medicinessafelyage", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:nsf-pappg261", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:neo4j-graphrag", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:notion-pages", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:ocrmypdf-docs", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:onc-informationblocking", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:onesignal-docs", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:omf-mds", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:open311-standard", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:openadr-alliance", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:opencost-docs", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:ossf-scorecard", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:pci-standards", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:peopledatalabs-personenrichment", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:pipedream-workflows", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:prefect-flows", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:jupyter-nbformat", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:rdflib-docs", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:reso-webapi", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:rabbitmq-queues", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}
+{"from": "infhub:radiologyinfo-contrastmaterials", "to": "cca:sources-bibliography:overview", "kind": "part_of", "strength": 85, "why": "Cataloged in common-capability-actions official bibliography."}

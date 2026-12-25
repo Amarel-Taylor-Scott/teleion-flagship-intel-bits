@@ -214,33 +214,95 @@ def parse_atom_or_rss(payload: bytes, limit: int) -> list[dict[str, str]]:
     return records
 
 
+def get_nested(row: dict[str, Any], path: str) -> Any:
+    node: Any = row
+    for part in path.split('.'):
+        if isinstance(node, dict):
+            node = node.get(part)
+        else:
+            return None
+    return node
+
+
 def parse_json_api(payload: bytes, endpoint: dict[str, Any], limit: int) -> list[dict[str, str]]:
     data = json.loads(payload.decode('utf-8', errors='replace'))
     items_path = str(endpoint.get('items_path', ''))
-    node: Any = data
-    if items_path:
-        for part in items_path.split('.'):
-            if isinstance(node, dict):
-                node = node.get(part, [])
+    node: Any = get_nested(data, items_path) if (items_path and isinstance(data, dict)) else data
     if not isinstance(node, list):
         return []
     t_field = str(endpoint.get('title_field', 'title'))
+    t_prefix = str(endpoint.get('title_prefix', ''))
     l_field = str(endpoint.get('link_field', 'url'))
     s_field = str(endpoint.get('summary_field', 'text'))
     d_field = str(endpoint.get('date_field', 'created_at'))
+    extras = list(endpoint.get('extra_fields') or [])
     prefix = str(endpoint.get('summary_prefix', 'Public API record'))
     out: list[dict[str, str]] = []
     for row in node:
         if not isinstance(row, dict):
             continue
-        title = str(row.get(t_field) or '').strip()
-        link = str(row.get(l_field) or '').strip()
-        summary = str(row.get(s_field) or '').strip() or f'{prefix}: {title}.'
-        date_val = str(row.get(d_field) or '').strip()
+        raw_title = str(get_nested(row, t_field) or '').strip()
+        title = (t_prefix + raw_title) if (raw_title and t_prefix and not raw_title.lower().startswith(t_prefix.lower().strip())) else raw_title
+        link = str(get_nested(row, l_field) or '').strip()
+        base_summary = str(get_nested(row, s_field) or '').strip()
+        extra_bits = []
+        for ef in extras:
+            ev = get_nested(row, str(ef))
+            if ev is not None and str(ev).strip():
+                extra_bits.append(f'{str(ef).split(".")[-1]}: {sanitize_prose(str(ev))}')
+        summary = f'{prefix}: {base_summary}' if base_summary else f'{prefix}: {raw_title}.'
+        if extra_bits:
+            summary = f'{summary} ({"; ".join(extra_bits)}).'
+        date_val = str(get_nested(row, d_field) or '').strip()
         if title and link.startswith('https://'):
             out.append({'title': title, 'link': link, 'summary': summary, 'date': date_val})
         if len(out) >= limit:
             break
+    return out
+
+
+def harvest_pypi_registry(endpoint: dict[str, Any], cell: GridCell, limit: int) -> list[dict[str, str]]:
+    pkgs = list(endpoint.get('packages') or [])[:limit]
+    out: list[dict[str, str]] = []
+    for pkg in pkgs:
+        url = f'https://pypi.org/pypi/{urllib.parse.quote(str(pkg))}/json'
+        data = json.loads(fetch_bytes(url, cell).decode('utf-8', errors='replace'))
+        info = data.get('info') or {}
+        name = str(info.get('name') or pkg)
+        ver = str(info.get('version') or '')
+        summ = sanitize_prose(str(info.get('summary') or ''))
+        lic = sanitize_prose(str(info.get('license') or 'open-source'))
+        req_py = sanitize_prose(str(info.get('requires_python') or ''))
+        proj_url = f'https://pypi.org/project/{name}/'
+        urls = data.get('urls') or []
+        upload_time = str(urls[0].get('upload_time_iso_8601') or '') if urls and isinstance(urls[0], dict) else ''
+        out.append({
+            'title': f'PyPI Package {name} v{ver}',
+            'link': proj_url,
+            'summary': f'Latest PyPI release {name} {ver} (requires Python {req_py or "3+"}, license: {lic}). {summ}',
+            'date': upload_time,
+        })
+    return out
+
+
+def harvest_npm_registry(endpoint: dict[str, Any], cell: GridCell, limit: int) -> list[dict[str, str]]:
+    pkgs = list(endpoint.get('packages') or [])[:limit]
+    out: list[dict[str, str]] = []
+    for pkg in pkgs:
+        enc = urllib.parse.quote(str(pkg), safe='@/')
+        url = f'https://registry.npmjs.org/{enc}/latest'
+        data = json.loads(fetch_bytes(url, cell).decode('utf-8', errors='replace'))
+        name = str(data.get('name') or pkg)
+        ver = str(data.get('version') or '')
+        desc = sanitize_prose(str(data.get('description') or ''))
+        lic = sanitize_prose(str(data.get('license') or 'open-source'))
+        proj_url = f'https://www.npmjs.com/package/{name}'
+        out.append({
+            'title': f'npm Package {name} v{ver}',
+            'link': proj_url,
+            'summary': f'Latest npm registry release {name} {ver} (license: {lic}). {desc}',
+            'date': '',
+        })
     return out
 
 
@@ -483,6 +545,9 @@ def run_harvest(
     dropped: list[dict[str, Any]] = []
     errors: list[str] = []
     seen_ids: set[str] = set()
+    seen_titles: set[str] = set()
+    max_t_lim = cell.get_int('max_title_chars')
+    digest_lim = cell.get_int('id_digest_length')
 
     global_cap = cell.get_int('max_items_per_endpoint')
     for ep in cell.endpoints:
@@ -500,6 +565,10 @@ def run_harvest(
             elif adapter == 'json_api_feed':
                 raw_bytes = fetch_bytes(str(ep['url']), cell)
                 recs = parse_json_api(raw_bytes, ep, ep_limit)
+            elif adapter == 'pypi_registry':
+                recs = harvest_pypi_registry(ep, cell, ep_limit)
+            elif adapter == 'npm_registry':
+                recs = harvest_npm_registry(ep, cell, ep_limit)
             elif adapter == 'official_x_api_v2':
                 recs = harvest_official_x_api(ep, cell, ep_limit)
             elif adapter == 'official_meta_page_feed':
@@ -519,6 +588,12 @@ def run_harvest(
             if bid in seen_ids:
                 continue
             seen_ids.add(bid)
+            t_key = payload['title'].lower()
+            if t_key in seen_titles:
+                tag_suffix = payload['at'] + ' ' + bid.split(':')[-1][:digest_lim]
+                head_lim = max(0, max_t_lim - len(tag_suffix) - len(' ()'))
+                payload['title'] = f"{payload['title'][:head_lim]} ({tag_suffix})"[:max_t_lim]
+            seen_titles.add(payload['title'].lower())
             if route == 'public':
                 if intel_gate is not None:
                     checked, reason = intel_gate.check(payload)

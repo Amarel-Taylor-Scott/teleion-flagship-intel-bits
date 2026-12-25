@@ -1,6 +1,6 @@
 # Teleion Flagship Public Intel Feed
 
-Structured public knowledge graph feed indexing **4563 verified public bits** and **5367 typed connections** across sharded JSONL files (each strictly `<= 2,000` bits per [intel.teleionlabs.com/hosting](https://intel.teleionlabs.com/hosting)), bundled with our **Agent Bit Playbook** (`AGENT_BIT_PLAYBOOK.md`) and **Near-Real-Time Source Harvester** (`tools/harvester/`).
+Structured public knowledge graph feed indexing **5318 verified public bits** and **5961 typed connections** across sharded JSONL files (each strictly `<= 2,000` bits per [intel.teleionlabs.com/hosting](https://intel.teleionlabs.com/hosting)), bundled with our **Agent Bit Playbook** (`AGENT_BIT_PLAYBOOK.md`) and **Near-Real-Time Source Harvester** (`tools/harvester/`).
 
 ## Quick Start for People and Agents
 
@@ -20,43 +20,43 @@ Structured public knowledge graph feed indexing **4563 verified public bits** an
 
 | Shard File | Bit Count | SHA-256 Prefix |
 |---|---:|---|
-| `graph/items.jsonl` | 1990 | `e05dc8f8eac9c07a...` |
-| `graph/part-02.jsonl` | 1990 | `ae13c8fd1d524403...` |
-| `graph/part-03.jsonl` | 583 | `22df38870b899dff...` |
+| `graph/items.jsonl` | 1990 | `3a011181dd1603b8...` |
+| `graph/part-02.jsonl` | 1990 | `88dce766d2d726e5...` |
+| `graph/part-03.jsonl` | 1338 | `451d36ba1129a146...` |
 
 ## Counts by Kind
 
 | Kind | Count |
 |---|---:|
-| `tool` | 2101 |
-| `code` | 610 |
+| `tool` | 2105 |
+| `code` | 611 |
+| `configuration` | 332 |
 | `reference` | 310 |
-| `configuration` | 235 |
+| `guide` | 273 |
+| `architecture` | 202 |
 | `list` | 192 |
 | `api` | 150 |
-| `rule` | 123 |
+| `rule` | 141 |
+| `official_page` | 106 |
 | `skill` | 99 |
 | `mcp_server` | 96 |
+| `dataset` | 78 |
+| `program` | 70 |
 | `module` | 67 |
-| `guide` | 66 |
 | `benchmark` | 65 |
 | `specification` | 61 |
-| `dataset` | 60 |
-| `program` | 54 |
+| `release` | 58 |
+| `to_do` | 56 |
 | `paper` | 42 |
-| `release` | 40 |
-| `to_do` | 36 |
 | `repository` | 36 |
+| `competition` | 32 |
 | `standard` | 32 |
+| `market` | 31 |
 | `fact` | 27 |
-| `search_system` | 22 |
+| `search_system` | 24 |
 | `measurement` | 19 |
-| `competition` | 6 |
-| `architecture` | 5 |
-| `market` | 5 |
 | `game` | 2 |
 | `test_set` | 1 |
-| `official_page` | 1 |
 
 ## Verify Offline
 

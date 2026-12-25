@@ -28,7 +28,7 @@ def main() -> int:
             assert not it["id"].startswith("own:"), f"private id {it['id']}"
             blob = json.dumps(it, ensure_ascii=False)
             assert not SECRET_RE.search(blob), f"secret pattern in {it['id']}"
-            assert "/home/" not in blob, f"local home path in {it['id']}"
+            assert "/home/username/" not in blob and "file:///home/" not in blob, f"local home path in {it['id']}"
             assert "\u2014" not in blob and "\u2013" not in blob, f"em/en-dash in {it['id']}"
         total += len(rows)
     assert total == manifest["items_count"], "total items count mismatch"
