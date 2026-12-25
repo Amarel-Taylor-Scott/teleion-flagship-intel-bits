@@ -1,6 +1,6 @@
 {
-  "grid_id": "realtime-source-harvester-grid-v3",
-  "generation": 3,
+  "grid_id": "realtime-source-harvester-grid-v4",
+  "generation": 4,
   "axes": {
     "http_timeout_seconds": {"kind": "integer_range", "low": 5, "high": 60, "default": 15},
     "max_items_per_endpoint": {"kind": "integer_range", "low": 1, "high": 100, "default": 24},
@@ -63,7 +63,7 @@
     ],
     "social_page_hosts_for_post_kind": ["facebook.com"],
     "forbidden_social_path_fragments": ["/groups/", "/comment", "/photo", "/share/", "profile.php?id="],
-    "user_agent": "TeleionIntelSourceHarvester/3.0 (+https://intel.teleionlabs.com/work.txt)"
+    "user_agent": "TeleionIntelSourceHarvester/4.0 (+https://intel.teleionlabs.com/work.txt)"
   },
   "endpoints": [
     {
@@ -312,6 +312,77 @@
       "categories": ["research_and_science", "web_search"],
       "labels": ["near-realtime", "openalex", "multilingual", "de"],
       "max_items": 6
+    },
+    {
+      "endpoint_id": "gitlab-top-open-source",
+      "adapter": "json_api_feed",
+      "url": "https://gitlab.com/api/v4/projects?visibility=public&order_by=last_activity_at&sort=desc&per_page=10",
+      "items_path": "",
+      "title_field": "name",
+      "title_prefix": "GitLab Active: ",
+      "link_field": "web_url",
+      "summary_field": "description",
+      "extra_fields": ["path_with_namespace", "star_count"],
+      "date_field": "last_activity_at",
+      "summary_prefix": "Active non-GitHub open-source repository on GitLab.com",
+      "topic": "gitlab open-source ecosystem",
+      "kind": "repository",
+      "categories": ["development", "code", "tools"],
+      "labels": ["near-realtime", "gitlab", "non-github-forge"],
+      "max_items": 8
+    },
+    {
+      "endpoint_id": "zenodo-open-datasets",
+      "adapter": "json_api_feed",
+      "url": "https://zenodo.org/api/records?q=open+dataset&sort=mostrecent&size=8",
+      "items_path": "hits.hits",
+      "title_field": "metadata.title",
+      "title_prefix": "Zenodo Open Dataset: ",
+      "link_field": "links.self_html",
+      "summary_field": "metadata.title",
+      "extra_fields": ["doi", "metadata.publication_date"],
+      "date_field": "metadata.publication_date",
+      "summary_prefix": "Open-access scientific dataset newly published on Zenodo",
+      "topic": "zenodo open-science datasets",
+      "kind": "dataset",
+      "categories": ["research_and_science", "datasets"],
+      "labels": ["near-realtime", "zenodo", "open-science"],
+      "max_items": 8
+    },
+    {
+      "endpoint_id": "fdroid-offline-foss",
+      "adapter": "json_api_feed",
+      "url": "https://search.f-droid.org/api/search_apps?q=offline",
+      "items_path": "apps",
+      "title_field": "name",
+      "title_prefix": "F-Droid FOSS: ",
+      "link_field": "url",
+      "summary_field": "summary",
+      "date_field": "",
+      "summary_prefix": "Reproducible open-source Android app on F-Droid",
+      "topic": "f-droid open-source mobile apps",
+      "kind": "tool",
+      "categories": ["tools", "security", "development"],
+      "labels": ["near-realtime", "f-droid", "foss-android"],
+      "max_items": 8
+    },
+    {
+      "endpoint_id": "crates-new-systems",
+      "adapter": "json_api_feed",
+      "url": "https://crates.io/api/v1/crates?q=simulation&per_page=8",
+      "items_path": "crates",
+      "title_field": "name",
+      "title_prefix": "Crates.io Rust: ",
+      "link_field": "repository",
+      "summary_field": "description",
+      "extra_fields": ["max_version", "downloads"],
+      "date_field": "updated_at",
+      "summary_prefix": "Open-source Rust crate on Crates.io",
+      "topic": "rust novel systems crates",
+      "kind": "code",
+      "categories": ["code", "development"],
+      "labels": ["near-realtime", "rust", "crates-io"],
+      "max_items": 8
     },
     {
       "endpoint_id": "official-x-v2-template",
