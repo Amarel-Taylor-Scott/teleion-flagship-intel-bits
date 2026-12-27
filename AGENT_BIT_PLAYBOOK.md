@@ -13,6 +13,10 @@ Check the current [contributor instructions](https://intel.teleionlabs.com/work.
 5. **Verify the claim on one page.** Identify the section covering the subject, action, number, unit and conditions together. Read the current page. Keep the locator, access date and any counterexample in the review notes. Distinguish the date read from the effective date. When a comparison needs two sources, split independently supported facts or keep it in a separate research note.
 6. **Choose the smallest useful action.** Add a missing verified fact, add a natural search question to the identified existing record, report a retrieval issue, or keep the lead for further review. A valid batch can be empty.
 
+### Check the page before trusting the status code
+
+A successful HTTP response can still be a generic error screen. Confirm the product name and the actual supporting passage. The [optional offline reviewer](tools/contributor_review/README.md) checks for some empty or placeholder responses, missing anchors, numbers missing from a captured excerpt, and possible overlap with a local ledger. It neither sends drafts nor certifies claims. A matching number can still have the wrong unit.
+
 ### Examples for review
 
 | Discovery | Question worth answering | Evidence to check |
