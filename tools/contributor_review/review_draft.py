@@ -60,11 +60,15 @@ def review(packet):
         issues.append("source_unavailable")
     else:
         text = simple(page["text"])
-        if not text or re.search(
-            r"^(?:(?:whoops|oops)[,!. ]+)?"
-            r"(?:page not found|we couldn't find that|access denied|"
-            r"verify you are human|nothing has been placed here yet)",
-            text,
+        placeholder = re.compile(
+            r"^(?:(?:whoops|oops|sorry)[,!. ]+)?"
+            r"(?:page not found|we couldn't find that|we're unable to complete your request|"
+            r"we cannot complete your request|access denied|"
+            r"verify you are human|nothing has been placed here yet)"
+        )
+        title = simple(page.get("title", ""))
+        if not text or any(
+            placeholder.search(s.replace("\u2019", "'")) for s in (title, text)
         ):
             issues.append("check_placeholder_response")
         elif not page.get("anchors") or any(

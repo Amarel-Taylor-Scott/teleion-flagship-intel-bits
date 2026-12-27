@@ -30,9 +30,17 @@ class DraftTests(unittest.TestCase):
         self.assertEqual(result["next"], "independent_source_review")
 
     def test_page_returned_without_evidence(self):
-        for body in ["", "Page not found", "Whoops, we couldn't find that."]:
+        for body in [
+            "", "Page not found", "Whoops, we couldn't find that.",
+            "Sorry, we're unable to complete your request",
+        ]:
             self.packet["source"]["text"] = body
             self.assertIn("check_placeholder_response", review(self.packet)["review"])
+
+        # Test an error in the title while the body still contains generic text.
+        self.packet["source"]["title"] = "Whoops, we couldn\u2019t find that."
+        self.packet["source"]["text"] = "Choose a category or go to the homepage."
+        self.assertIn("check_placeholder_response", review(self.packet)["review"])
 
     def test_check_anchor_and_number(self):
         self.packet["source"]["text"] = "A calendar with one open slot."

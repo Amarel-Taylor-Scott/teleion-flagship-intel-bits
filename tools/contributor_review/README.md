@@ -30,7 +30,7 @@ python3 -B -m unittest -v
 }
 ```
 
-Keep the reviewed passage in the local capture only where permitted. Use short supporting phrases as anchors. Do not publish the capture. The object above is a local review format, never a request body for the service.
+Keep the reviewed passage in the local capture only where permitted. Use short supporting phrases as anchors. If available, put the HTML page title in an optional `title` field inside `source` so an error title is checked even if the page has a normal menu. Do not publish the capture. The object above is a local review format, never a request body for the service.
 
 The optional `prior` list accepts a link, a title if known and the last observed state. For an existing entry, compare its content before considering an extra search question. A waiting or uncertain submission needs reconciliation. A refusal requires an actual reason and a verified fix. The helper preserves path case and document parameters while ignoring fragments and tracking fields beginning with `utm_`. A URL match is evidence to review, not an automatic merge.
 
